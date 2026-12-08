@@ -1203,3 +1203,23 @@ code {
     transition-duration: 0.001ms !important;
   }
 }
+
+/* =========================================================
+   年报：分段控件扩为三档（新增视图专用，不改两档原有规则）
+   滑块宽度 = (100% - 6px) / 3，位移 100% / 200% 各自对应第 2、3 档
+   ========================================================= */
+.view-tabs-3 {
+  grid-template-columns: repeat(3, 1fr);
+  min-width: 212px;
+}
+
+.view-tabs-3::before {
+  width: calc(33.3333% - 2px);
+}
+
+.view-tabs[data-active="yearly"]::before { transform: translateX(200%); }
+
+@media (max-width: 379px) {
+  .view-tabs-3 { min-width: 180px; }
+  .view-tabs-3 .tab { padding: 0 4px; font-size: 12.5px; }
+}

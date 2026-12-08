@@ -59,6 +59,9 @@
     weeks: [],
     week: null,
     weeklyPayload: null,
+    yearlyIndex: null,
+    currentYear: null,
+    yearlyData: null,
     cache: {}
   };
 
@@ -126,16 +129,19 @@
       if (state.view === 'daily') {
         state.dailyDate = value;
         renderDaily();
-      } else {
+      } else if (state.view === 'weekly') {
         state.week = value;
         renderWeekly();
+      } else {
+        loadYearly(value);
       }
     });
 
     dom.refreshBtn.addEventListener('click', function () {
       state.cache = {};
       if (state.view === 'daily') { state.dailyPayload = null; renderDaily(); }
-      else { state.weeklyPayload = null; renderWeekly(); }
+      else if (state.view === 'weekly') { state.weeklyPayload = null; renderWeekly(); }
+      else { state.yearlyData = null; renderYearlyPage(); }
     });
 
     if (DESKTOP_MQ.addEventListener) {
@@ -243,7 +249,7 @@
 
   /* ---------------- 视图切换 ---------------- */
   function setView(view) {
-    state.view = view === 'weekly' ? 'weekly' : 'daily';
+    state.view = view === 'weekly' ? 'weekly' : (view === 'yearly' ? 'yearly' : 'daily');
     dom.tabs.forEach(function (t) {
       var on = t.dataset.view === state.view;
       t.classList.toggle('is-active', on);
@@ -252,7 +258,8 @@
     if (dom.viewTabs) dom.viewTabs.setAttribute('data-active', state.view);
     if (!isDesktop()) closeDrawer(false);
 
-    var run = state.view === 'daily' ? renderDaily : renderWeekly;
+    var run = state.view === 'daily' ? renderDaily
+      : (state.view === 'weekly' ? renderWeekly : renderYearlyPage);
     Promise.resolve(run()).catch(function (err) {
       renderFailure(err);
     });
@@ -262,9 +269,11 @@
     if (state.view === 'daily') {
       if (!state.dailyPayload) { setView('daily'); return; }
       renderDailyCards();
-    } else {
+    } else if (state.view === 'weekly') {
       if (!state.weeklyPayload) { setView('weekly'); return; }
       renderWeeklyReport();
+    } else {
+      renderYearly();
     }
   }
 
@@ -564,6 +573,208 @@
       if (Array.isArray(payload[keys[i]])) return payload[keys[i]];
     }
     return [];
+  }
+
+  /* ---------------- 年报 ---------------- */
+  function yearlyYears() {
+    var list = (state.yearlyIndex && Array.isArray(state.yearlyIndex.years)) ? state.yearlyIndex.years : [];
+    return list.map(String).filter(Boolean).sort().reverse();
+  }
+
+  function ensureYearlyIndex(fresh) {
+    if (state.yearlyIndex && !fresh) return Promise.resolve();
+    return getJSON(DATA_BASE + '/yearly/index.json', fresh).then(function (payload) {
+      var years = normalizeKeys(payload, ['years', 'items', 'data']);
+      state.yearlyIndex = { years: years.map(String).sort().reverse() };
+    });
+  }
+
+  function loadYearlyLatest() {
+    return ensureYearlyIndex().then(function () {
+      var years = yearlyYears();
+      if (!years.length) {
+        state.currentYear = null;
+        state.yearlyData = null;
+        renderPeriodSelect([], '', '年份');
+        renderYearly();
+        return;
+      }
+      return loadYearly(years[0]);
+    });
+  }
+
+  function loadYearly(year) {
+    var y = String(year || '');
+    return getJSON(DATA_BASE + '/yearly/' + y + '.json')
+      .then(function (payload) {
+        state.currentYear = y;
+        state.yearlyData = payload || null;
+        renderPeriodSelect(yearlyYears(), y, '年份');
+        renderYearly();
+      })
+      .catch(function (err) {
+        if (window.console && console.warn) {
+          console.warn('[AI 行业动态] 年报加载失败：', err && err.message ? err.message : err);
+        }
+        state.currentYear = y;
+        state.yearlyData = null;
+        renderPeriodSelect(yearlyYears(), y, '年份');
+        renderYearly();
+      });
+  }
+
+  function renderYearlyPage() {
+    setLoading();
+    return ensureYearlyIndex()
+      .then(function () {
+        var years = yearlyYears();
+        var keep = state.currentYear && years.indexOf(state.currentYear) !== -1;
+        if (keep && state.yearlyData) {
+          renderPeriodSelect(years, state.currentYear, '年份');
+          renderYearly();
+          return;
+        }
+        if (keep) return loadYearly(state.currentYear);
+        return loadYearlyLatest();
+      })
+      .catch(renderFailure);
+  }
+
+  function renderYearly() {
+    dom.panelTitle.textContent = '年报';
+
+    var p = state.yearlyData || {};
+    var failed = !!state.yearlyData && p.status && p.status !== 'ok';
+    var events = (!failed && Array.isArray(p.top_events)) ? p.top_events.slice() : [];
+    events.sort(byRank);
+
+    var metaParts = [];
+    if (state.currentYear) metaParts.push(state.currentYear + ' 年');
+    if (p.generated_at) metaParts.push('生成于 ' + String(p.generated_at).slice(0, 10));
+    if (!failed && events.length) metaParts.push('年度事件 ' + events.length + ' 条');
+    dom.panelMeta.textContent = metaParts.join(' · ') || EMPTY_TEXT;
+
+    if (failed || !events.length) {
+      dom.results.innerHTML = yearlyEmpty(failed
+        ? '本年度暂无通过来源核验的数据（原因见数据文件）。'
+        : '暂无年报数据，请等待年度汇总任务运行。');
+      return;
+    }
+
+    var trends = Array.isArray(p.yearly_trends_zh) ? p.yearly_trends_zh : [];
+    var keywords = Array.isArray(p.keywords) ? p.keywords.map(keywordLine).filter(Boolean) : [];
+    var risks = Array.isArray(p.risks_zh) ? p.risks_zh : [];
+    var opportunities = Array.isArray(p.opportunities_zh) ? p.opportunities_zh : [];
+
+    var html = '<div class="weekly">';
+
+    if (p.headline_zh) {
+      html +=
+        '<article class="hero">' +
+          '<div class="hero-top">' +
+            '<span class="badge">年度主线</span>' +
+            (state.currentYear ? '<span class="hero-week">' + esc(state.currentYear) + ' 年</span>' : '') +
+          '</div>' +
+          '<h2 class="hero-title">' + esc(p.headline_zh) + '</h2>' +
+        '</article>';
+    }
+
+    html +=
+      '<section class="block block-events">' +
+        '<h2 class="block-title">年度 Top 事件</h2>' +
+        '<ol class="events">' + events.map(yearlyEventHTML).join('') + '</ol>' +
+      '</section>';
+
+    var grid = '';
+    grid += blockHTML('年度趋势', 'block-trend', trends);
+    grid += blockHTML('年度关键词', 'block-watch', keywords);
+    grid += blockHTML('风险', 'block-risk', risks);
+    grid += blockHTML('机会', 'block-opp', opportunities);
+    if (grid) html += '<div class="block-grid">' + grid + '</div>';
+
+    html += '</div>';
+    dom.results.innerHTML = html;
+  }
+
+  function yearlyEventHTML(item, index) {
+    var it = item || {};
+    var cat = CAT_MAP[it.category];
+    var color = CAT_COLOR[it.category] || 'var(--accent)';
+    var score = toScore(it.importance_score);
+    var month = it.month || (it.event_date ? String(it.event_date).slice(0, 7) : '');
+    var sources = yearlySources(it.sources);
+    var rank = Number(it.rank) > 0 ? Number(it.rank) : index + 1;
+
+    return '<li class="event">' +
+      '<span class="event-rank">' + rank + '</span>' +
+      '<div class="event-body" style="--cat:' + color + ';flex:1 1 auto">' +
+        '<div class="event-head">' +
+          (cat ? '<span class="badge">' + esc(cat.label) + '</span>' : '') +
+          (month ? '<span class="src-time">' + esc(month) + '</span>' : '') +
+        '</div>' +
+        '<h3 class="event-title">' + esc(it.title_zh || '（无标题）') + '</h3>' +
+        (it.summary_zh ? '<p class="event-summary">' + esc(it.summary_zh) + '</p>' : '') +
+        (it.why_important_zh ? whyBlockHTML('为什么重要', it.why_important_zh) : '') +
+        (it.impact_zh ? whyBlockHTML('中长期影响', it.impact_zh) : '') +
+        '<div class="event-meta">' +
+          (score !== null ? '<span>重要性 ' + score.toFixed(1) + '</span>' : '') +
+          (it.confidence != null && it.confidence !== ''
+            ? '<span>置信度 ' + esc(toConfidence(it.confidence)) + '</span>' : '') +
+          (it.event_date ? '<time datetime="' + esc(it.event_date) + '">' + esc(it.event_date) + '</time>' : '') +
+        '</div>' +
+        (sources.length
+          ? '<div class="sources">' +
+              '<h3 class="sources-title">来源 · ' + sources.length + '</h3>' +
+              sourcesHTML(sources) +
+            '</div>'
+          : '') +
+        (it.verification_notes
+          ? '<p class="verify"><span class="verify-label">核验说明</span>' + esc(it.verification_notes) + '</p>'
+          : '') +
+      '</div>' +
+    '</li>';
+  }
+
+  /* 年报的 source_type 直接用 A/B 标注等级，先剔除避免与等级徽章重复显示 */
+  function yearlySources(list) {
+    if (!Array.isArray(list)) return [];
+    return list.filter(function (s) { return s && s.name; }).map(function (s) {
+      var copy = {};
+      for (var k in s) {
+        if (Object.prototype.hasOwnProperty.call(s, k)) copy[k] = s[k];
+      }
+      if (/^[ab]$/i.test(String(copy.source_type || ''))) delete copy.source_type;
+      return copy;
+    });
+  }
+
+  function whyBlockHTML(label, text) {
+    return '<div class="why">' +
+      '<span class="why-label">' + esc(label) + '</span>' +
+      '<p class="why-text">' + esc(text) + '</p>' +
+    '</div>';
+  }
+
+  function keywordLine(item) {
+    if (typeof item === 'string') return item;
+    if (!item || typeof item !== 'object') return '';
+    var word = item.word || item.name || item.keyword || '';
+    if (!word) return '';
+    var note = item.note || item.note_zh || item.explain_zh || '';
+    return note ? word + '：' + note : word;
+  }
+
+  function byRank(a, b) {
+    var ra = Number(a && a.rank);
+    var rb = Number(b && b.rank);
+    if (isFinite(ra) && isFinite(rb) && ra !== rb) return ra - rb;
+    var da = String((a && a.event_date) || '');
+    var db = String((b && b.event_date) || '');
+    return da.localeCompare(db);
+  }
+
+  function yearlyEmpty(text) {
+    return '<div class="empty"><p class="empty-title">' + esc(text) + '</p></div>';
   }
 
   /* ---------------- 周期选择 ---------------- */

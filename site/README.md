@@ -34,6 +34,9 @@ http://localhost:8000/site/
    └─ weekly/
       ├─ index.json        # 周次列表
       └─ 2026-W01.json     # 单周数据
+   └─ yearly/
+      ├─ index.json        # 年份列表，前端默认展示最新一年
+      └─ 2025.json         # 单年数据
 ```
 
 ## 数据结构
@@ -105,6 +108,56 @@ http://localhost:8000/site/
 
 `trends / risks / opportunities / watchlist` 里的元素也可以直接写成字符串，前端两种都接受。
 
+### data/yearly/index.json 与 data/yearly/{年份}.json
+
+年报数据位于 `data/yearly/`，由年度汇总任务生成。
+
+```json
+{
+  "updated_at": "2026-01-05T10:00:00+08:00",
+  "years": ["2025"]
+}
+```
+
+```json
+{
+  "year": "2025",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-01-05T10:00:00+08:00",
+  "status": "ok",
+  "headline_zh": "年度主线概括",
+  "top_events": [
+    {
+      "rank": 1,
+      "title_zh": "事件标题",
+      "event_date": "2025-06-01",
+      "month": "2025-06",
+      "category": "model-release",
+      "summary_zh": "摘要",
+      "why_important_zh": "为什么是年度重要事件",
+      "impact_zh": "中长期影响",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        { "name": "来源名称", "url": "https://example.com", "source_type": "A", "is_primary": true, "published_at": "2025-06-01" }
+      ],
+      "verification_notes": "核验说明"
+    }
+  ],
+  "yearly_trends_zh": ["趋势 1"],
+  "keywords": [{ "word": "关键词", "note": "一句话解释" }],
+  "category_stats": { "大模型发布": 1 },
+  "risks_zh": ["风险"],
+  "opportunities_zh": ["机会"],
+  "excluded_notes": []
+}
+```
+
+- `years` 会被前端降序排序，进入「年报」页默认展示最新一年。
+- 年报的 `sources[].source_type` 直接写 `"A"` / `"B"` 表示来源等级，前端不会再重复显示类型文字。
+- `status` 不等于 `"ok"` 时显示「本年度暂无通过来源核验的数据（原因见数据文件）。」；`top_events` 为空时显示「暂无年报数据，请等待年度汇总任务运行。」
+- `yearly_trends_zh / risks_zh / opportunities_zh` 同样支持字符串或对象两种写法；`keywords` 会渲染成「词：解释」。
+
 ## 分类筛选（固定 10 项 + 全部）
 
 | 显示名 | slug |
@@ -128,6 +181,8 @@ http://localhost:8000/site/
 2. 把 `"2026-01-02"` 加进 `data/daily/index.json` 的 `dates` 数组（顺序随意，前端会排序）。
 
 周报同理：新增 `data/weekly/2026-W02.json`，并写入 `data/weekly/index.json` 的 `weeks`。
+
+年报同理：新增 `data/yearly/2026.json`，并把 `"2026"` 写进 `data/yearly/index.json` 的 `years`。
 
 ## 视觉风格
 
