@@ -1209,8 +1209,15 @@ code {
    滑块宽度 = (100% - 6px) / 3，位移 100% / 200% 各自对应第 2、3 档
    ========================================================= */
 .view-tabs-3 {
+  display: flex;
   grid-template-columns: repeat(3, 1fr);
   min-width: 212px;
+}
+
+/* 用 flex 而非 grid 兜底：无论缓存/兼容如何，三个页签都不会掉到第二行 */
+.view-tabs-3 .tab {
+  flex: 1 1 0;
+  min-width: 0;
 }
 
 .view-tabs-3::before {
@@ -1220,6 +1227,6 @@ code {
 .view-tabs[data-active="yearly"]::before { transform: translateX(200%); }
 
 @media (max-width: 379px) {
-  .view-tabs-3 { min-width: 180px; }
-  .view-tabs-3 .tab { padding: 0 4px; font-size: 12.5px; }
+  .view-tabs-3 { min-width: 168px; }
+  .view-tabs-3 .tab { padding: 0 2px; font-size: 12px; }
 }
