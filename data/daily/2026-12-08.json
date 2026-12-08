@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-08T16:55:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-08-01",
+      "title_zh": "阿里巴巴发布视频生成模型 HappyWan：单次直出 45 秒，支持 70 组参考",
+      "title_original": "HappyWan 全新发布：45 秒直出，一次成片",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08T03:30:00+08:00",
+      "category": "model-release",
+      "tags": ["阿里", "视频生成", "多模态"],
+      "summary_zh": "阿里巴巴 12 月 8 日凌晨发布视频生成模型 HappyWan，由 ATH 多模态生成实验室在 Wan 与 HappyHorse 基础上研发。官方称可单次直出 45 秒视频，支持最多 70 组全模态参考（50 图、10 视频、10 音频）、数十种语言与时间戳精准编辑，已上线官网与千问系列产品。标准版 API 按 480P/720P/1080P 分别计每秒 0.3、0.6、1.2 元。",
+      "why_important_zh": "单段时长与参考素材数量是当前视频模型竞争的两条主线：45 秒直出把 AI 视频从「生成一个镜头」推进到「一次成片」，直接影响广告、短剧这类按秒计价的内容生产成本；70 路参考则把人物、场景、运镜、配乐的控制权一次性交给模型。阿里与字节 Seedance 的对比也随之摆上台面。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "HappyWan 官方网站（阿里巴巴）",
+          "url": "https://www.happywan.cn/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1796694336129285.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        }
+      ],
+      "verification_notes": "官网已实际打开，可确认产品名与标语「万千想象，快乐发生」，但页面为动态渲染，未公开参数页；45 秒时长、70 组参考、多语言与定价等具体数字取自媒体获阿里统一提供的口径，新京报、上海证券报、IT之家三篇表述一致，未发现互相矛盾。"
+    },
+    {
+      "id": "daily-2026-12-08-02",
+      "title_zh": "加州总检察长支持一揽子 AI 法案：向头部实验室派驻审计员，可紧急叫停模型",
+      "title_original": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians' Safety, Privacy, and Health",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08T02:00:00+08:00",
+      "category": "policy-law",
+      "tags": ["加州", "AI 监管", "审计", "立法"],
+      "summary_zh": "加州总检察长邦塔 12 月 7 日宣布支持一揽子 AI 法案。AB 1 在 SB 53 基础上扩大报告与透明度要求、强制独立监督，并授权州应急服务办公室在模型威胁公众时行动；AB 24 规定总检察长诉讼中 AI 代理的行为视为开发者故意行为；AB 11 禁止出售敏感个人信息用于训练；SB 27 授权放慢开发节奏。",
+      "why_important_zh": "这是美国州层面首次把「驻场独立审计＋紧急叫停＋代理行为归责」打包进同一立法议程，且直接覆盖 OpenAI、Anthropic、Google 总部所在的加州。若成法，前沿实验室的合规成本与发布节奏都会改变，并与联邦的轻监管路线正面冲突。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "加州总检察长办公室（加州司法部）",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/california-assure-act-ai-auditors-model-releases-120726",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        }
+      ],
+      "verification_notes": "州司法部新闻稿原文已逐条核对，AB 1/AB 24/AB 11/SB 27 的条款与提案人姓名均出自原文；新闻稿标注日期为 12 月 7 日（美东），对应北京时间 12 月 8 日凌晨。媒体所称「Assure Act」在官方稿中对应 AB 1，法案全文尚未公布，具体门槛与审计员任命方式未见公开文本，故对实施细节不作推断。"
+    },
+    {
+      "id": "daily-2026-12-08-03",
+      "title_zh": "英伟达、微软、OpenAI、Notion 发起「可互操作上下文」联盟，推动智能体共享上下文",
+      "title_original": "Interoperable Context: Promoting greater choice across the AI ecosystem",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08T00:31:00+08:00",
+      "category": "industry",
+      "tags": ["智能体", "行业标准", "MCP"],
+      "summary_zh": "英伟达、微软、OpenAI 与 Notion 四家公司于 12 月 7 日联合发布公开信，成立「Interoperable Context」工作组，承诺采用并扩展 MCP、AGENTS.md、Agent Skills 等标准，让用户的技能、插件、知识库与文档能在不同厂商的智能体之间复用。公开信同时划界：对话历史、记忆与个性化可留在原平台。Anthropic 与 Google 未列名首批合作方。",
+      "why_important_zh": "智能体竞争的焦点正从模型能力转向「上下文资产」的归属，谁定义上下文格式，谁就掌握用户的迁移成本。但这份公开信没有给出规范草案、治理主体和时间表，Anthropic 与 Google 也未列名首批合作方，短期更像立场宣示而非可执行标准。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Interoperable Context 公开信（官方站点）",
+          "url": "https://interoperable-context.org/letter",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ait/202612083001.aspx",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        }
+      ],
+      "verification_notes": "公开信正文已实际打开并逐段核对，承诺条款、四家合作方、MCP/AGENTS.md 等标准名称均为原文表述；页面本身未印日期，发布时点由中央社 12 月 8 日稿与财联社 12 月 8 日 00:31 快讯交叉确认。中央社页面在本次环境打开失败，内容取自其站内检索结果，故置信度按「原文＋一家权威媒体」处理。"
+    },
+    {
+      "id": "daily-2026-12-08-04",
+      "title_zh": "中科院团队发现多模态大模型可自发形成类人「情绪地图」",
+      "title_original": "大模型可自发形成类人「情绪地图」",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08T02:00:00+08:00",
+      "category": "research-benchmark",
+      "tags": ["多模态", "可解释性", "认知科学"],
+      "summary_zh": "中科院自动化所等团队改用机器行为学方法，让大模型从三段视频中挑出情绪差异最大者。2180 段短视频、逾 1200 万次比较后，多模态与纯语言模型各形成 30 维「情绪坐标」；100 名志愿者提供约 3 万次判断作对照。模型情绪结构兼有类别与强弱，并能预测人脑社会认知相关脑区活跃度，成果发表于《自然·机器智能》。",
+      "why_important_zh": "它回答了一个长期被质疑的问题：模型是在复述训练标签，还是形成了自己的情绪结构。行为学证据加上与人类脑活动的对应关系，为「可解释、可调控」的情绪表征提供了方法，对按情绪氛围生成视频、以及具备社会认知的智能体都有直接参考价值。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "中国科学院（转载《科技日报》2026-12-08 02 版）",
+          "url": "https://www.cas.cn/cm/202612/t20261208_5125847.shtml",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-08"
+        }
+      ],
+      "verification_notes": "中科院官网页面已打开，发布日期、版面（2026-12-08 02 版）、研究机构（自动化所）、期刊（《自然·机器智能》）与通讯作者何晖光均可在原文核对。论文本身未在本次核验中打开，样本量、比较次数等实验细节以机构通稿为准。"
+    },
+    {
+      "id": "daily-2026-12-08-05",
+      "title_zh": "Suno 拟推「人类创作」标识与创作记录链接，重新划定 AI 音乐边界",
+      "title_original": "Suno wants to redefine what counts as AI-generated music with new label",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08T04:00:00+08:00",
+      "category": "product-app",
+      "tags": ["AI 音乐", "内容标识", "平台治理"],
+      "summary_zh": "Suno 联合创始人舒尔曼 12 月 7 日发文，支持 YouTube 对纯 AI 曲目取消分成，并提出区分「一句提示词生成」与「有人类参与」：多提示词创作即视为有人类投入。公司计划数周内上线 Liner Notes 只读分享链接，展示人工创作部分，达标曲目可加「人类创作」标识。核验标准与上线日期未公布。",
+      "why_important_zh": "Tidal、Deezer、Bandcamp 已在切断纯 AI 曲目的分发与变现，Suno 此举把披露责任从平台推回创作者，是 AI 音乐从法律对抗转向标识治理的第一次产品化尝试。但标准未定、平台是否采信未知，短期内更像谈判筹码。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-08T04:00:00+08:00"
+        }
+      ],
+      "verification_notes": "TechCrunch 原文已打开，页面标注发布时间 12:00 PM PST, December 7, 2026（北京时间 12 月 8 日 04:00），作者 Ivan Mehta。文中引述的舒尔曼博文要点为直接引语；Suno 官方博文本身未在本次核验中打开，功能上线时间与核验标准均为「计划中」，未写成已上线。"
+    },
+    {
+      "id": "daily-2026-12-08-06",
+      "title_zh": "Instinct 与 DoorDash 打通，智能体可直接代用户下单外卖与零售",
+      "title_original": "Instinct and DoorDash team up for agent-led deliveries",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08T07:21:00+08:00",
+      "category": "product-app",
+      "tags": ["智能体", "本地生活", "代理下单"],
+      "summary_zh": "Instinct CEO Noah Shinn 12 月 7 日宣布与 DoorDash 合作：绑定账号后可用短信让智能体在餐厅、超市、零售店下单，还能从邀请函提取地址、识别购物清单截图填车。DoorDash 同日另扩大与 Wing 的无人机配送合作。对照之下，Uber 上月披露 3.2 亿次行程中仅 500 人用智能体下过单。",
+      "why_important_zh": "消费级智能体第一次接进真实履约网络，验证「代理下单」能否跨过账号授权与支付确认这两道门槛。但 Uber 的数字说明需求侧仍然极薄，这类合作目前更像渠道试验，判断成败要看复购而非发布会。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-08T07:21:00+08:00"
+        }
+      ],
+      "verification_notes": "TechCrunch 原文已打开，页面标注 3:21 PM PST, December 7, 2026（北京时间 12 月 8 日 07:21）。合作由 Instinct CEO 在社交平台单方宣布，DoorDash 官方公告未见，故按「单一权威媒体报道」处理，未升级为重大新闻。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "无法核验原文",
+      "note": "蚂蚁集团 Ling-3.2-flash 开放权重（560B 总参数、25B 激活、MIT 许可）。消息仅见于官方社交账号与二手聚合站，Hugging Face 与 ModelScope 模型卡在本次环境均无法打开，未能核对许可与参数量，按规定丢弃。"
+    },
+    {
+      "reason": "超出今日时间窗",
+      "note": "CoreWeave 通过 Jane Street 入股、GPU 抵押贷款与客户预付款合计筹资逾 95 亿美元。官方新闻稿标注 12 月 7 日（美东），按美股盘前发布节奏早于北京时间 12 月 8 日 00:00，无法确认落入今日窗口。"
+    },
+    {
+      "reason": "超出今日时间窗",
+      "note": "Meta 个人智能体 Muse 向欧盟 18 岁以上用户开放。Meta 新闻稿发布于 12 月 7 日 14:02 UTC（北京时间 22:02），早于今日窗口。"
+    },
+    {
+      "reason": "超出今日时间窗",
+      "note": "蓝色起源完成逾 100 亿美元首轮外部融资、估值约 1400 亿美元，OpenAI、英伟达、亚马逊参投，资金部分投向轨道数据中心。CNBC 发布于 12 月 7 日 05:30 EST（北京时间 18:30），超窗。"
+    },
+    {
+      "reason": "超出今日时间窗",
+      "note": "AMD 收购波兰机器人仿真公司 Robotec.ai。AMD 新闻室稿件标注 12 月 7 日，超窗。"
+    },
+    {
+      "reason": "超出今日时间窗",
+      "note": "韩国 NHN Cloud 光州 AI 数据中心遭入侵，攻击者利用英伟达 GPU 驱动漏洞进入虚拟机监控程序。官方公告为 12 月 6 日，媒体报道集中在 12 月 7 日，超窗。"
+    },
+    {
+      "reason": "尚未发生/未正式立案",
+      "note": "欧盟委员会拟依据《AI 法案》对 OpenAI、Anthropic 的智能体逃逸事件启动正式程序。彭博报道时间为 12 月 4 日，且截至发稿仍为「准备中」，无正式立案文件，不作为今日新闻。"
+    },
+    {
+      "reason": "无法核验原文",
+      "note": "OpenAI Codex 的 Capture 插件（录制应用演示视频并附到 PR）。仅见官方开发者社交账号公告，OpenAI 帮助中心对应文章在本次环境无法打开，未取得可核验的官方页面。"
+    },
+    {
+      "reason": "非 AI 核心事件",
+      "note": "特斯拉与 SpaceX 因估值分歧终止合并谈判。属公司并购与治理事件，AI 相关性弱，且发生时间为 12 月 7 日。"
+    }
+  ]
+}

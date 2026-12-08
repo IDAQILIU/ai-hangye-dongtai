@@ -1,0 +1,134 @@
+{
+  "week": "2026-W01",
+  "status": "ok",
+  "title_zh": "2026 年第 1 周 AI 行业周报（示例）",
+  "period": {
+    "start": "2025-12-29",
+    "end": "2026-01-04"
+  },
+  "generated_at": "2026-01-04T21:00:00+08:00",
+  "headline": {
+    "title_zh": "示例新闻：多模态能力与推理成本同时下探，应用侧进入「重做一遍」窗口",
+    "category": "model-release",
+    "summary_zh": "示例数据，用于验证周报页渲染。本周最值得记录的不是单点指标，而是能力提升与价格下降同时发生：长视频理解可用度跨过产品门槛，推理单价继续走低，使得此前因成本被否掉的一批场景重新具备可行性。",
+    "why_important_zh": "示例数据。能力与成本同向变化时，产品决策的约束条件会被重写——过去「做不起」的功能变成「先做出来再优化」，这对中小团队的排期影响大于对头部厂商的影响。",
+    "importance_score": 9.1,
+    "sources": [
+      {
+        "name": "实验室官方博客",
+        "url": "https://example.com/blog/multimodal-v4",
+        "source_type": "official",
+        "is_primary": true,
+        "published_at": "2026-01-01"
+      },
+      {
+        "name": "示例科技媒体",
+        "url": "https://example.com/news/2026-01-01-model",
+        "source_type": "media",
+        "is_primary": false,
+        "published_at": "2026-01-01"
+      }
+    ]
+  },
+  "top_events": [
+    {
+      "id": "d-2026-01-01-001",
+      "title_zh": "示例新闻：新一代多模态大模型发布，长视频理解进入可用区间",
+      "category": "model-release",
+      "summary_zh": "示例数据。三项公开评测刷新自身纪录，API 同步开放，推理价格下降约四成。",
+      "importance_score": 9.1,
+      "event_date": "2026-01-01",
+      "sources": [
+        {
+          "name": "实验室官方博客",
+          "url": "https://example.com/blog/multimodal-v4",
+          "source_type": "official",
+          "is_primary": true,
+          "published_at": "2026-01-01"
+        }
+      ]
+    },
+    {
+      "id": "d-2026-01-01-002",
+      "title_zh": "示例新闻：生成式 AI 内容标识细则公开征求意见",
+      "category": "policy-law",
+      "summary_zh": "示例数据。要求显式与隐式双标识，明确平台、模型方与分发渠道责任边界，反馈期 30 天。",
+      "importance_score": 8.4,
+      "event_date": "2026-01-01",
+      "sources": [
+        {
+          "name": "监管机构官网公告",
+          "url": "https://example.com/regulations/ai-labeling-draft",
+          "source_type": "official",
+          "is_primary": true,
+          "published_at": "2026-01-01"
+        }
+      ]
+    },
+    {
+      "id": "d-2026-01-01-003",
+      "title_zh": "示例新闻：新一代 AI 加速卡进入量产，显存带宽提升约 1.8 倍",
+      "category": "infra-chip",
+      "summary_zh": "示例数据。同等功耗下训练吞吐提升约 1.5 倍，首批产能已被云厂商预定。",
+      "importance_score": 7.6,
+      "event_date": "2026-01-01",
+      "sources": [
+        {
+          "name": "厂商产品公告",
+          "url": "https://example.com/products/accelerator-x2",
+          "source_type": "official",
+          "is_primary": true,
+          "published_at": "2026-01-01"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "title_zh": "推理价格战延续，成本优势向工程优化转移",
+      "detail_zh": "示例数据。单价下降后，模型本身的价差被压缩，缓存策略、批处理与路由调度的工程收益占比上升，采购决策从「选最便宜的模型」转向「按任务分层路由」。"
+    },
+    {
+      "title_zh": "多模态从「看懂」走向「看懂过程」",
+      "detail_zh": "示例数据。长时序理解让视频类场景从抽帧+摘要的拼接方案，转向端到端处理，产品侧的交互设计需要重做。"
+    },
+    {
+      "title_zh": "合规能力开始进入产品需求文档",
+      "detail_zh": "示例数据。内容标识、日志留存、可追溯性从法务条款变成研发排期项，早期介入的团队上线周期更可控。"
+    }
+  ],
+  "risks": [
+    {
+      "title_zh": "评测数字缺少第三方复现",
+      "detail_zh": "示例数据。本周多项性能结论来自厂商自测，横向对比时容易高估实际收益，建议以自有任务集小样本验证后再做容量规划。"
+    },
+    {
+      "title_zh": "合规细则落地节奏不确定",
+      "detail_zh": "示例数据。征求意见稿到正式实施之间可能存在条款调整，若按草案一次性改造，存在返工风险。"
+    }
+  ],
+  "opportunities": [
+    {
+      "title_zh": "长视频理解打开新的内容处理场景",
+      "detail_zh": "示例数据。课程录制、庭审记录、工业巡检视频等长时序素材，可用单一模型完成切分、检索与问答，替代原先多模型串联方案。"
+    },
+    {
+      "title_zh": "中小团队的产品窗口重新打开",
+      "detail_zh": "示例数据。成本下降使得「先做完整功能、再优化单价」成为可行路径，早期以体验取胜的策略重新成立。"
+    }
+  ],
+  "watchlist": [
+    {
+      "title_zh": "新加速卡的实际交付与适配进度",
+      "detail_zh": "示例数据。关注首批客户的实际吞吐数据，以及主流训练框架的适配完成度。"
+    },
+    {
+      "title_zh": "内容标识的检测手段是否可验证",
+      "detail_zh": "示例数据。隐式标识若无可靠的检测与验证工具，执行层面容易流于形式。"
+    },
+    {
+      "title_zh": "开源社区的复现结果",
+      "detail_zh": "示例数据。若第三方在两周内给出接近官方的复现数据，本周结论的可信度将显著提升。"
+    }
+  ]
+}

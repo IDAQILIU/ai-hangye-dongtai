@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="AI 行业动态：每日精选与周报，仅展示通过来源核验的内容。">
+<title>AI 行业动态 · 每日精选与周报</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="app-header">
+  <div class="header-inner">
+    <a class="brand" href="./index.html" aria-label="AI 行业动态 首页">
+      <span class="brand-mark" aria-hidden="true">AI</span>
+      <span class="brand-copy">
+        <span class="brand-title">AI 行业动态</span>
+        <span class="brand-sub">来源核验 · 每日精选</span>
+      </span>
+    </a>
+
+    <div class="view-tabs" role="tablist" aria-label="内容视图" data-active="daily">
+      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-view="daily">每日动态</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-view="weekly">周报</button>
+    </div>
+
+    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer" aria-label="打开搜索与筛选">
+      <svg class="menu-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h9"/></svg>
+      <span class="menu-label">筛选</span>
+    </button>
+  </div>
+</header>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="toolbar" id="drawer" aria-label="搜索与筛选面板">
+  <div class="toolbar-head">
+    <h2 class="toolbar-title">搜索与筛选</h2>
+    <button type="button" class="close-btn" id="closeBtn">收起</button>
+  </div>
+
+  <div class="search">
+    <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="M13.6 13.6 17 17"/></svg>
+    <input id="searchInput" type="search" inputmode="search" autocomplete="off" placeholder="搜索标题、摘要、标签" aria-label="搜索新闻">
+    <button type="button" class="search-clear" id="searchClear" aria-label="清空搜索" hidden>&times;</button>
+  </div>
+
+  <div class="chips" id="chips" role="group" aria-label="分类筛选"></div>
+</aside>
+
+<main class="main" id="main">
+  <div class="panel-head">
+    <div class="panel-titles">
+      <h1 class="panel-title" id="panelTitle">每日动态</h1>
+      <p class="panel-meta" id="panelMeta">正在加载…</p>
+    </div>
+    <div class="panel-actions">
+      <label class="select-wrap">
+        <span class="select-label" id="periodLabel">日期</span>
+        <select id="periodSelect" aria-label="选择日期或周次"></select>
+      </label>
+      <button type="button" class="refresh-btn" id="refreshBtn">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.2 10a6.2 6.2 0 1 1-1.9-4.4"/><path d="M16.4 4.2v4h-4"/></svg>
+        <span>刷新</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="results" id="results" aria-live="polite"></div>
+</main>
+
+<footer class="site-footer">
+  <p>仅收录通过来源核验的内容 · 每条新闻标注来源等级与置信度</p>
+  <p class="footer-dim">数据目录：<code>data/daily</code> · <code>data/weekly</code></p>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>

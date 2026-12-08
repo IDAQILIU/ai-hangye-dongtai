@@ -1,0 +1,89 @@
+{
+  "date": "2026-01-01",
+  "status": "ok",
+  "generated_at": "2026-01-01T20:30:00+08:00",
+  "stats": {
+    "total": 3,
+    "verified": 3,
+    "rejected": 0
+  },
+  "items": [
+    {
+      "id": "d-2026-01-01-001",
+      "title_zh": "示例新闻：某头部实验室发布新一代多模态大模型，长视频理解能力明显提升",
+      "category": "model-release",
+      "tags": ["大模型", "多模态", "长视频", "API 降价"],
+      "summary_zh": "示例数据，用于验证页面渲染。该模型在长视频理解、跨模态检索与工具调用三项公开评测上刷新自身纪录，同步开放 API 与开发者控制台，官方公布的推理价格较上一代下降约四成。",
+      "why_important_zh": "示例数据。多模态能力从「看懂单张图片」推进到「看懂长时序过程」，会直接影响内容审核、工业质检、教育培训三类场景的产品形态；同步降价说明推理成本竞争进一步加剧，中小团队的接入门槛继续下移。",
+      "importance_score": 9.1,
+      "confidence": 0.86,
+      "sources": [
+        {
+          "name": "实验室官方博客",
+          "url": "https://example.com/blog/multimodal-v4",
+          "source_type": "official",
+          "is_primary": true,
+          "published_at": "2026-01-01"
+        },
+        {
+          "name": "示例科技媒体",
+          "url": "https://example.com/news/2026-01-01-model",
+          "source_type": "media",
+          "is_primary": false,
+          "published_at": "2026-01-01"
+        }
+      ],
+      "verification_notes": "官方博客为一手信源，参数与定价信息可直接核对；媒体稿内容与官方口径一致。评测成绩目前仅来自官方自测，尚无第三方复现，因此置信度未给满分。",
+      "event_date": "2026-01-01"
+    },
+    {
+      "id": "d-2026-01-01-002",
+      "title_zh": "示例新闻：监管机构就生成式 AI 内容标识发布实施细则征求意见稿",
+      "category": "policy-law",
+      "tags": ["监管", "内容标识", "征求意见稿", "合规"],
+      "summary_zh": "示例数据，用于验证页面渲染。细则要求生成式 AI 服务在图片、音视频与文本输出中提供显式与隐式两类标识，并明确平台方、模型方与分发渠道的责任边界，意见反馈期为 30 天。",
+      "why_important_zh": "示例数据。标识义务从原则性要求落到可执行的技术规范，直接影响产品上线前的合规改造工作量；同时为内容平台提供了统一的责任划分依据，可能改变现有审核链路的分工。",
+      "importance_score": 8.4,
+      "confidence": 0.78,
+      "sources": [
+        {
+          "name": "监管机构官网公告",
+          "url": "https://example.com/regulations/ai-labeling-draft",
+          "source_type": "official",
+          "is_primary": true,
+          "published_at": "2026-01-01"
+        },
+        {
+          "name": "示例法律解读专栏",
+          "url": "https://example.com/analysis/ai-labeling",
+          "source_type": "media",
+          "is_primary": false,
+          "published_at": "2026-01-01"
+        }
+      ],
+      "verification_notes": "公告原文可查，条款摘要已与原文逐条比对。仍处征求意见阶段，最终文本可能调整，故置信度按阶段性文件处理。",
+      "event_date": "2026-01-01"
+    },
+    {
+      "id": "d-2026-01-01-003",
+      "title_zh": "示例新闻：新一代 AI 加速卡进入量产，单卡显存带宽提升约 1.8 倍",
+      "category": "infra-chip",
+      "tags": ["算力", "加速卡", "量产", "显存带宽"],
+      "summary_zh": "示例数据，用于验证页面渲染。厂商称新卡在同等功耗下训练吞吐提升约 1.5 倍，首批产能已被云厂商预定，开发者侧按季度开放申请。",
+      "why_important_zh": "示例数据。显存带宽是长上下文与大规模推理的主要瓶颈之一，带宽提升会直接改变单位 token 成本曲线；但产能与生态适配仍是落地速度的关键变量，短期影响有限。",
+      "importance_score": 7.6,
+      "confidence": 0.71,
+      "sources": [
+        {
+          "name": "厂商产品公告",
+          "url": "https://example.com/products/accelerator-x2",
+          "source_type": "official",
+          "is_primary": true,
+          "published_at": "2026-01-01"
+        }
+      ],
+      "verification_notes": "性能数字来自厂商白皮书，缺少独立实测；产能与交付时间仅有厂商单方表述，按 B 级信息对待。",
+      "event_date": "2026-01-01"
+    }
+  ]
+}
