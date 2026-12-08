@@ -90,6 +90,9 @@
     dom.panelMeta = document.getElementById('panelMeta');
     dom.periodSelect = document.getElementById('periodSelect');
     dom.periodLabel = document.getElementById('periodLabel');
+    dom.selectWrap = document.getElementById('selectWrap');
+    dom.dateWrap = document.getElementById('dateWrap');
+    dom.dateInput = document.getElementById('dateInput');
     dom.refreshBtn = document.getElementById('refreshBtn');
 
     buildChips();
@@ -126,15 +129,29 @@
 
     dom.periodSelect.addEventListener('change', function (e) {
       var value = e.target.value;
-      if (state.view === 'daily') {
-        state.dailyDate = value;
-        renderDaily();
-      } else if (state.view === 'weekly') {
+      if (state.view === 'weekly') {
         state.week = value;
         renderWeekly();
-      } else {
+      } else if (state.view === 'yearly') {
         loadYearly(value);
       }
+    });
+
+    /* 日期改为日历选择：整块胶囊都可点击唤出日历 */
+    dom.dateWrap.addEventListener('click', function (e) {
+      if (e.target === dom.dateInput) return;
+      if (dom.dateInput.showPicker) {
+        try { dom.dateInput.showPicker(); } catch (err) { /* 已展开或浏览器不支持 */ }
+      } else {
+        dom.dateInput.focus();
+      }
+    });
+
+    dom.dateInput.addEventListener('change', function (e) {
+      var value = e.target.value;
+      if (!value) return;
+      state.dailyDate = value;
+      renderDaily();
     });
 
     dom.refreshBtn.addEventListener('click', function () {
@@ -283,14 +300,13 @@
     return ensureDailyIndex()
       .then(function () {
         if (!state.dailyDates.length) throw new Error('日报索引为空');
-        if (!state.dailyDate || state.dailyDates.indexOf(state.dailyDate) === -1) {
-          state.dailyDate = state.dailyDates[0];
-        }
-        return getJSON(DATA_BASE + '/daily/' + state.dailyDate + '.json');
+        if (!state.dailyDate) state.dailyDate = state.dailyDates[0];
+        return getJSON(DATA_BASE + '/daily/' + state.dailyDate + '.json')
+          .catch(function () { return { status: 'missing', items: [] }; });
       })
       .then(function (payload) {
         state.dailyPayload = payload || {};
-        renderPeriodSelect(state.dailyDates, state.dailyDate, '日期');
+        renderPeriodSelect(state.dailyDates, state.dailyDate, '日期', 'date');
         renderDailyCards();
       })
       .catch(renderFailure);
@@ -301,11 +317,16 @@
 
     var payload = state.dailyPayload || {};
     var items = Array.isArray(payload.items) ? payload.items : [];
-    var failed = !state.dailyPayload || (payload.status && payload.status !== 'ok');
-    var list = failed ? [] : items.filter(matches).sort(byImportance);
+    var missing = payload.status === 'missing';
+    var failed = !state.dailyPayload || (payload.status && payload.status !== 'ok' && !missing);
+    var list = (failed || missing) ? [] : items.filter(matches).sort(byImportance);
 
-    updateDailyMeta(items.length, list.length, failed);
+    updateDailyMeta(items.length, list.length, failed, missing);
 
+    if (missing) {
+      dom.results.innerHTML = emptyState('该日期没有日报数据（未生成 data/daily/' + state.dailyDate + '.json）。可查看的日期：' + availableDateHint());
+      return;
+    }
     if (!list.length) {
       dom.results.innerHTML = emptyState(failed ? '该日期的数据未通过核验或暂时不可用。' : '');
       return;
@@ -313,11 +334,20 @@
     dom.results.innerHTML = '<div class="cards">' + list.map(cardHTML).join('') + '</div>';
   }
 
-  function updateDailyMeta(total, shown, failed) {
+  function availableDateHint() {
+    var dates = state.dailyDates || [];
+    if (!dates.length) return '暂无';
+    var head = dates.slice(0, 5).join('、');
+    return dates.length > 5 ? head + ' 等 ' + dates.length + ' 天' : head;
+  }
+
+  function updateDailyMeta(total, shown, failed, missing) {
     var parts = [];
     if (state.dailyDate) parts.push(state.dailyDate);
     if (failed) {
       parts.push('状态：未通过核验');
+    } else if (missing) {
+      parts.push('该日期暂无数据');
     } else {
       parts.push('共 ' + total + ' 条' + (shown !== total ? ' · 命中 ' + shown + ' 条' : ''));
     }
@@ -778,7 +808,18 @@
   }
 
   /* ---------------- 周期选择 ---------------- */
-  function renderPeriodSelect(list, current, label) {
+  function renderPeriodSelect(list, current, label, mode) {
+    var useDatePicker = mode === 'date';
+
+    dom.dateWrap.hidden = !useDatePicker;
+    dom.selectWrap.hidden = useDatePicker;
+
+    if (useDatePicker) {
+      if (current) dom.dateInput.value = current;
+      dom.dateInput.disabled = !(list && list.length);
+      return;
+    }
+
     dom.periodLabel.textContent = label;
     if (!list || !list.length) {
       dom.periodSelect.innerHTML = '<option value="">—</option>';

@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="AI 行业动态：每日精选与周报，仅展示通过来源核验的内容。">
 <title>AI 行业动态 · 每日精选与周报</title>
-<link rel="stylesheet" href="./styles.css?v=3">
+<link rel="stylesheet" href="./styles.css?v=4">
 </head>
 <body>
 <a class="skip-link" href="#main">跳到主要内容</a>
@@ -58,8 +58,12 @@
       <p class="panel-meta" id="panelMeta">正在加载…</p>
     </div>
     <div class="panel-actions">
-      <label class="select-wrap">
-        <span class="select-label" id="periodLabel">日期</span>
+      <div class="select-wrap select-wrap--date" id="dateWrap">
+        <label class="select-label" for="dateInput">日期</label>
+        <input type="date" id="dateInput" aria-label="选择日期" autocomplete="off">
+      </div>
+      <label class="select-wrap" id="selectWrap" hidden>
+        <span class="select-label" id="periodLabel">周次</span>
         <select id="periodSelect" aria-label="选择日期或周次"></select>
       </label>
       <button type="button" class="refresh-btn" id="refreshBtn">
@@ -77,6 +81,6 @@
   <p class="footer-dim">数据目录：<code>data/daily</code> · <code>data/weekly</code> · <code>data/yearly</code></p>
 </footer>
 
-<script src="./app.js?v=3"></script>
+<script src="./app.js?v=4"></script>
 </body>
 </html>
