@@ -1,0 +1,113 @@
+{
+  "year": "2025",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-01-05T10:00:00+08:00",
+  "status": "ok",
+  "headline_zh": "示例：2025年AI行业主线概括——模型能力继续上行，竞争重心从「谁的模型更强」转向「谁能把模型装进真实工作流」。",
+  "top_events": [
+    {
+      "rank": 1,
+      "title_zh": "示例年度事件：主力模型完成一次代际升级，长上下文与工具调用成为标配",
+      "event_date": "2025-06-01",
+      "month": "2025-06",
+      "category": "model-release",
+      "summary_zh": "示例摘要：某头部厂商发布新一代主力模型，上下文窗口显著拉长，原生工具调用与结构化输出成为默认能力，定价同步下调。",
+      "why_important_zh": "示例：能力提升本身不稀奇，真正改变格局的是「够用且便宜」——它把此前只在演示里成立的业务流程变成了可规模化部署的方案。",
+      "impact_zh": "示例：中长期看，模型层同质化加速，议价能力向掌握场景与数据的一方转移；中小团队的自研模型空间被进一步压缩。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "示例来源（官方发布页）",
+          "url": "https://example.com/model-release-2025",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2025-06-01"
+        },
+        {
+          "name": "示例来源（行业媒体报道）",
+          "url": "https://example.com/news/model-release-2025",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2025-06-01"
+        }
+      ],
+      "verification_notes": "示例核验说明：官方发布页为一手来源；媒体报道用于交叉印证发布价格与开放区域，两处口径一致。"
+    },
+    {
+      "rank": 2,
+      "title_zh": "示例年度事件：监管框架落地，模型训练数据与生成内容标识成为硬性要求",
+      "event_date": "2025-09-15",
+      "month": "2025-09",
+      "category": "policy-law",
+      "summary_zh": "示例摘要：某司法辖区通过配套规则，要求生成式模型披露训练数据来源、对合成内容加注标识，并明确责任主体。",
+      "why_important_zh": "示例：这是把「原则性表态」落到可执法条款的一步，合规成本从法务部门扩散到产品与工程实现环节。",
+      "impact_zh": "示例：中长期会催生合规工具链（水印、溯源、审计日志）的独立市场，同时抬高小团队进入门槛。",
+      "importance_score": 8,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "示例来源（监管机构公告）",
+          "url": "https://example.com/regulation-2025",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2025-09-15"
+        }
+      ],
+      "verification_notes": "示例核验说明：以监管机构公告原文为准；生效日期与过渡期条款已逐条比对，未采用二手解读。"
+    },
+    {
+      "rank": 3,
+      "title_zh": "示例年度事件：算力供给结构变化，推理成本一年内下降一个量级",
+      "event_date": "2025-11-20",
+      "month": "2025-11",
+      "category": "infra-chip",
+      "summary_zh": "示例摘要：专用推理芯片放量叠加调度优化，主流模型单位推理成本较年初大幅下降，推理侧支出首次超过训练侧。",
+      "why_important_zh": "示例：成本曲线决定了应用能铺多宽——推理便宜一个量级，意味着此前算不过账的场景开始成立。",
+      "impact_zh": "示例：中长期看，行业瓶颈从「买不到卡」转为「找不到愿意付费的场景」，算力议价权部分回落到需求方。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "示例来源（厂商财报电话会）",
+          "url": "https://example.com/earnings-2025q3",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2025-11-20"
+        },
+        {
+          "name": "示例来源（研究机构测算）",
+          "url": "https://example.com/research/inference-cost-2025",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2025-11-22"
+        }
+      ],
+      "verification_notes": "示例核验说明：成本降幅采用财报披露口径；研究机构测算方法不同，量级一致但具体倍数取保守值。"
+    }
+  ],
+  "yearly_trends_zh": [
+    "示例趋势1：竞争重心从模型能力榜单转向工作流渗透率，「能不能用起来」取代「跑分多少」成为采购依据。",
+    "示例趋势2：推理成本快速下降，应用侧试错成本随之降低，长尾场景开始出现正向单位经济模型。",
+    "示例趋势3：合规从软性倡议转为可执法条款，标识、溯源、审计成为产品必备组件。"
+  ],
+  "keywords": [
+    { "word": "示例关键词·推理成本", "note": "示例：单位 token 的推理开销，衡量应用能否规模化铺开的关键指标。" },
+    { "word": "示例关键词·内容标识", "note": "示例：对 AI 生成内容加注可识别标记，是监管落地的主要抓手。" },
+    { "word": "示例关键词·工具调用", "note": "示例：模型调用外部函数与系统的能力，决定其能否进入真实业务流程。" }
+  ],
+  "category_stats": {
+    "大模型发布": 1,
+    "监管政策与法律": 1,
+    "芯片算力与基础设施": 1
+  },
+  "risks_zh": [
+    "示例风险：模型层同质化后价格战加剧，供应商毛利承压，服务质量与稳定性可能下滑。",
+    "示例风险：合规要求细化但执法口径尚不统一，跨境业务面临重复合规成本。"
+  ],
+  "opportunities_zh": [
+    "示例机会：合规工具链（水印、溯源、审计日志）存在独立建产品窗口。",
+    "示例机会：推理成本下行释放长尾场景，垂直行业的小团队可用更小预算验证需求。"
+  ],
+  "excluded_notes": []
+}
