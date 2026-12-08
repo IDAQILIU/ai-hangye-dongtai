@@ -1282,3 +1282,148 @@ code {
     opacity: 0.7;
   }
 }
+
+/* =========================================================
+   筛选条：单行分类 + 「更多」下拉 + 选中数量角标
+   （桌面：搜索与标签同一行；移动：抽屉内换行平铺）
+   ========================================================= */
+.chip-text {
+  display: inline-block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chip-count {
+  display: none;
+  margin-left: 7px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.24);
+  color: inherit;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 17px;
+  text-align: center;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.chip.is-active .chip-count { display: inline-block; }
+.chip-count[hidden] { display: none; }
+
+.chip-chev {
+  flex: 0 0 auto;
+  width: 11px;
+  height: 11px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.2s var(--ease);
+}
+
+.chips-more.is-open .chip-chev { transform: rotate(180deg); }
+
+/* ---------- 桌面：单行、等高、同一基线 ---------- */
+@media (min-width: 1024px) {
+  .toolbar {
+    flex-wrap: nowrap;
+    align-items: center;
+    padding: 10px 12px;
+    margin: 10px auto 0;
+    background: var(--bg-elev);
+    border: 1px solid var(--hairline);
+    border-radius: 16px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  }
+
+  .search { flex: 0 1 240px; min-width: 148px; }
+  .search input { min-height: 40px; font-size: 14px; }
+
+  .chips {
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 5px;
+    min-width: 0;
+  }
+
+  .chip {
+    flex: 0 0 auto;
+    height: 32px;
+    min-height: 32px;
+    padding: 0 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+
+  .chip.is-active {
+    background: var(--text);
+    color: var(--bg);
+    font-weight: 600;
+  }
+
+  .chips-more {
+    position: relative;
+    display: inline-flex;
+    flex: 0 0 auto;
+  }
+
+  .chip-more { gap: 5px; }
+  .chip-more .chip-text { max-width: 76px; }
+
+  .more-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    z-index: 45;
+    display: none;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 208px;
+    padding: 6px;
+    border-radius: 14px;
+    border: 1px solid var(--hairline);
+    background: var(--bg-elev);
+    box-shadow: var(--shadow-sheet);
+  }
+
+  .chips-more.is-open .more-menu { display: flex; }
+
+  .more-menu .chip {
+    justify-content: flex-start;
+    width: 100%;
+    height: 34px;
+    min-height: 34px;
+    padding: 0 11px;
+    background: transparent;
+    color: var(--text-2);
+    font-size: 13px;
+  }
+
+  .more-menu .chip:hover { background: var(--fill-3); color: var(--text); }
+  .more-menu .chip.is-active { background: var(--text); color: var(--bg); }
+}
+
+@media (min-width: 1280px) {
+  .search { flex: 0 1 264px; }
+  .chips { gap: 8px; }
+  .chip { padding: 0 13px; font-size: 13px; }
+  .chip-more .chip-text { max-width: 120px; }
+}
+
+/* ---------- 移动：抽屉内全部平铺，无需「更多」 ---------- */
+@media (max-width: 1023px) {
+  .chips-more,
+  .more-menu { display: contents; }
+  .chip-more { display: none; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .chip.is-active .chip-count { background: rgba(0, 0, 0, 0.16); }
+}

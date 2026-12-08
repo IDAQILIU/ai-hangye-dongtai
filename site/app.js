@@ -24,6 +24,10 @@
   var CAT_MAP = {};
   CATEGORIES.forEach(function (c) { CAT_MAP[c.slug] = c; });
 
+  /* 常用分类留在主栏（单行），低频分类收进「更多」 */
+  var CHIP_PRIMARY = ['all', 'model-release', 'product-app', 'industry', 'funding-ma', 'policy-law', 'robotics'];
+  var CHIP_SECONDARY = ['infra-chip', 'research-benchmark', 'tips-opinion', 'safety-ethics'];
+
   var CAT_COLOR = {
     'model-release': '#2563eb',
     'product-app': '#0ea5e9',
@@ -198,26 +202,122 @@
   }
 
   /* ---------------- 分类 chips ---------------- */
+  function chipButton(slug) {
+    var c = CAT_MAP[slug];
+    if (!c) return '';
+    var active = slug === state.category;
+    return '<button type="button" class="chip' + (active ? ' is-active' : '') + '"' +
+      ' data-slug="' + esc(slug) + '" aria-pressed="' + active + '">' +
+      '<span class="chip-text">' + esc(c.label) + '</span>' +
+      '<span class="chip-count" hidden></span>' +
+      '</button>';
+  }
+
   function buildChips() {
-    var html = CATEGORIES.map(function (c) {
-      var active = c.slug === state.category;
-      return '<button type="button" class="chip' + (active ? ' is-active' : '') + '"' +
-        ' data-slug="' + esc(c.slug) + '" aria-pressed="' + active + '">' + esc(c.label) + '</button>';
-    }).join('');
-    dom.chips.innerHTML = html;
+    dom.chips.innerHTML =
+      CHIP_PRIMARY.map(chipButton).join('') +
+      '<span class="chips-more" id="chipsMore">' +
+        '<button type="button" class="chip chip-more" id="moreBtn" aria-expanded="false" aria-haspopup="true" aria-label="更多分类">' +
+          '<span class="chip-text" id="moreLabel">更多</span>' +
+          '<svg class="chip-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>' +
+        '</button>' +
+        '<span class="more-menu" id="moreMenu" role="group" aria-label="更多分类">' +
+          CHIP_SECONDARY.map(chipButton).join('') +
+        '</span>' +
+      '</span>';
+
+    dom.chipsMore = document.getElementById('chipsMore');
+    dom.moreBtn = document.getElementById('moreBtn');
+    dom.moreLabel = document.getElementById('moreLabel');
 
     dom.chips.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('.chip-more')) {
+        toggleMore();
+        return;
+      }
       var btn = e.target.closest ? e.target.closest('.chip') : null;
       if (!btn) return;
-      state.category = btn.dataset.slug || 'all';
-      Array.prototype.forEach.call(dom.chips.children, function (b) {
-        var isActive = b === btn;
-        b.classList.toggle('is-active', isActive);
-        b.setAttribute('aria-pressed', String(isActive));
-      });
-      renderCurrent();
-      if (!isDesktop()) closeDrawer(false);
+      selectCategory(btn.dataset.slug || 'all');
     });
+
+    document.addEventListener('click', function (e) {
+      if (!dom.chips.contains(e.target)) closeMore();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeMore();
+    });
+
+    syncChips();
+  }
+
+  function selectCategory(slug) {
+    state.category = slug;
+    closeMore();
+    syncChips();
+    renderCurrent();
+    if (!isDesktop()) closeDrawer(false);
+  }
+
+  function toggleMore() {
+    if (!dom.chipsMore) return;
+    var open = dom.chipsMore.classList.toggle('is-open');
+    dom.moreBtn.setAttribute('aria-expanded', String(open));
+  }
+
+  function closeMore() {
+    if (!dom.chipsMore) return;
+    dom.chipsMore.classList.remove('is-open');
+    if (dom.moreBtn) dom.moreBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  /* 角标数量：当前视图的数据池里，各分类实际条数 */
+  function currentPool() {
+    if (state.view === 'daily') return (state.dailyPayload && state.dailyPayload.items) || [];
+    if (state.view === 'weekly') return (state.weeklyPayload && state.weeklyPayload.top_events) || [];
+    if (state.view === 'yearly') return (state.yearlyData && state.yearlyData.top_events) || [];
+    return [];
+  }
+
+  function chipCounts() {
+    var pool = currentPool();
+    var map = { all: 0 };
+    pool.forEach(function (item) {
+      map.all++;
+      var key = item && item.category;
+      if (key) map[key] = (map[key] || 0) + 1;
+    });
+    return map;
+  }
+
+  function syncChips() {
+    if (!dom.chips) return;
+    var counts = chipCounts();
+    var activeIsSub = CHIP_SECONDARY.indexOf(state.category) !== -1;
+
+    Array.prototype.forEach.call(dom.chips.querySelectorAll('.chip[data-slug]'), function (btn) {
+      var slug = btn.dataset.slug;
+      var on = slug === state.category;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', String(on));
+
+      var badge = btn.querySelector('.chip-count');
+      if (!badge) return;
+      var n = counts[slug];
+      if (on && typeof n === 'number') {
+        badge.textContent = String(n);
+        badge.hidden = false;
+      } else {
+        badge.textContent = '';
+        badge.hidden = true;
+      }
+    });
+
+    if (dom.moreBtn) {
+      dom.moreBtn.classList.toggle('is-active', activeIsSub);
+      dom.moreLabel.textContent = activeIsSub && CAT_MAP[state.category] ? CAT_MAP[state.category].label : '更多';
+      dom.moreBtn.setAttribute('aria-label', activeIsSub ? '更多分类，当前：' + CAT_MAP[state.category].label : '更多分类');
+    }
   }
 
   /* ---------------- 数据读取 ---------------- */
@@ -322,6 +422,7 @@
     var list = (failed || missing) ? [] : items.filter(matches).sort(byImportance);
 
     updateDailyMeta(items.length, list.length, failed, missing);
+    syncChips();
 
     if (missing) {
       dom.results.innerHTML = emptyState('该日期没有日报数据（未生成 data/daily/' + state.dailyDate + '.json）。可查看的日期：' + availableDateHint());
@@ -365,6 +466,10 @@
     var da = String((a && a.event_date) || '');
     var db = String((b && b.event_date) || '');
     return db.localeCompare(da);
+  }
+
+  function isFiltering() {
+    return state.category !== 'all' || !!state.query;
   }
 
   function matches(item) {
@@ -489,7 +594,7 @@
     var p = state.weeklyPayload || {};
     var failed = !state.weeklyPayload || (p.status && p.status !== 'ok');
     var headline = (!failed && p.headline && typeof p.headline === 'object') ? p.headline : null;
-    var topEvents = (!failed && Array.isArray(p.top_events)) ? p.top_events : [];
+    var topEvents = (!failed && Array.isArray(p.top_events)) ? p.top_events.filter(matches) : [];
     var trends = (!failed && pickPoints(p, ['trends'])) || [];
     var risks = (!failed && pickPoints(p, ['risks'])) || [];
     var opportunities = (!failed && pickPoints(p, ['opportunities'])) || [];
@@ -504,9 +609,12 @@
     if (period) metaParts.push(period);
     if (!failed) metaParts.push('Top 事件 ' + topEvents.length + ' 条');
     dom.panelMeta.textContent = metaParts.join(' · ') || EMPTY_TEXT;
+    syncChips();
 
     if (failed || (!headline && !topEvents.length)) {
-      dom.results.innerHTML = emptyState(failed ? '该周报未通过核验或暂时不可用。' : '');
+      dom.results.innerHTML = emptyState(failed
+        ? '该周报未通过核验或暂时不可用。'
+        : (isFiltering() ? '该筛选条件下本周暂无事件。' : ''));
       return;
     }
 
@@ -675,7 +783,7 @@
 
     var p = state.yearlyData || {};
     var failed = !!state.yearlyData && p.status && p.status !== 'ok';
-    var events = (!failed && Array.isArray(p.top_events)) ? p.top_events.slice() : [];
+    var events = (!failed && Array.isArray(p.top_events)) ? p.top_events.filter(matches) : [];
     events.sort(byRank);
 
     var metaParts = [];
@@ -683,11 +791,12 @@
     if (p.generated_at) metaParts.push('生成于 ' + String(p.generated_at).slice(0, 10));
     if (!failed && events.length) metaParts.push('年度事件 ' + events.length + ' 条');
     dom.panelMeta.textContent = metaParts.join(' · ') || EMPTY_TEXT;
+    syncChips();
 
     if (failed || !events.length) {
       dom.results.innerHTML = yearlyEmpty(failed
         ? '本年度暂无通过来源核验的数据（原因见数据文件）。'
-        : '暂无年报数据，请等待年度汇总任务运行。');
+        : (isFiltering() ? '该筛选条件下暂无年度事件。' : '暂无年报数据，请等待年度汇总任务运行。'));
       return;
     }
 
