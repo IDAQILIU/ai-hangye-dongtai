@@ -626,10 +626,18 @@
     return Math.max(0, Math.min(10, n));
   }
 
+  var CONFIDENCE_LABEL = {
+    'very high': '很高', 'high': '高', 'medium-high': '偏高', 'medium': '中',
+    'medium-low': '偏低', 'low': '低', 'very low': '很低',
+    'verified': '已核验', 'unverified': '未核验'
+  };
+
   function toConfidence(value) {
     if (typeof value === 'string' && value.trim()) {
       var text = value.trim();
-      if (!/^\d+(\.\d+)?$/.test(text)) return text;
+      if (!/^\d+(\.\d+)?$/.test(text)) {
+        return CONFIDENCE_LABEL[text.toLowerCase()] || text;
+      }
       value = Number(text);
     }
     var n = Number(value);
