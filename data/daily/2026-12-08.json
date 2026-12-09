@@ -1,17 +1,98 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T16:55:00+08:00",
+  "generated_at": "2026-12-09T09:35:00+08:00",
   "status": "ok",
   "items": [
     {
       "id": "daily-2026-12-08-01",
+      "title_zh": "欧盟首次把云服务纳入《数字市场法》：AWS 与 Azure 被认定为首批云「守门人」",
+      "title_original": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "category": "policy-law",
+      "tags": [
+        "欧盟",
+        "DMA",
+        "云计算",
+        "反垄断"
+      ],
+      "summary_zh": "欧盟委员会 12 月 8 日依据《数字市场法案》首次把云计算服务纳入守门人监管，认定亚马逊 AWS 与微软 Azure 为首批云服务守门人。两家公司须在六个月内完成合规，按互操作性改造服务，并遵守禁止客户锁定与自我优待的限制。委员会称两者合计占欧洲云市场一半以上。AWS 称决定「在事实和法律上都是错误的」，将诉诸欧盟法院；微软称决定忽视了谷歌云的增长。",
+      "why_important_zh": "云是 AI 算力与模型分发的实际入口，谁掌握云，谁就掌握谁能参与 AI 竞争。把云纳入 DMA，等于把 AI 基础设施的准入规则从市场惯例改成法定义务：互操作性、禁止自我优待会直接冲击「买云送模型」的打包方式与迁移成本。对欧洲本地云与主权云是结构性利好，对 AWS、Azure 的捆绑定价是成本。真正的看点是六个月后是否出现云领域首个罚款先例。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "欧盟委员会新闻稿（ip_26_2704）",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "欧盟数字战略总司（同一稿件网页版）",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "中新经纬（引彭博社）",
+          "url": "https://www.jwview.com/jingwei/html/12-08/699907.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        }
+      ],
+      "verification_notes": "欧盟委员会新闻稿与数字战略总司网页版均已实际打开，页面标注发布日期 08 December 2026，六个月合规期、2025 年 11 月 18 日启动两项调查、2026 年 6 月 25 日送达初步意见等时间点均出自原文。AWS 与微软的回应转引自彭博，经中新经纬中文稿逐句核对。新闻稿未印具体发布时刻，故 published_at 只记到日，不推定时分。"
+    },
+    {
+      "id": "daily-2026-12-08-02",
+      "title_zh": "《纽约时报》起诉马斯克旗下 SpaceXSI，指控 Grok 擅用数百万篇文章训练",
+      "title_original": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "category": "policy-law",
+      "tags": [
+        "版权",
+        "诉讼",
+        "Grok",
+        "训练数据"
+      ],
+      "summary_zh": "《纽约时报》当地时间 12 月 7 日在旧金山联邦法院起诉马斯克旗下 SpaceX Super Intelligence（SpaceXSI），指控其未经许可使用该报数百万篇文章训练聊天机器人 Grok，索赔数十亿美元。诉状称 Grok 会逐字复述时报内容、以高度贴近原文的方式概括并模仿其文风。时报称这是首家美国新闻机构就 AI 训练起诉 SpaceXSI。",
+      "why_important_zh": "新闻业与 AI 公司的版权战第一次把矛头对准马斯克一侧，索赔量级与此前起诉 OpenAI 的案子同档。更关键的是举证角度：时报以「输出端逐字复现」而非仅「输入端抓取」为核心证据，若被法院采纳，所有靠检索加生成来交付新闻的助手都要重做产品逻辑。这类判决还会决定新闻内容在 AI 时代的授权定价方式。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/new-york-times-sues-spacexsi-for-copyright-infringement-over-ai-training.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        }
+      ],
+      "verification_notes": "CNBC 与卫报两篇原文均已打开，发布日期同为 2026 年 12 月 8 日；受理法院（旧金山联邦法院）、被告全称 SpaceX Super Intelligence（SpaceXSI）、「数十亿美元」索赔、诉状引语「recites Times content verbatim」及时报发言人 Graham James 的表态在两篇中一致。立案日为当地时间 12 月 7 日（周一），对应北京时间 12 月 8 日；案件编号与承办法官尚未公开，故不写入。"
+    },
+    {
+      "id": "daily-2026-12-08-03",
       "title_zh": "阿里巴巴发布视频生成模型 HappyWan：单次直出 45 秒，支持 70 组参考",
       "title_original": "HappyWan 全新发布：45 秒直出，一次成片",
       "event_date": "2026-12-08",
       "published_at": "2026-12-08T03:30:00+08:00",
       "category": "model-release",
-      "tags": ["阿里", "视频生成", "多模态"],
+      "tags": [
+        "阿里",
+        "视频生成",
+        "多模态"
+      ],
       "summary_zh": "阿里巴巴 12 月 8 日凌晨发布视频生成模型 HappyWan，由 ATH 多模态生成实验室在 Wan 与 HappyHorse 基础上研发。官方称可单次直出 45 秒视频，支持最多 70 组全模态参考（50 图、10 视频、10 音频）、数十种语言与时间戳精准编辑，已上线官网与千问系列产品。标准版 API 按 480P/720P/1080P 分别计每秒 0.3、0.6、1.2 元。",
       "why_important_zh": "单段时长与参考素材数量是当前视频模型竞争的两条主线：45 秒直出把 AI 视频从「生成一个镜头」推进到「一次成片」，直接影响广告、短剧这类按秒计价的内容生产成本；70 路参考则把人物、场景、运镜、配乐的控制权一次性交给模型。阿里与字节 Seedance 的对比也随之摆上台面。",
       "importance_score": 9,
@@ -35,13 +116,18 @@
       "verification_notes": "官网已实际打开，可确认产品名与标语「万千想象，快乐发生」，但页面为动态渲染，未公开参数页；45 秒时长、70 组参考、多语言与定价等具体数字取自媒体获阿里统一提供的口径，新京报、上海证券报、IT之家三篇表述一致，未发现互相矛盾。"
     },
     {
-      "id": "daily-2026-12-08-02",
+      "id": "daily-2026-12-08-04",
       "title_zh": "加州总检察长支持一揽子 AI 法案：向头部实验室派驻审计员，可紧急叫停模型",
       "title_original": "Attorney General Bonta Sponsors AI Bills Urgently Needed to Respond to Evolving Risks to Californians' Safety, Privacy, and Health",
       "event_date": "2026-12-08",
       "published_at": "2026-12-08T02:00:00+08:00",
       "category": "policy-law",
-      "tags": ["加州", "AI 监管", "审计", "立法"],
+      "tags": [
+        "加州",
+        "AI 监管",
+        "审计",
+        "立法"
+      ],
       "summary_zh": "加州总检察长邦塔 12 月 7 日宣布支持一揽子 AI 法案。AB 1 在 SB 53 基础上扩大报告与透明度要求、强制独立监督，并授权州应急服务办公室在模型威胁公众时行动；AB 24 规定总检察长诉讼中 AI 代理的行为视为开发者故意行为；AB 11 禁止出售敏感个人信息用于训练；SB 27 授权放慢开发节奏。",
       "why_important_zh": "这是美国州层面首次把「驻场独立审计＋紧急叫停＋代理行为归责」打包进同一立法议程，且直接覆盖 OpenAI、Anthropic、Google 总部所在的加州。若成法，前沿实验室的合规成本与发布节奏都会改变，并与联邦的轻监管路线正面冲突。",
       "importance_score": 9,
@@ -65,13 +151,94 @@
       "verification_notes": "州司法部新闻稿原文已逐条核对，AB 1/AB 24/AB 11/SB 27 的条款与提案人姓名均出自原文；新闻稿标注日期为 12 月 7 日（美东），对应北京时间 12 月 8 日凌晨。媒体所称「Assure Act」在官方稿中对应 AB 1，法案全文尚未公布，具体门槛与审计员任命方式未见公开文本，故对实施细节不作推断。"
     },
     {
-      "id": "daily-2026-12-08-03",
+      "id": "daily-2026-12-08-05",
+      "title_zh": "谷歌发布第三代图像模型 Nano Banana 3：可拆图层、按元素精修，接入搜索与 Workspace",
+      "title_original": "Create and edit images in Search with Nano Banana 3, our best image model yet",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "category": "model-release",
+      "tags": [
+        "谷歌",
+        "图像生成",
+        "Gemini",
+        "多模态"
+      ],
+      "summary_zh": "谷歌 12 月 8 日发布第三代图像模型 Nano Banana 3，称其为「最精确」的图像模型。核心能力包括：点选或涂画即可单独编辑画面中的某个对象、把成图拆成背景与对象与文字图层并自动补全被遮挡区域、按 HEX 色值与字体名改色改字、原生透明背景，以及通过 API 输出带可编辑文字的分层 SVG。模型已进入谷歌搜索、Google Pics 与 Gemini 企业版 API。",
+      "why_important_zh": "图像模型的竞争点从「画得像」转到「改得准」。分层与可编辑文字意味着输出物能直接进设计工作流，而不是只能当参考图；把非破坏性编辑做进模型，冲击的是修图软件的核心价值。谷歌选择先做插件接入 Adobe、Figma，再往自家产品导流，这是它把消费级爆款转成企业收费能力的一次关键尝试。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google 官方博客（Search 版公告）",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "Google 官方博客（Workspace / Google Pics 版）",
+          "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2556748",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-09"
+        }
+      ],
+      "verification_notes": "两篇 Google 官方博客均已打开，页面标注发布时间 Dec 08, 2026；图层拆分、对象级编辑、透明背景、HEX 色值与字体控制、分层 SVG、1K/2K 原生出图并可放大至 4K/8K、SynthID 水印与 C2PA 凭证均为原文表述。企业版 API 每张 0.034 美元（1K）的价格出现在 Google Cloud 侧公告的转载文本中，未在 blog.google 正文逐字确认，故摘要不写入价格。财联社稿用于交叉核对「当地时间周二」的发布时间与 Adobe、Figma Weave、Comfy、Unreal Engine 的接入名单。"
+    },
+    {
+      "id": "daily-2026-12-08-06",
+      "title_zh": "Anthropic 更新使用政策：禁止用 Claude 开发或改进密码破解方法",
+      "title_original": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "event_date": "2026-12-08",
+      "published_at": "2026-12-08",
+      "category": "safety-ethics",
+      "tags": [
+        "Anthropic",
+        "模型安全",
+        "密码学",
+        "使用政策"
+      ],
+      "summary_zh": "Anthropic 12 月 8 日更新使用政策，即日起禁止用 Claude 开发新的或改进现有的破解广泛使用密码学的方法，也禁止求解其安全性所依赖的数学难题，范围涵盖现行标准算法、后量子替代方案与安全通信协议设计。新护栏已在 Opus 5.5、Fable 5.2 与 Mythos 5.2 上线，官方估计影响不到 Opus 会话的 0.006%，适用于全部客户。",
+      "why_important_zh": "这是前沿实验室第一次因「模型数学能力太强」而主动封掉一整类研究用途，连持证白帽也一并纳入。它把 AI 安全从输出内容过滤推进到对能力本身设限，也为正在讨论密码学管制的美国政府提供了行业先例。代价是数论、计算复杂性等合规研究可能被误伤，Anthropic 自己承认会有误拦，这条界线怎么划将成为后续监管的参照。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic 官方更新日志（Claude）",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "中央社（综合路透社、法新社）",
+          "url": "https://www.cna.com.tw/news/ait/202612090025.aspx",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-09"
+        }
+      ],
+      "verification_notes": "官方更新日志用 curl 抓取原文核对，条目日期为 Dec 8, 2026（位于多条 12 月 7 日条目之上）；政策范围、三款模型名、0.006% 的估算、「不限制为应用添加加密、非密码学量子算法、修复密码学代码缺陷」的边界均为原文表述。路透与法新社的报道经中央社中文稿核对，其中「Anthropic 未接获 NSA 要求」为公司对法新社的澄清，属媒体转述而非官方文本。"
+    },
+    {
+      "id": "daily-2026-12-08-07",
       "title_zh": "英伟达、微软、OpenAI、Notion 发起「可互操作上下文」联盟，推动智能体共享上下文",
       "title_original": "Interoperable Context: Promoting greater choice across the AI ecosystem",
       "event_date": "2026-12-08",
       "published_at": "2026-12-08T00:31:00+08:00",
       "category": "industry",
-      "tags": ["智能体", "行业标准", "MCP"],
+      "tags": [
+        "智能体",
+        "行业标准",
+        "MCP"
+      ],
       "summary_zh": "英伟达、微软、OpenAI 与 Notion 四家公司于 12 月 7 日联合发布公开信，成立「Interoperable Context」工作组，承诺采用并扩展 MCP、AGENTS.md、Agent Skills 等标准，让用户的技能、插件、知识库与文档能在不同厂商的智能体之间复用。公开信同时划界：对话历史、记忆与个性化可留在原平台。Anthropic 与 Google 未列名首批合作方。",
       "why_important_zh": "智能体竞争的焦点正从模型能力转向「上下文资产」的归属，谁定义上下文格式，谁就掌握用户的迁移成本。但这份公开信没有给出规范草案、治理主体和时间表，Anthropic 与 Google 也未列名首批合作方，短期更像立场宣示而非可执行标准。",
       "importance_score": 8,
@@ -95,13 +262,17 @@
       "verification_notes": "公开信正文已实际打开并逐段核对，承诺条款、四家合作方、MCP/AGENTS.md 等标准名称均为原文表述；页面本身未印日期，发布时点由中央社 12 月 8 日稿与财联社 12 月 8 日 00:31 快讯交叉确认。中央社页面在本次环境打开失败，内容取自其站内检索结果，故置信度按「原文＋一家权威媒体」处理。"
     },
     {
-      "id": "daily-2026-12-08-04",
+      "id": "daily-2026-12-08-08",
       "title_zh": "中科院团队发现多模态大模型可自发形成类人「情绪地图」",
       "title_original": "大模型可自发形成类人「情绪地图」",
       "event_date": "2026-12-08",
       "published_at": "2026-12-08T02:00:00+08:00",
       "category": "research-benchmark",
-      "tags": ["多模态", "可解释性", "认知科学"],
+      "tags": [
+        "多模态",
+        "可解释性",
+        "认知科学"
+      ],
       "summary_zh": "中科院自动化所等团队改用机器行为学方法，让大模型从三段视频中挑出情绪差异最大者。2180 段短视频、逾 1200 万次比较后，多模态与纯语言模型各形成 30 维「情绪坐标」；100 名志愿者提供约 3 万次判断作对照。模型情绪结构兼有类别与强弱，并能预测人脑社会认知相关脑区活跃度，成果发表于《自然·机器智能》。",
       "why_important_zh": "它回答了一个长期被质疑的问题：模型是在复述训练标签，还是形成了自己的情绪结构。行为学证据加上与人类脑活动的对应关系，为「可解释、可调控」的情绪表征提供了方法，对按情绪氛围生成视频、以及具备社会认知的智能体都有直接参考价值。",
       "importance_score": 7,
@@ -118,13 +289,17 @@
       "verification_notes": "中科院官网页面已打开，发布日期、版面（2026-12-08 02 版）、研究机构（自动化所）、期刊（《自然·机器智能》）与通讯作者何晖光均可在原文核对。论文本身未在本次核验中打开，样本量、比较次数等实验细节以机构通稿为准。"
     },
     {
-      "id": "daily-2026-12-08-05",
+      "id": "daily-2026-12-08-09",
       "title_zh": "Suno 拟推「人类创作」标识与创作记录链接，重新划定 AI 音乐边界",
       "title_original": "Suno wants to redefine what counts as AI-generated music with new label",
       "event_date": "2026-12-08",
       "published_at": "2026-12-08T04:00:00+08:00",
       "category": "product-app",
-      "tags": ["AI 音乐", "内容标识", "平台治理"],
+      "tags": [
+        "AI 音乐",
+        "内容标识",
+        "平台治理"
+      ],
       "summary_zh": "Suno 联合创始人舒尔曼 12 月 7 日发文，支持 YouTube 对纯 AI 曲目取消分成，并提出区分「一句提示词生成」与「有人类参与」：多提示词创作即视为有人类投入。公司计划数周内上线 Liner Notes 只读分享链接，展示人工创作部分，达标曲目可加「人类创作」标识。核验标准与上线日期未公布。",
       "why_important_zh": "Tidal、Deezer、Bandcamp 已在切断纯 AI 曲目的分发与变现，Suno 此举把披露责任从平台推回创作者，是 AI 音乐从法律对抗转向标识治理的第一次产品化尝试。但标准未定、平台是否采信未知，短期内更像谈判筹码。",
       "importance_score": 6,
@@ -141,13 +316,17 @@
       "verification_notes": "TechCrunch 原文已打开，页面标注发布时间 12:00 PM PST, December 7, 2026（北京时间 12 月 8 日 04:00），作者 Ivan Mehta。文中引述的舒尔曼博文要点为直接引语；Suno 官方博文本身未在本次核验中打开，功能上线时间与核验标准均为「计划中」，未写成已上线。"
     },
     {
-      "id": "daily-2026-12-08-06",
+      "id": "daily-2026-12-08-10",
       "title_zh": "Instinct 与 DoorDash 打通，智能体可直接代用户下单外卖与零售",
       "title_original": "Instinct and DoorDash team up for agent-led deliveries",
       "event_date": "2026-12-08",
       "published_at": "2026-12-08T07:21:00+08:00",
       "category": "product-app",
-      "tags": ["智能体", "本地生活", "代理下单"],
+      "tags": [
+        "智能体",
+        "本地生活",
+        "代理下单"
+      ],
       "summary_zh": "Instinct CEO Noah Shinn 12 月 7 日宣布与 DoorDash 合作：绑定账号后可用短信让智能体在餐厅、超市、零售店下单，还能从邀请函提取地址、识别购物清单截图填车。DoorDash 同日另扩大与 Wing 的无人机配送合作。对照之下，Uber 上月披露 3.2 亿次行程中仅 500 人用智能体下过单。",
       "why_important_zh": "消费级智能体第一次接进真实履约网络，验证「代理下单」能否跨过账号授权与支付确认这两道门槛。但 Uber 的数字说明需求侧仍然极薄，这类合作目前更像渠道试验，判断成败要看复购而非发布会。",
       "importance_score": 6,
@@ -200,6 +379,18 @@
     {
       "reason": "非 AI 核心事件",
       "note": "特斯拉与 SpaceX 因估值分歧终止合并谈判。属公司并购与治理事件，AI 相关性弱，且发生时间为 12 月 7 日。"
+    },
+    {
+      "reason": "超出今日时间窗",
+      "note": "三星电子以约 145 亿美元现金（每股 267.35 美元）收购美国数据中心冷却与商用 HVAC 企业 Modexus Solutions，为韩企史上最大海外并购。三星新闻室与韩联社均标注 12 月 9 日（首尔）宣布，Modexus 在美股 12 月 8 日盘后异动，按事件日归入 12 月 9 日。"
+    },
+    {
+      "reason": "受单日条数上限未收录",
+      "note": "同日另有若干已见报事件未进入前十条：微软总裁 Brad Smith 博客呼吁立法授权政府在模型发布前设等待期；字节跳动 CEO 梁汝波兼任 Seed Model 负责人；ClickHouse 洽谈以 250 亿美元估值融资；苹果力争 2027 年底推出桌面机器人。上述均未在本次逐条打开原始页面核验，故不上榜也不计入条数。"
+    },
+    {
+      "reason": "无法核验原文",
+      "note": "蚂蚁集团整合「灵光」与「阿宝」两支个人智能体团队。仅见「消息称」类转述，未见蚂蚁官方公告或权威媒体独立报道，按规则丢弃。"
     }
   ]
 }
