@@ -160,9 +160,13 @@
 
     dom.refreshBtn.addEventListener('click', function () {
       state.cache = {};
-      if (state.view === 'daily') { state.dailyPayload = null; renderDaily(); }
-      else if (state.view === 'weekly') { state.weeklyPayload = null; renderWeekly(); }
-      else { state.yearlyData = null; renderYearlyPage(); }
+      /* 索引一并作废，否则新增的日期/周次/年份不会出现在选择器里 */
+      state.dailyDates = [];
+      state.weeks = [];
+      state.yearlyIndex = null;
+      if (state.view === 'daily') { state.dailyPayload = null; renderDaily(true); }
+      else if (state.view === 'weekly') { state.weeklyPayload = null; renderWeekly(true); }
+      else { state.yearlyData = null; renderYearlyPage(true); }
     });
 
     if (DESKTOP_MQ.addEventListener) {
@@ -325,7 +329,10 @@
     if (!fresh && Object.prototype.hasOwnProperty.call(state.cache, path)) {
       return Promise.resolve(state.cache[path]);
     }
-    return fetch(path, { cache: fresh ? 'reload' : 'default' }).then(function (res) {
+    /* 加时间戳绕开浏览器/CDN 对 .json 的强缓存（Pages 默认 max-age=600），
+       否则数据更新后页面仍会拿到旧文件，表现为「数据更新了但网页没变」 */
+    var url = path + (path.indexOf('?') < 0 ? '?' : '&') + '_t=' + Date.now();
+    return fetch(url, { cache: fresh ? 'reload' : 'no-cache' }).then(function (res) {
       if (!res.ok) throw new Error('HTTP ' + res.status + ' · ' + path);
       return res.json().then(function (json) {
         state.cache[path] = json;
@@ -395,12 +402,16 @@
   }
 
   /* ---------------- 每日动态 ---------------- */
-  function renderDaily() {
+  function renderDaily(fresh) {
     setLoading();
-    return ensureDailyIndex()
+    return ensureDailyIndex(fresh)
       .then(function () {
         if (!state.dailyDates.length) throw new Error('日报索引为空');
-        if (!state.dailyDate) state.dailyDate = state.dailyDates[0];
+        /* 手动刷新时，索引里出现更晚的日期就自动跳到最新一天 */
+        var stale = !state.dailyDate || state.dailyDates.indexOf(state.dailyDate) === -1;
+        if (stale || (fresh && state.dailyDates[0] > state.dailyDate)) {
+          state.dailyDate = state.dailyDates[0];
+        }
         return getJSON(DATA_BASE + '/daily/' + state.dailyDate + '.json')
           .catch(function () { return { status: 'missing', items: [] }; });
       })
@@ -570,9 +581,9 @@
   }
 
   /* ---------------- 周报 ---------------- */
-  function renderWeekly() {
+  function renderWeekly(fresh) {
     setLoading();
-    return ensureWeeklyIndex()
+    return ensureWeeklyIndex(fresh)
       .then(function () {
         if (!state.weeks.length) throw new Error('周报索引为空');
         if (!state.week || state.weeks.indexOf(state.week) === -1) {
@@ -761,9 +772,9 @@
       });
   }
 
-  function renderYearlyPage() {
+  function renderYearlyPage(fresh) {
     setLoading();
-    return ensureYearlyIndex()
+    return ensureYearlyIndex(fresh)
       .then(function () {
         var years = yearlyYears();
         var keep = state.currentYear && years.indexOf(state.currentYear) !== -1;
