@@ -90,6 +90,14 @@ http://localhost:8000/site/
 - 来源等级徽章 `A / B`：若来源对象带 `grade`（或 `source_grade`）字段则直接使用；否则自动判定 —— `is_primary` 为真，或 `source_type` 属于 `official / paper / filing / research` 的记为 **A**，其余记为 **B**。
 - `status` 不等于 `"ok"`（例如 `"error"`）时，整页该日期显示空状态文案，不渲染任何卡片。
 
+#### 日期口径（重要）
+
+文件名、`date` 字段、`index.json` 里的日期、`items[].event_date` **必须全部是同一个「事件发生日」**，不要用生成当天。
+
+- 页面上的日期控件、标题旁的日期、卡片日期都以「事件发生日」为准；
+- 每天早上生成「前一天」的日报时，文件应命名为**前一天**（例：12-10 上午生成 12-09 的事件 → `2026-12-09.json`）；
+- 如果文件 `date` 与条目 `event_date` 不一致，页面标题旁会追加一条 `内容事件日期为 YYYY-MM-DD` 的提示，用于暴露生成侧的口径错误，而不是静默掩盖。
+
 ### data/weekly/index.json 与 data/weekly/{周次}.json
 
 ```json

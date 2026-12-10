@@ -423,6 +423,26 @@
       .catch(renderFailure);
   }
 
+  /* 口径兜底：数据文件的 date 是「日报归档日」，条目里的 event_date 才是「事件发生日」。
+     两者不一致时（生成任务把文件名写成生成当天），在标题栏明确提示，避免看起来像数据错乱。 */
+  function contentDateMismatch(payload, date) {
+    var items = Array.isArray(payload && payload.items) ? payload.items : [];
+    if (!date || items.length < 2) return '';
+    var tally = {};
+    items.forEach(function (it) {
+      var d = String((it && it.event_date) || '').slice(0, 10);
+      if (d) tally[d] = (tally[d] || 0) + 1;
+    });
+    var top = '';
+    var best = 0;
+    Object.keys(tally).forEach(function (k) {
+      if (tally[k] > best) { best = tally[k]; top = k; }
+    });
+    if (!top || top === date) return '';
+    if (best * 2 <= items.length) return '';
+    return '内容事件日期为 ' + top;
+  }
+
   function renderDailyCards() {
     dom.panelTitle.textContent = '每日动态';
 
@@ -432,7 +452,7 @@
     var failed = !state.dailyPayload || (payload.status && payload.status !== 'ok' && !missing);
     var list = (failed || missing) ? [] : items.filter(matches).sort(byImportance);
 
-    updateDailyMeta(items.length, list.length, failed, missing);
+    updateDailyMeta(items.length, list.length, failed, missing, contentDateMismatch(payload, state.dailyDate));
     syncChips();
 
     if (missing) {
@@ -453,7 +473,7 @@
     return dates.length > 5 ? head + ' 等 ' + dates.length + ' 天' : head;
   }
 
-  function updateDailyMeta(total, shown, failed, missing) {
+  function updateDailyMeta(total, shown, failed, missing, notice) {
     var parts = [];
     if (state.dailyDate) parts.push(state.dailyDate);
     if (failed) {
@@ -467,6 +487,7 @@
       parts.push('分类：' + CAT_MAP[state.category].label);
     }
     if (state.query) parts.push('搜索：“' + state.query + '”');
+    if (notice) parts.push(notice);
     dom.panelMeta.textContent = parts.join(' · ');
   }
 
