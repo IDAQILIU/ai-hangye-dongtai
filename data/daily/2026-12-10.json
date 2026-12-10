@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-10T23:48:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-10-01",
+      "title_zh": "美共和党参议员霍利提出《AI 数据中心暂停法案》，要求全美停建一年",
+      "title_original": "Hawley Introduces AI Data Center Moratorium Bill to Protect American Families",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-09T20:53:00Z",
+      "category": "policy-law",
+      "tags": ["数据中心", "算力基建", "美国国会"],
+      "summary_zh": "美东 12 月 9 日，共和党参议员乔什·霍利提出《AI 数据中心暂停法案》，要求对新建或升级 AI 数据中心实施为期一年的暂停，除非项目同时满足五项条件：由州公用事业委员会确保数据中心承担电力与用水全生命周期成本、征地按公允市值 150% 补偿、举行社区听证、公开全部税收减免等财政激励、禁止签署保密协议。法案尚未进入表决。",
+      "why_important_zh": "这是首位共和党参议员支持联邦层面的数据中心限制，直接对冲特朗普政府加速 AI 基建的方向，也让微软、亚马逊、谷歌、Meta、甲骨文的资本开支与算力交付节奏多了一个立法变量。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Office of U.S. Senator Josh Hawley",
+          "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-09"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-09T20:53:00Z"
+        }
+      ],
+      "verification_notes": "已打开参议员官网新闻稿，标题与日期标注 Wednesday, December 09, 2026，五项条件逐条核对一致；TechCrunch 报道为独立交叉来源。法案尚未表决，中文媒体多处表述为“拟提出”，实际已正式提出（introduced）。"
+    },
+    {
+      "id": "daily-2026-12-10-02",
+      "title_zh": "Nscale 8 吉瓦西弗吉尼亚园区停工，Anthropic 450 亿美元算力承诺承压",
+      "title_original": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-10T14:58:00Z",
+      "category": "infra-chip",
+      "tags": ["数据中心", "融资", "Anthropic", "英伟达"],
+      "summary_zh": "12 月 10 日，英国数据中心开发商 Nscale 确认西弗吉尼亚 Monarch 算力园区进入受控缩减、施工暂时停工，等待项目融资落地；原定为节假日短暂停工，现可能延至 2027 年。园区规划 8 吉瓦，首期 1.38 吉瓦中约三分之一原定供给 Anthropic，后者承诺最多 450 亿美元使用园内英伟达芯片。公司称力争 2027 年一季度完成新融资，IPO 亦推迟至明年。",
+      "why_important_zh": "AI 基建“厂商兜底融资”模式出现第一个公开裂缝：英伟达在 12 月 9 日的 10-Q 中刚警示 neocloud 伙伴融资与电力交付延迟，Nscale 停工即为该风险的实证，也直接影响 Anthropic 的算力到位时间表。",
+      "importance_score": 9,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-10T14:58:00Z"
+        }
+      ],
+      "verification_notes": "TechCrunch 正文明确引用 Nscale 官方声明原文（发布于其 Facebook 页，社交平台不作为引用来源）、WV MetroNews 首发报道与其 10-Q 交叉表述。WV MetroNews 与 nscale.com/news 均被 Cloudflare/404 拦截，未能取得第二独立来源，故置信度降为 medium；关键数字（8 吉瓦、1.38 吉瓦、三分之一、450 亿美元）来自 TechCrunch 引述。"
+    },
+    {
+      "id": "daily-2026-12-10-03",
+      "title_zh": "Midjourney 发布 V9 并设为默认模型：提示词四倍长、Thinking 自检、4K 放大器",
+      "title_original": "Midjourney V9 released as the default version",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-09T20:19:00Z",
+      "category": "model-release",
+      "tags": ["图像生成", "Midjourney"],
+      "summary_zh": "北京时间 12 月 10 日凌晨，Midjourney 上线 V9 图像模型并设为默认版本。官方文档称提示词长度上限提升至 V8.2 的四倍，可渲染整段文字与简单示意图；新增 Thinking 模式，先自检物体、布局、人体结构与文字错误再重绘；以 4K 放大器（4096 像素）取代原有 2K 与 Subtle/Creative 三档。编辑 V9 图像仍调用随本次更新的 V8.2 编辑模型。",
+      "why_important_zh": "图像模型竞争从“出图质量”转向“可控编辑＋文字排版”；在 Google Nano Banana 3（12-08）、Ideogram 4.6（12-09）之后立即跟进，说明头部图像模型已进入周级迭代。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Midjourney Docs（官方版本页）",
+          "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-09"
+        }
+      ],
+      "verification_notes": "已打开官方文档页面，V9 一节写明 “V9 released as the default version on December 9, 2026”，Thinking、4K Upscaler、编辑仍用 V8.2 编辑模型等描述逐条核对。官方发布时间点在 X 帖（社交平台，不引用）；文档本身未标注具体时刻，published_at 采用文档所载 12-09 发布日。"
+    },
+    {
+      "id": "daily-2026-12-10-04",
+      "title_zh": "Anthropic 上线 Claude Explore：企业内可一键“二创”同事的 Artifacts",
+      "title_original": "Find and build on artifacts your coworkers share",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-09T19:40:00Z",
+      "category": "product-app",
+      "tags": ["Anthropic", "智能体", "企业软件"],
+      "summary_zh": "Anthropic 于 12 月 10 日上线 Claude Explore 页面（网页端与桌面端 Beta）：Team/Enterprise 客户在企业内页面可发现同事共享的 Artifacts，点 “Make your own” 生成私有副本再让 Claude 改造，管理员可置顶高频工具；另设公开页面展示 Anthropic 员工与受邀创作者作品，免登录浏览。团队版默认开启，企业版需所有者启用，欧盟与英国暂不开放。",
+      "why_important_zh": "Artifacts 由此变成企业级应用分发层：从“每人各自造轮子”转为“复用＋二创”，直接压缩无代码平台与轻量 SaaS 的生存空间，也是 Anthropic 从模型供应商向组织级工作平台的转型动作。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic（claude.com 官方文章）",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": ""
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-09T19:40:00Z"
+        }
+      ],
+      "verification_notes": "官方文章已打开，功能范围（Team/Enterprise 分权、公开页、EU/UK 不开放、HIPAA 客户不可用、beta）与 TechCrunch 报道一致。官方文章未标注发布日期，TechCrunch 发布时间为北京 12-10 凌晨，IT之家亦称 12-10 宣布；published_at 取 TechCrunch 时间，官方页留空以示无日期字段。"
+    },
+    {
+      "id": "daily-2026-12-10-05",
+      "title_zh": "OpenAI 测试让 ChatGPT 的 Dots 智能体代用户拨打外呼电话",
+      "title_original": "OpenAI Is Testing Ability for AI Tool to Make Outbound Calls",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-09T23:00:00Z",
+      "category": "product-app",
+      "tags": ["OpenAI", "智能体", "语音"],
+      "summary_zh": "彭博 12 月 9 日报道，OpenAI 正小范围测试让 ChatGPT 内的智能体 Dots 代用户拨打外呼电话。负责 Dots 的员工 Samir Ahmed 在 X 上确认该功能已邀请少量用户体验，并强调 Dot 通话时会主动表明自己是 AI 助手；OpenAI 未说明是否扩大测试范围。Dots 已于 12 月 2 日向 Plus 用户开放，12 月 8 日上线独立邮箱 Dotmail。",
+      "why_important_zh": "智能体从屏幕延伸到电话网络，客服、预约、排队等场景的“AI 来电”接受度与拦截策略将成为下一轮争议点；Meta Muse、Gemini、Grok Bot 已在同一赛道布局。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-09"
+        }
+      ],
+      "verification_notes": "彭博原文标题、导语与发言人姓名已核对（URL 日期 2026-12-09）。一手信息源为 OpenAI 员工的 X 帖，属社交平台，按规则不作来源引用；OpenAI 官方博客与帮助中心未检索到对应公告，故仅 B 级单一来源，置信度 medium。published_at 为按美东当日发稿的估计时点。"
+    },
+    {
+      "id": "daily-2026-12-10-06",
+      "title_zh": "前 Palantir 高管创办的 Conduct 融资 1 亿美元，估值 13.5 亿美元",
+      "title_original": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-10T13:00:00Z",
+      "category": "funding-ma",
+      "tags": ["融资", "企业软件", "AI 编程"],
+      "summary_zh": "12 月 10 日，三名前 Palantir 高管 2024 年在伦敦创办的 Conduct 宣布完成 1 亿美元新融资，Iconiq 领投，Index Ventures、Creandum 跟投，投后估值 13.5 亿美元，较不到六个月前 6000 万美元 A 轮时的 3 亿美元估值上涨 4.5 倍。公司用 AI 解析 SAP、Oracle、Salesforce 等遗留系统的代码与配置，在动代码之前定位变更影响，客户含力拓、DHL、戴姆勒卡车。",
+      "why_important_zh": "资本开始为“编码之前”的软件理解层定价：Cursor、Claude Code 卖编辑器内的速度，Conduct 卖遗留系统改造的可行性分析，这条分工线决定企业 AI 软件的下一个估值锚点。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-10T13:00:00Z"
+        }
+      ],
+      "verification_notes": "已用 curl 抓取原文并核对标题、发稿时间（5:00 AM PST, Dec 10）、金额与估值。Yahoo Finance 等为同稿转载，不算独立来源；公司官方新闻稿未检索到，故仅单一 B 级来源，金额与估值均出自 TechCrunch 对 CEO Jan Philipp Haas 的采访。"
+    },
+    {
+      "id": "daily-2026-12-10-07",
+      "title_zh": "苹果 2026 美国下载榜：ChatGPT 连续两年第一，Gemini 从第十升至第二",
+      "title_original": "ChatGPT is once again Apple's most downloaded free iPhone app in the US",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-09T17:47:00Z",
+      "category": "industry",
+      "tags": ["App Store", "ChatGPT", "Gemini"],
+      "summary_zh": "苹果公布 2026 年美国 App Store 年度下载榜：免费 iPhone 应用中 ChatGPT 连续第二年居首，Gemini 从去年第十升至第二，其后为 TikTok、WhatsApp、Google、Threads、YouTube、Instagram、Gmail、CapCut；Claude 位列第 13。iPad 免费榜前三为 YouTube、ChatGPT、Netflix。苹果未披露具体下载量。",
+      "why_important_zh": "生成式助手已占据美国 iPhone 免费下载前二，AI 助手从尝鲜工具变成大众入口，对流量分发、订阅转化和手机厂商预装谈判都有直接参照意义。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-09T17:47:00Z"
+        }
+      ],
+      "verification_notes": "原文已抓取核对（9:47 AM PST, Dec 9），榜单前十顺序完整。苹果 Newsroom RSS 最新条目为 12-08，未直接定位到该榜单官方页面（博客页 404），故仅有 B 级来源；名次为下载量排名，不等于活跃用户数。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "无 A 级原始页面",
+      "note": "中国信通院“方升”大模型基准测试 12 月榜单（12-09 发布，Claude Fable 5.2 居首、MiniMax M4 为前十唯一国产模型）：仅每经/腾讯新闻等聚合解读稿，检索期间无法打开信通院原始发布页，且事件日期为 12-09，非本日窗口。"
+    },
+    {
+      "reason": "日期不在窗口且无独立官方页",
+      "note": "腾讯混元 Hy3D PolyGen 3.0 智能拓扑模型：12-09 北京发布，仅有腾讯云开发者社区文章与公众号稿，未找到独立官方新闻稿页面。"
+    },
+    {
+      "reason": "无法核验官方稿",
+      "note": "银河通用 2026 全球生态大会与新一代全尺寸人形机器人（12-09 北京）：仅有媒体转述数据（100 万小时自主作业、500 个场景），未取得公司官方稿件。"
+    },
+    {
+      "reason": "与已归档事件重复",
+      "note": "英伟达披露 110 亿美元新增投资/购买承诺并提示出口管制罚款风险：出自其补交的 10-Q，已作为 12-09 事件归档，不重复计入。"
+    },
+    {
+      "reason": "第二来源被拦截",
+      "note": "Nscale 停工一事已入选，但 WV MetroNews、nscale.com 新闻页与 Nscale 官方 Facebook 声明均被 Cloudflare/404 拦截，未能补足独立第二来源，条目置信度标为 medium。"
+    },
+    {
+      "reason": "无法打开原文",
+      "note": "The Verge AI 频道、ec.europa.eu 新闻角等页面抓取失败（403/JS 渲染），相关线索未采用；欧盟 AI Act 当日未见新的官方法规动作。"
+    }
+  ]
+}
