@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-11T23:45:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-11-01",
+      "title_zh": "黄仁勋国会作证：对区域云商改为「只租不卖」，Vera Rubin 整套系统产权留英伟达",
+      "title_original": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-10T16:55:21+00:00",
+      "category": "infra-chip",
+      "tags": [
+        "出口管制",
+        "英伟达",
+        "算力租赁",
+        "美国国会"
+      ],
+      "summary_zh": "黄仁勋 10 天内第三次赴美国国会，出席众议院情报委员会闭门听证。书面证词提出「端到端合规商业模式」：向区域云服务商交付整套计算系统，并在整个使用寿命内保留所有权，云商不得转售，须披露最终用户并取得商务部许可；英伟达以 Fleet Intelligence 核验 GPU 位置并定期实地检查。模式即时适用于 Vera Rubin，美国大型云厂商除外。当日股价收跌 5.5% 至 125.57 美元。",
+      "why_important_zh": "把「卖芯片」改成「持有并出租算力系统」，等于让英伟达从芯片供应商变成算力资产持有者，收入确认方式、折旧与资产负债表都会被改写；同时把出口管制的执行责任前移到公司自身，Neocloud（CoreWeave、Nebius、Nscale 等）的融资能力和议价地位将被削弱。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-10T16:55:21+00:00"
+        },
+        {
+          "name": "联合早报（转路透/法新社）",
+          "url": "https://www.zaobao.com.sg/news/world/story20261211-10137706",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-11T07:17:22+08:00"
+        }
+      ],
+      "verification_notes": "已打开 CNBC 原文（datePublished 2026-12-10T16:55Z，即北京时间 12-11 00:55），逐句核对证词引文「retain ownership of them for their entire useful life」与 Fleet Intelligence、最终用户披露、Vera Rubin 即时适用等要点；联合早报 12-11 07:17 独立报道同样载明保留所有权与定期检查，两源一致。英伟达未发布正式新闻稿，信息源为黄仁勋书面证词，故按「证词披露」表述。股价 -5.5%、收盘 125.57 美元两源一致。"
+    },
+    {
+      "id": "daily-2026-12-11-02",
+      "title_zh": "Anthropic 更新风险报告：AI 自动化研发风险由「低」上调为「不确定」",
+      "title_original": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-10",
+      "category": "safety-ethics",
+      "tags": [
+        "前沿模型",
+        "灾难性风险评估",
+        "模型权重安全",
+        "Anthropic"
+      ],
+      "summary_zh": "Anthropic 修订 8 月《风险报告》两项结论：AI「未对齐」灾难性风险仍为「低」，但较 8 月上升；「AI 自动化研发」风险由「低」上调至「不确定」。公司称调整并非源于事故，而是最强内部模型（代号 Model 7）能力已远超 8 月覆盖范围；模型能独立完成一项可直接投产的改进，但无法从零构建下一代模型。报告并称无前沿实验室能阻止最强攻击者窃取权重。",
+      "why_important_zh": "这是前沿实验室首次把「AI 自己研发 AI」从「低风险」改判为「不确定」，并把权重防窃取能力不足列为核心原因；它与 Anthropic 把下一代模型预训练推迟至 2027 年 1 月的决定互相印证，意味着头部实验室的研发节奏可能被动放缓。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-10"
+        },
+        {
+          "name": "联合早报（转路透）",
+          "url": "https://www.zaobao.com.sg/finance/world/story20261211-10138749",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-11"
+        }
+      ],
+      "verification_notes": "已打开 Anthropic 官方页，页面 datePublished 2026-12-10（仅日期精度），正文逐条核对「未对齐维持低但上升」「自动化研发由 low 改为 uncertain」「Model 7」等表述；联合早报 12-11 转述路透报道给出同样结论。发布日期为美西 12-10 白天，按北京时间归入 12-11。"
+    },
+    {
+      "id": "daily-2026-12-11-03",
+      "title_zh": "Claude Duet 结束研究预览，取消等候名单并开放 150 多个国家和地区",
+      "title_original": "Work has a new rhythm with Claude Duet",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-10",
+      "category": "product-app",
+      "tags": [
+        "AI 智能体",
+        "Claude",
+        "订阅制",
+        "主动式助理"
+      ],
+      "summary_zh": "Anthropic 宣布主动式工作智能体 Claude Duet 结束研究预览、取消等候名单，向 150 多个国家（帮助中心口径 153 个）的 Pro、Max、Ultra、Team 用户开放，欧洲经济区、英国、瑞士暂不开放，企业版仍需申请私测。Duet 默认运行 Claude Opus 5.5，拥有云端独立计算机与浏览器，设备关机后仍可工作。正式版审批请求减少约三分之一，付款、删除等高风险动作仍由独立分类器校验。",
+      "why_important_zh": "智能体竞争已从「谁的模型强」变成「谁先把主动式助理铺到全球订阅用户手里」；Duet 与 OpenAI Dots、Meta Muse、xAI GrokBot 正面竞争，且不单独收费、直接消耗现有订阅额度，订阅额度的分配压力会立刻显性化。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Claude（Anthropic）官方文章",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-10"
+        },
+        {
+          "name": "Claude Changelog",
+          "url": "https://claude.com/changelog",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-10"
+        }
+      ],
+      "verification_notes": "已打开 claude.com 官方文章（datePublished 2026-12-10）与 claude.com/changelog，changelog 同日条目「Claude Duet is out of research preview」与之对应；帮助中心写明 153 个国家并列出英国、瑞士、EEA 排除。中文媒体多写「150 多个国家」，与官方 more than 150 countries 一致。发布时为美西 12-10 白天，按北京时间归入 12-11。"
+    },
+    {
+      "id": "daily-2026-12-11-04",
+      "title_zh": "谷歌发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款语音转写模型",
+      "title_original": "Accurate, robust transcription for real-world audio",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "category": "model-release",
+      "tags": [
+        "语音识别",
+        "Gemini",
+        "Google DeepMind",
+        "基准测试"
+      ],
+      "summary_zh": "谷歌发布首批采用新命名体系的 Gemini Audio 模型。Gemini Transcribe Live 1 面向实时流式，支持 88 种语言，强化 8kHz 电话音频与字母数字串识别；Gemini Transcribe 1 面向批量转写，支持 93 种语言，单次最长 8 小时、带词级时间戳、15 分钟内最多区分 8 位说话人，速度较上代提升约 30%。两者均支持最多 1000 个自定义词条，已通过 API、AI Studio 与 Gemini for business 开放。",
+      "why_important_zh": "语音转写是电话客服、会议记录、视频字幕三条成熟流水线的入口。把实时与批量拆成两个专用模型，并以 Artificial Analysis 流式 2.6%、非流式 2.2% 的词错率对标，说明谷歌开始在「音频」这一长期由专有厂商把持的细分市场正面压价。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-10T17:00:00+00:00"
+        }
+      ],
+      "verification_notes": "已打开 Google 官方博文，datePublished 2026-12-10T17:00Z（北京时间 12-11 01:00），语言数、8 小时时长、8 人分离、约 30% 提速、2.6%/2.2% 词错率等数字逐项核对原文。仅取得官方一手稿，未找到第二家英文权威媒体的独立报道，按「缺第二独立来源」标为 medium。"
+    },
+    {
+      "id": "daily-2026-12-11-05",
+      "title_zh": "Chrome 里的 Gemini Skills 支持参考文件、对话创建与自动调用",
+      "title_original": "How to create Skills in Gemini in Chrome",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-10T18:00:00+00:00",
+      "category": "product-app",
+      "tags": [
+        "Chrome",
+        "Gemini",
+        "Agent Skills",
+        "浏览器智能体"
+      ],
+      "summary_zh": "谷歌为桌面版 Chrome 的 Gemini Skills 推出三项更新：技能可附带参考文件（PDF、CSV、TXT、HTML、Markdown），把风格指南、清单等约束从提示词中拆出；可用自然语言对话创建技能，由 Gemini 追问澄清后保存；Gemini 可按当前页面与任务自动调用已保存技能，并可逐个关闭。技能支持 SKILL.md 导入导出，保存前经 VirusTotal 扫描提示词注入与钓鱼链接。",
+      "why_important_zh": "谷歌把「可复用指令包 + 参考文件 + 自动触发」这套 Agent Skills 范式搬进浏览器，并直接采用社区已有的 SKILL.md 开放格式。浏览器正在变成智能体运行时，而「技能由谁托管、能否跨工具迁移」会成为新的平台竞争点。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google Chrome 官方博客",
+          "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-10T18:00:00+00:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-10"
+        }
+      ],
+      "verification_notes": "官方博文 datePublished 2026-12-10T18:00Z（北京时间 12-11 02:00），作者为 Chrome 产品经理 Hafsah Ismail；TechCrunch 同日报道三项更新并引用同一段表述，两源一致。"
+    },
+    {
+      "id": "daily-2026-12-11-06",
+      "title_zh": "AI 金融分析公司 Rogo 完成 4 亿美元 E 轮，估值 37.5 亿美元",
+      "title_original": "Our Series E, $100M ARR, and the Next Chapter in AI for Finance",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-10T21:09:57+00:00",
+      "category": "funding-ma",
+      "tags": [
+        "融资",
+        "金融科技",
+        "ARR",
+        "企业服务"
+      ],
+      "summary_zh": "Rogo 宣布完成 4 亿美元 E 轮，投后估值 37.5 亿美元，由 Bessemer 与 General Catalyst 联合领投，Sapphire、Pershing Square、Hedosophia 新进，红杉、Khosla、Thrive、Kleiner Perkins、摩根大通成长基金跟投。公司称 ARR 已超 1 亿美元、较年初增近 6 倍，客户增至 500 余家投行与资管机构。距上一轮 1.6 亿美元仅 8 个月，估值抬升约 87.5%，资金将用于扩充应用 AI 与工程团队。",
+      "why_important_zh": "在算力基建端融资遇冷（Nscale 停工）的同一天，应用层出现「高估值 + 合同口径 ARR」的对照案例。Rogo 用真实 ARR 而不是年化流水讲故事，是当前 AI 应用公司争夺定价权的典型样本，也解释了资本为何从基建转向「能算清 ROI」的场景。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Rogo 官方博客",
+          "url": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-10"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-10T21:09:57+00:00"
+        }
+      ],
+      "verification_notes": "Rogo 官方博客与 TechCrunch（datePublished 2026-12-10T21:09Z，北京时间 12-11 05:09）核对金额、估值、领投方与 ARR 口径，一致。轮次命名存在分歧：TechCrunch 称上一轮为 Series C（1.6 亿美元），Rogo 自称 Series D，摘要以「上一轮」表述回避。公司自述 ARR 未经审计。"
+    },
+    {
+      "id": "daily-2026-12-11-07",
+      "title_zh": "智能体安全公司 Runlayer 完成 9000 万美元 B 轮，估值 8.5 亿美元",
+      "title_original": "We raised $90M to enable every company to run on AI",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-10T22:26:15+00:00",
+      "category": "funding-ma",
+      "tags": [
+        "融资",
+        "AI 智能体",
+        "企业安全",
+        "MCP"
+      ],
+      "summary_zh": "Runlayer 宣布完成 9000 万美元 B 轮，投后估值 8.5 亿美元，ICONIQ 领投，Headline 新进，Khosla 与 Felicis 三倍加注；微软 CEO 纳德拉、微软 AI 负责人苏莱曼、前 LinkedIn CEO 韦纳以个人身份参投，累计融资 1.32 亿美元。公司在 MCP 之上提供智能体身份、权限、审计与运行时拦截，接入逾 1.8 万个连接器，称已治理逾 1 万亿次 AI 事件。",
+      "why_important_zh": "企业大规模部署智能体后最先卡住的不是模型能力，而是「谁能授权、出事谁负责」，治理层因此长成独立赛道。纳德拉与苏莱曼以个人身份下注，也说明微软在 MCP 生态的站位更偏向「控制面」而非自研替代。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Runlayer 官方博客",
+          "url": "https://www.runlayer.com/blog/series-b",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-10"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-10T22:26:15+00:00"
+        }
+      ],
+      "verification_notes": "官方博客与 TechCrunch（datePublished 2026-12-10T22:26Z，北京时间 12-11 06:26）核对金额、8.5 亿美元估值、ICONIQ 领投、累计 1.32 亿美元与客户名单，一致。TechCrunch 另披露其与 Rippling 的互诉已由双方撤诉。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "官方页网络不可达，无法核对原文",
+      "note": "Meta「大脑感知解码器」（Brain Perception Decoder，12-10 美西发布）：ai.meta.com 与演示站在本次网络环境下均返回 HTTP 000，无法打开官方技术说明与研究手稿，仅存在中文媒体转述，按规则丢弃。"
+    },
+    {
+      "reason": "事件日期属 12-10 北京时间窗口",
+      "note": "《时代》2026 年度人物 Dario Amodei（路透稿 2026-12-10T14:17Z，即北京 22:17）：昨日文件已封版漏收，本期补录进 2026-12-10.json。"
+    },
+    {
+      "reason": "事件日期属 12-10 北京时间窗口",
+      "note": "谷歌×三星智能眼镜开售（官方博文 2026-12-10T14:00Z，即北京 22:00）：昨日文件已封版漏收，本期补录进 2026-12-10.json。"
+    },
+    {
+      "reason": "日期不在窗口",
+      "note": "Google AI Ultra 向 OpenClaw 等 7 款第三方编程智能体开放 Gemini 4：官方 12-09 发布，试点至 2027-01-09。"
+    },
+    {
+      "reason": "事件日期不在窗口且来源级别不足",
+      "note": "Anthropic CEO 被指批准 torrent 盗版 LibGen 数据：第三次修正诉状于 12-04 提交加州北区联邦法院，12-11 由 404 Media 首次披露内容；404media 不在 A/B 级清单内，事件日本身也不在窗口。"
+    },
+    {
+      "reason": "日期不在窗口",
+      "note": "OpenAI、微软、英伟达、Notion 联署《可互操作上下文》公开信：12-07 发布（Notion 主导），12-11 仅有中文解读稿。"
+    },
+    {
+      "reason": "日期不在窗口",
+      "note": "蓝色起源逾 100 亿美元 A 轮（英伟达、OpenAI 参投，估值超 1400 亿美元）：12-07 宣布。"
+    },
+    {
+      "reason": "无 A 级原始页，仅中文聚合或源码爆料",
+      "note": "DeepSeek 拟 2500 亿美元估值登陆科创板（仅《科创板日报》转述）、OpenAI GPT-6.3 源码曝光（开发者爬取，已被删除）、地平线 HWM-0 具身世界模型（无官方英文稿）、小米/阿里等国内动态（仅中文转述），均不采用。"
+    },
+    {
+      "reason": "官方原文打不开",
+      "note": "ChatGPT 12-11 下线 Advanced/Standard 语音、统一迁移至 GPT-Live：仅取得 OpenAI 帮助中心文章的检索摘要，本次未能打开 help.openai.com 原文核对日期与条款，未选入。"
+    }
+  ]
+}
