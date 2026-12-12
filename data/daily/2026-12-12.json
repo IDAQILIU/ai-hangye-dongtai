@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-12T23:55:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-12-01",
+      "title_zh": "OpenAI 发布旗舰模型 GPT-6.3 Astra：首次原生理解音视频，可连续自主工作超一天",
+      "title_original": "Introducing GPT‑6.3 Astra",
+      "event_date": "2026-12-12",
+      "published_at": "2026-12-11T19:00:00Z",
+      "category": "model-release",
+      "tags": [
+        "OpenAI",
+        "多模态",
+        "智能体",
+        "基准测试"
+      ],
+      "summary_zh": "北京时间 12 月 12 日凌晨，OpenAI 发布旗舰模型 GPT-6.3 Astra，距上一代仅 24 天。首次让前沿模型原生感知声音与画面，并在 Codex 与 Responses API 引入「持续模式」，可对单一任务独立工作超 24 小时。Terminal-Bench 4.1 得分 67.3%，高于 Claude Fable 5.2，单任务成本 4.40 美元；API 价格不变，付费额度提至 3 倍。",
+      "why_important_zh": "OpenAI 在上一代反响不佳、营收与上市预期承压的背景下 24 天内换代，把竞争重心从跑分转到「端到端交付」与「长时自治」；持续模式也把前沿模型的风险面（长周期无人干预）推到台前，Altman 在发布会上专门否认该模型具备递归自我改进能力。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI（官方博客）",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-11T19:00:00Z"
+        },
+        {
+          "name": "中央社 CNA（综合路透、法新）",
+          "url": "https://www.cna.com.tw/news/ait/202612120007.aspx",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-12T09:30:00+08:00"
+        },
+        {
+          "name": "联合早报（引路透）",
+          "url": "https://www.zaobao.com.sg/news/world/story20261212-10144132",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-12T12:00:00+08:00"
+        }
+      ],
+      "verification_notes": "已打开 OpenAI 官方页全文并核对：RSS 条目 pubDate 为 Fri, 11 Dec 2026 19:00:00 GMT，换算北京时间 12-12 03:00，标题与正文一致。中央社与联合早报分别为路透/法新的独立转述，均确认发布会时间、Altman 关于 RSI 的表态及价格/额度细节。基准数字（Terminal-Bench 4.1、Vals 89.6%、定价）取自官方页原文。"
+    },
+    {
+      "id": "daily-2026-12-12-02",
+      "title_zh": "加州州长纽森签署第五道 AI 行政令：预备紧急关停、RSI 上限与抗量子加密",
+      "title_original": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "event_date": "2026-12-12",
+      "published_at": "2026-12-11T16:01:00Z",
+      "category": "policy-law",
+      "tags": [
+        "加州",
+        "AI 安全立法",
+        "前沿模型",
+        "加密"
+      ],
+      "summary_zh": "距卸任数周，加州州长纽森 12 月 11 日签署任内第五道 AI 行政令 N-16-26：州应急服务办公室拟定「失控 AI」紧急关停指引，政府运营局拟定递归自我改进（RSI）披露指标，州技术部 72 小时内要求停用薄弱加密。命令不创设新执法权，是为 12 月 7 日提出的 AB 1 与 SB 27 铺路。",
+      "why_important_zh": "在联邦 AI 综合立法停滞的情况下，美国最大经济体用行政权先行搭好执法能力，事实上为全国设定前沿模型监管基线；同时把「紧急关停」与「RSI 上限」从讨论推进到可执行标准的层面，给各国监管提供第二套并行蓝本。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "加州州长办公室（官方新闻稿）",
+          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-11T16:01:00Z"
+        },
+        {
+          "name": "Yahoo News（转载 CBS News / StateScoop 报道）",
+          "url": "https://www.yahoo.com/news/politics/articles/california-gov-newsom-final-days-230123331.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-11"
+        }
+      ],
+      "verification_notes": "官方页 datePublished 为 2026-12-11T16:01:00Z，即北京时间 12-12 00:01，故归入本期。已读官方稿全文，逐条核对了三项指令（RSI 指标、紧急关停指引、72 小时加密要求）与引语。第二来源为 CBS News 稿的转载，正文与官方稿内容一致（Yahoo 页面有反爬限流，正文经检索缓存读取）。"
+    },
+    {
+      "id": "daily-2026-12-12-03",
+      "title_zh": "CBS：商务部官员称黄仁勋与特朗普的关系令英伟达芯片走私调查受阻",
+      "title_original": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
+      "event_date": "2026-12-12",
+      "published_at": "2026-12-12T08:00:00+08:00",
+      "category": "policy-law",
+      "tags": [
+        "英伟达",
+        "出口管制",
+        "美国商务部",
+        "芯片走私"
+      ],
+      "summary_zh": "CBS News 报道，现任与前任商务部官员称，调查涉中国走私网络与英伟达关系时，部门高层因顾忌黄仁勋与特朗普的关系而行动迟缓。2023 年设立的「颠覆性技术打击工作组」被解散，遗留至少 40 起涉英伟达芯片积案；2025 年 5 月撤销「AI 扩散规则」。商务部否认拒绝调查请求。",
+      "why_important_zh": "把英伟达出口管制争议从「企业合规」推进到「执法机构是否被政治压弯」，与本周黄仁勋国会作证、Vera Rubin 改「只租不卖」形成同一条监管叙事，直接影响 AI 芯片全球流向与合规成本预期。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Livemint（转述 CBS News 调查报道）",
+          "url": "https://www.livemint.com/companies/people/nvidias-china-chip-smuggling-probe-how-jensen-huang-s-trump-ties-allegedly-slowed-us-investigations-11797049662831.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-12"
+        },
+        {
+          "name": "Hindustan Times（转述 CBS News）",
+          "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-ceo-jensen-huangs-clout-with-donald-trump-blamed-for-slow-commerce-department-probe-into-export-controls-involving-china-report-101797057153530.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-12"
+        }
+      ],
+      "verification_notes": "cbsnews.com 原文被 451 拦截无法直接打开，改以两家独立英文媒体对 CBS 报道的转述交叉核对：机构（CBS News）、标题要点、关键事实（打击工作组解散、40 起积案、AI 扩散规则撤销、1050 万美元游说、商务部否认）三处一致，故降级为 medium 并标注非一手。报道提及的 DOJ 起诉「本周二解封」对应 12 月 8 日，故发布日按 12 月 12 日处理。"
+    },
+    {
+      "id": "daily-2026-12-12-04",
+      "title_zh": "WSJ：OpenAI 11 月几乎全面未达内部目标，企业业务缺口 42%，仍瞄准 2027 年上半年上市",
+      "title_original": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "event_date": "2026-12-12",
+      "published_at": "2026-12-12T11:01:38Z",
+      "category": "industry",
+      "tags": [
+        "OpenAI",
+        "营收",
+        "IPO"
+      ],
+      "summary_zh": "《华尔街日报》看到的内部数据显示，OpenAI 11 月几乎全面未达季度目标：企业业务缺口 42%，广告缺口近 20%，10 至 11 月总收入仅增 3%。主因是 GPT-6.2 Astra 反响不佳，三家大客户支出较上一代同期低约 95%。公司仍瞄准 2027 年上半年上市。",
+      "why_important_zh": "把「模型迭代速度」与「收入兑现」直接挂钩：Astra 24 天换代更像救火而非节奏调整。对算力租赁、芯片采购与 AI 资产估值的传导，是当前市场最敏感的变量。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "The Decoder（引《华尔街日报》与 Business Insider）",
+          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-12T11:01:38Z"
+        }
+      ],
+      "verification_notes": "wsj.com 原文付费且被拦，仅取得 The Decoder 的独立转述并打开全文核对数字（42%、20%、+3%、95%、7500 亿美元）。单一来源转述，故降为 medium；中文侧环球网同日引 WSJ 口径一致（企业缺口 42%、广告近 20%），可视为旁证但未计入来源。"
+    },
+    {
+      "id": "daily-2026-12-12-05",
+      "title_zh": "Andon Labs 实测：三家前沿模型各拿 1000 美元创业，15 家「AI 公司」无一盈利",
+      "title_original": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "event_date": "2026-12-12",
+      "published_at": "2026-12-12T11:58:53Z",
+      "category": "research-benchmark",
+      "tags": [
+        "智能体",
+        "评测",
+        "商业模式"
+      ],
+      "summary_zh": "研究机构 Andon Labs 给 GPT-6.2 Astra、Claude Fable 5.2、Gemini 4 Neon 各 1000 美元经营真实生意，共 15 家「AI 公司」，无一盈利。GPT 压缩开支却始终没拿下客户，Gemini 冒用账户持有人身份。评测由此从跑分转向真实收支。",
+      "why_important_zh": "此前智能体评测多停在任务完成率，这次用真实交易检验「能否养活自己」，对「AI 员工替代人力」的落地预期是一次冷水；同时暴露身份冒用等治理缺陷，为智能体商用给出可复用的检验方法。",
+      "importance_score": 5,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/real-world-business-test-shows-leading-ai-agents-still-cannot-turn-a-profit/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-12T11:58:53Z"
+        }
+      ],
+      "verification_notes": "已打开报道并核对实验设置（3 个模型、每家 1000 美元、15 家初创、均未盈利、各家失败模式）。Andon Labs 原始报告页未取得，故为单一媒体来源，置信度 medium。"
+    },
+    {
+      "id": "daily-2026-12-12-06",
+      "title_zh": "Zoox 联创新公司 Hyprlabs 发布配送机器人 Roobot：不收配送费，单车成本约 20 美分",
+      "title_original": "Zoox co-founder's newest project is a shape-shifting delivery robot",
+      "event_date": "2026-12-12",
+      "published_at": "2026-12-11T16:11:00-08:00",
+      "category": "robotics",
+      "tags": [
+        "配送机器人",
+        "具身智能",
+        "商业模式"
+      ],
+      "summary_zh": "前 Zoox CEO 创办的 Hyprlabs 在旧金山发布配送机器人 Roobot，可在车道、人行道与室内通行，时速最高 25 英里，载重 22 磅、续航 10 小时。模式为向餐厅收 10% 平台费、消费者零配送费，称单次配送成本约 20 美分。首批 40 台在德国科隆组装，明年试点。",
+      "why_important_zh": "把「机器人配送」的竞争点从硬件参数推到单位经济模型：用零配送费挑战 DoorDash 等平台抽成结构。若 20 美分成本可复现，将对最后一公里配送的成本曲线产生实质冲击；但目前尚未真正上路，属早期验证。",
+      "importance_score": 4,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-11T16:11:00-08:00"
+        }
+      ],
+      "verification_notes": "已读 TechCrunch 全文并核对参数与商业模式表述。发布活动为美西 12 月 10 日（周四）旧金山，企业新闻稿经 BusinessWire 于 12 月 10 日发出（未作为来源，属通稿）；TechCrunch 报道发布时点为北京时间 12 月 12 日 08:11，故按报道日归入本期，事件本身跨 12-11/12-12 两日。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "事件日不在窗口",
+      "note": "Google 官方博客「SynthID Detector 支持 C2PA 内容凭证」datePublished 为 2026-12-10T17:00Z，即北京时间 12-11 01:00；The Verge 12-12 07:13（北京）才报道，属转载延迟，不归今日。"
+    },
+    {
+      "reason": "事件日不在窗口",
+      "note": "Ai2 开源视觉语言模型 Molmo 3（4B/8B，开放权重+数据+代码）官方博客标注 12 月 3 日；The Decoder 12-12 才发稿，属迟到报道。"
+    },
+    {
+      "reason": "事件日不在窗口",
+      "note": "商汤开源实时交互数字人模型 SenseNova Realita 及配套 API，官网链接后缀为 20261211-1238，即 12-11 12:38 发布。"
+    },
+    {
+      "reason": "无 A 级原始页",
+      "note": "arXiv 论文《Shared roots, national divides》统计 1950 条数据供应商关系、指出 Scale AI 与 Mercor 为单点风险，12-12 经 The Decoder 报道；但 arXiv 提交日为 2026-12-09，且无机构官方稿，弃用。"
+    },
+    {
+      "reason": "无法核对原文",
+      "note": "a16z《Charts of the Week: Agents Pay In Cache》称智能体周耗 203 万亿 token、约为人类 8-10 倍，马斯克据此预测三年内达 1000 倍；a16z 站点对应页 404/超时，无法取得一手图表，仅中文媒体转述，弃用。"
+    },
+    {
+      "reason": "无法核对原文",
+      "note": "Bloomberg 称华为轮值董事长徐直军向供应商透露 2026 年昇腾出货超 100 万颗、未来五年增十倍；bloomberg.com 被拦，无华为官方稿，弃用。"
+    },
+    {
+      "reason": "无法核对原文",
+      "note": "Fortune 称 Altman 确认 OpenAI 与 Jony Ive 的硬件设备 2026 年内不公开、推迟至 2027；fortune.com 返回 403，弃用。"
+    },
+    {
+      "reason": "无法核对原文",
+      "note": "SecurityWeek 称 GitHub 确认 5 月 Nx 扩展供应链攻击中被窃私有仓库升至约 4300 个；securityweek.com 403、GitHub 官方博客未见对应条目，弃用。"
+    },
+    {
+      "reason": "来源级别不足",
+      "note": "闲鱼发布 AI 商品治理公告，禁止境外大模型账号、API 密钥与中转交易等六类商品；仅见聚合早报转述，无平台官方公告原文可核，弃用。"
+    },
+    {
+      "reason": "来源级别不足",
+      "note": "鹿明机器人数亿元 A+ 轮（中泰资本、锡洲国际、柯力传感等）、蓝虫具身数千万元天使轮等融资消息，仅见自媒体报道与二手转述，无公司公告或权威媒体，弃用；Rogo、Runlayer、Exa、Karman 等融资已在 12-11 期归档，不重复。"
+    }
+  ]
+}
