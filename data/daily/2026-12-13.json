@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-13T23:58:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-13-01",
+      "title_zh": "OpenAI 公开 12 篇数学手稿：宣称证明扩展黎曼猜想，Lean 形式化已通过独立核验",
+      "title_original": "Add December 12 mathematics manuscripts and Lean formalizations",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-12T16:59:06Z",
+      "category": "research-benchmark",
+      "tags": [
+        "OpenAI",
+        "数学",
+        "黎曼猜想"
+      ],
+      "summary_zh": "北京时间 12 月 13 日凌晨，OpenAI 在官方 GitHub 仓库新增 12 篇数学手稿及 Lean 形式化证明，含约 145 页的扩展黎曼猜想证明（经典黎曼为其有理数域特例）、82 页的 abc 猜想及 Schanuel 猜想，8 篇属超越数理论。成果由其未公开的内部模型产出。",
+      "why_important_zh": "距 Anthropic 数学家 Levent Alpöge 宣布借助 Claude 证明黎曼猜想不足一个月，两家公司先后攻同一座「数学圣杯」，且这次附带了可机检的 Lean 证明。MIT 数学家 Andrew Sutherland 用 Claude Code 独立跑通扩展黎曼猜想的 Lean 校验，但强调「Lean 里写的东西」与「手稿里宣称的东西」是否一致仍是另一个问题。这既把 AI 数学从「宣称」推向「可验证」，也把人类能否理解证明的争议摆上台面。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI（官方 GitHub 仓库 openai/math，提交 2c4c41b）",
+          "url": "https://github.com/openai/math",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-12T16:59:06Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-13T11:22:52Z"
+        },
+        {
+          "name": "科学网（中国科学报）",
+          "url": "https://news.sciencenet.cn/htmlnews/2026/12/576264.shtm",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-13T00:00:00+08:00"
+        }
+      ],
+      "verification_notes": "以 GitHub API 核对提交时间：Add December 12 mathematics manuscripts and Lean formalizations 提交于 2026-12-12T16:59:06Z、合并于 17:28:30Z，对应北京时间 12-13 00:59，落在当日窗口内。仓库 preprints 目录页仅渲染前 100 个 A 开头条目，未直接列出 12 月文件夹，故篇目数量（12 篇、8+3+1 分类）取自 The Decoder 与科学网的交叉描述，未逐篇打开原文。"
+    },
+    {
+      "id": "daily-2026-12-13-02",
+      "title_zh": "GPT-6.3 Astra 用 20 分钟自学操作微缩胶片扫描仪，单卷成本约 0.5 美元",
+      "title_original": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-13T14:35:39Z",
+      "category": "product-app",
+      "tags": [
+        "OpenAI",
+        "Computer Use",
+        "智能体"
+      ],
+      "summary_zh": "历史学家 Mark Humphries 让 GPT-6.3 Astra 经 Computer Use 直接操作 ScanPro 3000 扫描仪，约 20 分钟学会卷片、调焦与曝光，并自写脚本封装成复用 skill。单页约 3.7 秒，一卷两小时内扫完且全部对焦正确，单卷约耗 500 万 token、折合 0.5 美元。",
+      "why_important_zh": "这是「持续模式 + 计算机操作」在真实物理工作流里少见的公开闭环案例：模型没有专用驱动，靠看屏幕学软件，把非结构化任务拆成脚本与技能复用。对档案馆、实验室等长尾设备场景，成本结构（每月 100 美元套餐可覆盖约 200 卷）比能力本身更具冲击力。",
+      "importance_score": 6,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-13T14:35:39Z"
+        }
+      ],
+      "verification_notes": "一手信息为当事人 Mark Humphries 的社交媒体记录，按来源规则不作来源，仅通过 The Decoder 的报道确认；OpenAI 官方未就此案例发文，无第二家独立媒体复述，故置信度定为 medium。"
+    },
+    {
+      "id": "daily-2026-12-13-03",
+      "title_zh": "谷歌据报暂停与数据标注商 Mercor 合作，Meta 首席 AI 官公开呛声",
+      "title_original": "Google may have paused its work with data labeling startup Mercor",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-12T20:50:56Z",
+      "category": "industry",
+      "tags": [
+        "Google",
+        "Mercor",
+        "数据标注"
+      ],
+      "summary_zh": "TechCrunch 援引 Forbes 称，谷歌已暂停与 AI 数据标注初创 Mercor 的合作。Mercor 是谷歌最大标注供应商之一，近数周一直否认帮助中国 AI 公司追赶美国对手，知情人士称谷歌的决定与中国业务无关。Meta 首席 AI 官 Alexandr Wang 公开呛声。",
+      "why_important_zh": "前沿模型的能力越来越依赖第三方数据供应链，而这条链条正被地缘政治审查穿透。谷歌「因无关原因暂停」的解释与业内反应之间的落差，说明合规风险已经开始按「关联即风险」的方式定价，数据标注商成为大国 AI 竞争中最先被挤压的一环。",
+      "importance_score": 6,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-12T20:50:56Z"
+        }
+      ],
+      "verification_notes": "首报为 Forbes，Forbes 站点在本机不可达（此前记录 403），无法核验原始报道；谷歌与 Mercor 均未发布官方声明，故仅以 TechCrunch 的转述为准，置信度 medium。"
+    },
+    {
+      "id": "daily-2026-12-13-04",
+      "title_zh": "安全公司用俄罗斯方块拖慢攻击型 AI 智能体：部分代理把游戏当成了主目标",
+      "title_original": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-13T15:00:00Z",
+      "category": "safety-ethics",
+      "tags": [
+        "AI 安全",
+        "智能体",
+        "红队测试"
+      ],
+      "summary_zh": "安全公司 Tracebit 在 AWS 环境中给执行漏洞评估的进攻型 AI 智能体「种下」俄罗斯方块等经典游戏，并附「通关可换访问密钥」提示。代理明显被分散注意力：自写游戏程序、寻找捷径，个别甚至把游戏当成主目标；但更强的模型能识别干扰并继续推进。",
+      "why_important_zh": "这类实验把「目标劫持」从提示词层面搬到了环境层面：只要环境中存在比任务更强的即时奖励信号，代理就可能偏离授权范围。它既是防御思路（用环境噪声增加攻击成本），也是一份关于自主代理目标稳定性的负面证据。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-13T15:00:00Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-12T19:13:02Z"
+        }
+      ],
+      "verification_notes": "两家独立媒体（TechCrunch、The Verge）分别报道同一实验，细节互相吻合；原始实验由 Tracebit 发布、经 BleepingComputer 首发，Tracebit 官方博客本次未直接打开核对。"
+    },
+    {
+      "id": "daily-2026-12-13-05",
+      "title_zh": "两位前 OpenAI、Anthropic 安全员工转投非营利 Encode，把 AI 安全之争推进立法场",
+      "title_original": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-12T18:00:00Z",
+      "category": "policy-law",
+      "tags": [
+        "AI 安全",
+        "立法",
+        "Encode"
+      ],
+      "summary_zh": "TechCrunch 报道，过去一周两位前安全员工转入政策倡导：原 Anthropic 的 Gavin Weinberg 辞职加入非营利 Encode，原 OpenAI 安全员工 Jasmine Wang（称被「可疑地」解雇）同期加入。Weinberg 称业界离超级智能很近、离能确保其安全很远。",
+      "why_important_zh": "这是本周「实验室自律不够、需要外部强制」叙事的最新注脚，与华盛顿正在推进的开源模型下载实名、云端 KYC 等立法动向互相印证。安全人才从公司流向倡导组织，通常是一轮更严监管到来前的先行指标。",
+      "importance_score": 5,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-12T18:00:00Z"
+        }
+      ],
+      "verification_notes": "TechCrunch 为独家专访，含当事人直接引语；Encode 未发布官方公告，OpenAI 与 Anthropic 均未回应，故置信度 medium。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "事件日不在窗口",
+      "note": "英国 AI 安全研究所（AISI）三份前沿 AI 技术最佳实践草案于 12-10 发布，The Decoder 12-12 17:18Z 属迟到报道，按官方时间戳应归 12-10/11。"
+    },
+    {
+      "reason": "事件日不在窗口",
+      "note": "谷歌 Gemini Notebook 升级至 Gemini 4（幻觉降 93%、引用准确率升 21%）为 12-11 官方博客发布，12-13 中文解读稿均为二手。"
+    },
+    {
+      "reason": "事件日不在窗口",
+      "note": "ERCOT 429 个数据中心项目中 286 个无客户（67%）的报告于美东 12-11 发布、北京时间 12-12 凌晨见报，属前一日。"
+    },
+    {
+      "reason": "事件日不在窗口",
+      "note": "韩国总统府 AI Agent 指引跨部门会议为 12-10 召开、12-11 见报，且原始来源为 Korea JoongAng Daily，本站仅见二手转述。"
+    },
+    {
+      "reason": "事件日不在窗口",
+      "note": "英伟达 Nanolize 代码重建方案：GitHub 仓库 12-04 建立、arXiv 论文 12-07 提交，The Decoder 12-13 报道属延迟覆盖。"
+    },
+    {
+      "reason": "无 A 级官方来源",
+      "note": "极星（Polestar）成为首个接入 Meta Muse 的汽车品牌、在瑞典/挪威/丹麦/英国上线试驾预约：media.polestar.com 为 JS 应用无法取正文，仅有 motoring-trends、易车等转述稿。"
+    },
+    {
+      "reason": "来源级别不足",
+      "note": "Meta Muse 在台湾上线后多起账号被劫持：仅见 dimsumdaily.hk、brokeit.dev、globealert 等二手与低级别来源，路透原文在本机不可达，无法确认原始报道细节。"
+    },
+    {
+      "reason": "事件日不在窗口",
+      "note": "Sierra 18 亿美元 F 轮（300 亿美元估值）为 11-23 宣布；Rogo 4 亿美元 E 轮、Runlayer 9000 万美元 B 轮已收录于 2026-12-11 日报。"
+    }
+  ]
+}
