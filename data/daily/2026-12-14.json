@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-14T23:58:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-14-01",
+      "title_zh": "DeepSeek 更新 V4.1-Flash-1214：长任务智能体能力大幅提升，英伟达与昇腾 950DT 联合训练",
+      "title_original": "DeepSeek-V4.1-Flash-1214 Update",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14",
+      "category": "model-release",
+      "tags": [
+        "DeepSeek",
+        "大模型",
+        "昇腾"
+      ],
+      "summary_zh": "DeepSeek 将 V4.1-Flash 迭代至 V4.1-Flash-1214，官方称由英伟达与昇腾 950DT 联合训练，网页、App 与 API 同步切换，调用方式与价格不变。官方基准为 Terminal Bench 4.1 得 61.1、OSWorld V2.1 得 83.3、清华研究级数学私有测试集 65.7。新模型用并行工具调用减少等待，Computer Use 可后台操作电脑完成长周期任务，支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架。",
+      "why_important_zh": "一个 Flash 级小模型把 OSWorld 类电脑操作任务推到 83 分区间，同时训练侧公开使用国产昇腾 950DT，说明国产算力已进入大模型训练主环节而非仅推理。对成本敏感、需要长周期自动化办公的国内应用，这是可以直接切换的现成能力升级，且价格未变。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "DeepSeek API Docs 官方更新日志",
+          "url": "https://api-docs.deepseek.com/updates",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-14"
+        }
+      ],
+      "verification_notes": "已 curl 取得官方 changelog 页面全文，页首标注 Date: 2026-12-14，含基准数值与训练芯片描述；页面无具体时分，published_at 仅记日期。"
+    },
+    {
+      "id": "daily-2026-12-14-02",
+      "title_zh": "出版商称 Meta 策划「Project Vellum」：买断数百万册纸书工业扫描后销毁以训练 AI",
+      "title_original": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T15:27:04Z",
+      "category": "policy-law",
+      "tags": [
+        "Meta",
+        "版权诉讼",
+        "训练数据"
+      ],
+      "summary_zh": "据 The Verge 援引 Politico 报道，在针对 Meta 的版权诉讼中被披露的内部文件显示，Meta 曾推进代号「Project Vellum」的计划：购买数百万册纸质书，送进工业扫描设备转为训练数据，并可选择扫描后销毁，以规避盗版指控，规模一度计划达 2000 万册。Meta 一方以「扫描并销毁属合理使用」的法院判决作为抗辩依据。",
+      "why_important_zh": "训练数据来源合法性是这一轮 AI 版权诉讼的核心争点。「买书—扫描—销毁」若被法院接受，等于为模型训练开出一条合法但极昂贵的实物获取路径，同时把工业扫描设备变成继 GPU、内存之后的又一瓶颈环节。文件来自正在进行的诉讼，判决结果将同时约束所有大模型厂商的数据采购方式。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-14T15:27:04Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-14T14:25:00Z"
+        }
+      ],
+      "verification_notes": "已打开 The Verge 原文，datePublished 2026-12-14T15:27:04+00:00，含 Project Vellum、2000 万册、扫描后销毁与合理使用抗辩等细节；The Decoder 同日独立成文，可交叉。诉讼文件本体未直接取得，报道均指向 Politico 的调查。"
+    },
+    {
+      "id": "daily-2026-12-14-03",
+      "title_zh": "荷兰借 G20 阻击美国 MATCH 法案：ASML 对华成熟设备销售与售后或被卡",
+      "title_original": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump's G20",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T14:32:45Z",
+      "category": "policy-law",
+      "tags": [
+        "ASML",
+        "出口管制",
+        "MATCH Act"
+      ],
+      "summary_zh": "荷兰拟在本周于佛罗里达多拉举行的 G20 峰会上，挑战美国拟议的 MATCH 法案。该法案要求盟友对本国企业实施更严出口管制，将限制 ASML 向中国销售较成熟的光刻设备并提供维修服务。荷兰贸易大臣上周已赴华盛顿游说，首相耶滕计划直接向特朗普提出；美国众议院上周四已阻止含该条款的国防授权案先行推进，规则委员会定于周一重新审议。",
+      "why_important_zh": "这是美国把对华出口管制「外包」给盟友的规则，第一次遭到盟友政府正面反击。ASML 垄断最先进光刻机，是台积电代工英伟达 AI 芯片的咽喉；一旦法案落地，受损的不只是 ASML 约两成的中国营收，还包括全球成熟制程的扩产节奏。周一的规则委员会表决是下一个观察点。",
+      "importance_score": 8,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-14T14:32:45Z"
+        }
+      ],
+      "verification_notes": "已打开 CNBC 原文核对标题与 datePublished（14:32:45+0000），正文含荷兰贸易大臣 Sjoerd Sjoerdsma 赴美游说、首相 Rob Jetten 拟在 G20 直接向特朗普提出、ASML 发言人回应等要素。仅单一来源，未取得第二家权威媒体或荷兰政府原文，故置信度记 medium。"
+    },
+    {
+      "id": "daily-2026-12-14-04",
+      "title_zh": "韩国推出政府主导的免费 AI 助手「AI for All」，只跑国产模型",
+      "title_original": "South Korea launches free, government-backed AI service to rival ChatGPT",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T14:31:53Z",
+      "category": "product-app",
+      "tags": [
+        "韩国",
+        "主权AI",
+        "AI助手"
+      ],
+      "summary_zh": "韩国科学技术信息通信部联合 SK 电讯、KT、Kakao 推出免费政府版 AI 服务「AI for All」，周二起通过 App、网站，部分场景还可用电话、短信和通讯软件使用，且只运行本国自研模型。部长裴庆勋称，助手覆盖预约、办事、申领公共福利等人生各阶段任务。韩国是全球付费 AI 渗透率最高的市场之一，9 月有 2470 万人用过 ChatGPT。政府 2027 年计划投入约 1.89 亿美元，主要用于 GPU 等算力。",
+      "why_important_zh": "这是第一个把「全民免费 AI 入口」当作公共基础设施来建的国家级项目，且明确以国产模型替代外国服务。它同时暴露短板：Artificial Analysis 给这些模型的智能指数只有 8 到 11 分，而 Anthropic 旗舰为 65，说明主权 AI 目前买到的是可控性而非能力。对同样在推政务大模型的市场，这是一份可对照的样本。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-14T14:31:53Z"
+        }
+      ],
+      "verification_notes": "已打开 The Decoder 原文，datePublished 2026-12-14T14:31:53+00:00，正文标注信息来自路透社。路透社原稿本机不可达，韩国科技部官网英文公告页返回 404，故未见一手政府公告，仅以可核验的 B 级转述入库，置信度记 medium。"
+    },
+    {
+      "id": "daily-2026-12-14-05",
+      "title_zh": "微软总裁史密斯：公众不信任会拖住 AI，国会应尽快立联邦安全规则",
+      "title_original": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T03:39:23Z",
+      "category": "policy-law",
+      "tags": [
+        "微软",
+        "AI立法",
+        "网络安全"
+      ],
+      "summary_zh": "微软总裁兼副董事长布拉德·史密斯 13 日接受福克斯新闻「The Sunday Briefing」采访时警告，公众对 AI 缺乏信任会妨碍其收益落地，并敦促新一届国会加快联邦 AI 安全立法，主张参照核电与航空航天的经验，在继续创新的同时设安全护栏。被问及 60 天内食品、水或电力供应可能中断的风险时，他称利用 AI 发动网络攻击是近期最大威胁，AI 智能体让个人攻击者获得过去只有强国才有的能力。",
+      "why_important_zh": "微软此前已公开呼吁国会在 2027 年上半年通过 AI 安全立法，其中包含允许联邦官员阻止发布「过于危险」的前沿模型条款。这次由总裁在电视访谈中定调，是把企业诉求转成公共议程的动作；对前沿模型发布节奏和合规成本都有直接影响。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-14T03:39:23Z"
+        }
+      ],
+      "verification_notes": "已打开 CNBC 原文，标题与 datePublished（03:39:23+0000，即北京 11:39）一致，含史密斯直接引语与 Tenable 高管评论；访谈本身录制于美国时间 13 日周日，报道发布于北京时间今日窗口内。"
+    },
+    {
+      "id": "daily-2026-12-14-06",
+      "title_zh": "摩根大通并购主管：AI 基建支出明年就可能触顶，随后或平台化三四年",
+      "title_original": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T14:15:01Z",
+      "category": "industry",
+      "tags": [
+        "资本开支",
+        "数据中心",
+        "摩根大通"
+      ],
+      "summary_zh": "摩根大通全球并购主管 Charlie Bouckaert 对 CNBC 表示，支撑美国经济增长与股市的 AI 基础设施支出最快明年见顶。五大超大规模厂商（微软、谷歌、亚马逊、Meta、甲骨文）今年资本开支预计达 7800 亿美元，2027 年因项目承诺与支出之间的时滞仍会上升，但资本市场对 AI 建设的约束将限制进一步扩张。他称「明年大概是速度上限」，此后更可能进入三到四年的平台期，而非崩塌。",
+      "why_important_zh": "这是投行一线对 AI 资本开支曲线给出的少见的顶部判断，且给了「平台化而非崩盘」的具体路径，比笼统的泡沫论更可用于资产配置。7800 亿美元资本开支是当前美股盈利预期的主要支点，一旦增速见顶，算力租赁、电力与数据中心供应链的定价逻辑都要重估。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-14T14:15:01Z"
+        }
+      ],
+      "verification_notes": "已打开 CNBC 原文，datePublished 14:15:01+0000，含 Bouckaert 职务、7800 亿美元资本开支口径与直接引语。"
+    },
+    {
+      "id": "daily-2026-12-14-07",
+      "title_zh": "Bloom 报告：企业终端上过半 Shell 命令已由 AI 智能体执行",
+      "title_original": "AI agents now run more than half of shell commands on enterprise endpoints, Bloom finds",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T14:00:03Z",
+      "category": "safety-ethics",
+      "tags": [
+        "AI智能体",
+        "终端安全",
+        "权限治理"
+      ],
+      "summary_zh": "终端安全初创公司 Bloom Security 发布报告《Bloom's Atlas: A Guide to the Uncharted Workspace》，基于 2026 年全年在其保护的 1 万多个企业终端上采集的匿名数据：AI 智能体已执行这些终端上超过一半的 Shell 命令，94% 的终端至少运行一个智能体，85% 装有技能、MCP 服务器或插件等扩展。报告自述样本偏向主动部署 Bloom 的客户，存在选择偏差。",
+      "why_important_zh": "数字本身来自单一厂商，但趋势明确：智能体已从「给建议」变成「直接执行」，而技能、MCP 与插件正是扩大其可触达范围的部件。这意味着企业安全的控制点正从人的操作审计，转向智能体权限边界与工具白名单，事故责任归属也随之改变。",
+      "importance_score": 5,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/14/ai-agents-now-run-more-than-half-of-shell-commands-on-enterprise-endpoints-bloom-finds/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-14T14:00:03Z"
+        }
+      ],
+      "verification_notes": "已打开 SiliconANGLE 原文，datePublished 2026-12-14T14:00:03+00:00，含报告名称、样本量与偏差说明。报告原始 PDF 为厂商材料（非 A 级），媒体正文即为其可核验载体，故置信度 medium。"
+    },
+    {
+      "id": "daily-2026-12-14-08",
+      "title_zh": "变更模拟初创 Stag 融资 1020 万美元，为 AI 写的代码提前预演故障",
+      "title_original": "Stag raises $10.2M to simulate code changes before they cause outages",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T14:30:28Z",
+      "category": "funding-ma",
+      "tags": [
+        "融资",
+        "AIOps",
+        "代码变更"
+      ],
+      "summary_zh": "总部位于佛罗里达州奥兰多的 Stag 宣布完成 1020 万美元新融资。其平台为客户的云与 Kubernetes 环境建立实时因果模型，在代码变更进入生产前模拟其对现有服务、权限与负载的影响，再把工程师或 AI 智能体引导到安全路径。公司瞄准的是 AI 智能体大量写代码之后，变更引发的基础设施故障与停机。",
+      "why_important_zh": "AI 生成代码的比例上升，正在把「变更风险」变成运维的头号变量；Stag 把因果模型放在变更之前而非事故之后，是 AIOps 从告警转向预防的一类新尝试。融资金额不大，但它指向的是所有用智能体写代码的团队都要补的一环。",
+      "importance_score": 4,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/14/stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-14T14:30:28Z"
+        }
+      ],
+      "verification_notes": "已打开 SiliconANGLE 原文，datePublished 2026-12-14T14:30:28+00:00，标题、金额 1020 万美元与总部地点一致；公司官网未取得独立新闻稿，故仅以该报道为来源。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "无法取得 A 级原文",
+      "note": "海光信息「深算四号（DCU-4G）」：上交所公告接口与巨潮资讯查询均返回空结果，公司官网 hygon.cn 仅有 547 字节外壳页，无可核验正文与发布日期，按规则丢弃。"
+    },
+    {
+      "reason": "无法取得 A 级原文",
+      "note": "字节跳动 Seed3D 3.0：seed.bytedance.com 为前端渲染单页应用，博客无独立文章页可抓取，取不到标题与发布日期。"
+    },
+    {
+      "reason": "来源不可达",
+      "note": "FT 报道「AI 芯片抵押融资规模达 2320 亿美元」：ft.com 在本机连接超时（HTTP 000）；中文转述稿（中新经纬、格隆汇）属聚合，不能作来源。"
+    },
+    {
+      "reason": "来源不可达",
+      "note": "CoreWeave 43 亿美元投资级定期贷款：coreweave.com 被 Cloudflare 拦截（403），无官方新闻稿原文可核。"
+    },
+    {
+      "reason": "来源不可达",
+      "note": "OpenAI 得州伊斯特兰县「Primrose」数据中心项目：原始报道本机不可达，仅有财联社等中文快讯转述。"
+    },
+    {
+      "reason": "无法与原文对齐",
+      "note": "「Anthropic 调查 49 万 Claude 用户、六成担心过度依赖」：anthropic.com 研究列表与 sitemap lastmod 均无对应条目，无法确认原文发布日期，The Decoder 报道时间不足以定位一手材料。"
+    },
+    {
+      "reason": "体裁不符",
+      "note": "Stack Overflow CEO 谈「没在死」：The Verge 播客节目，非新闻事件，无独立发布时点。"
+    },
+    {
+      "reason": "来源级别不足",
+      "note": "阿里 HappyWan 与视频生成价格战（1.2 元/秒）：仅见中文聚合稿与厂商口径转述，无官方一手发布页可核。"
+    },
+    {
+      "reason": "内容不适合收录",
+      "note": "The Decoder 关于上海 AI 产业的报道涉及政治性叙述，不纳入行业日报。"
+    },
+    {
+      "reason": "重复归档",
+      "note": "俄罗斯方块等游戏拖慢攻击型 AI 智能体（Tracebit 研究）已收录于 2026-12-13 期；英伟达 Nanolize、GPT-6.3 Astra 操作微缩胶片扫描仪亦为 12-13 已归档事件。"
+    }
+  ]
+}
