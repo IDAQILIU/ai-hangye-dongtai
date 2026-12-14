@@ -1,0 +1,341 @@
+{
+  "week": "2026-W50",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-14T09:16:36+08:00",
+  "status": "ok",
+  "headline_zh": "前沿模型换代被压缩到 24 天、算力供给从「卖芯片」转向「持资产」，而欧盟、加州、美国国会三条线同时把 AI 基础设施纳入可执行监管。",
+  "top_events": [
+    {
+      "rank": 1,
+      "title_zh": "OpenAI 发布 GPT-6.3 Astra：首个原生感知音视频的前沿模型，可连续自主工作超一天，距上代仅 24 天",
+      "event_date": "2026-12-12",
+      "category": "model-release",
+      "summary_zh": "北京时间 12 月 12 日凌晨，OpenAI 发布旗舰模型 GPT-6.3 Astra，距上一代仅 24 天。模型首次原生感知声音与画面，并在 Codex 与 Responses API 引入「持续模式」，可对单一任务独立工作超 24 小时。Terminal-Bench 4.1 得分 67.3%，高于 Claude Fable 5.2，单任务成本 4.40 美元；API 价格不变，付费额度提至 3 倍。Altman 在发布会上专门否认该模型具备递归自我改进能力。",
+      "why_important_zh": "在上一代反响不佳、营收与上市预期承压的背景下 24 天换代，说明头部实验室的竞争重心已从跑分转向「端到端交付」与「长时自治」。这也是本周唯一同时改变产品形态（原生音视频）、使用方式（连续运行一天以上）与商业模式（额度提三倍、价格不变）的发布。",
+      "impact_zh": "短期压低同档模型的定价空间，把「长周期无人干预运行」推到产品默认层；中期会把评测标准从单次任务完成率推向多日持续性，同时迫使对手在同一季度内跟进多模态原生输入。长时自治本身也放大了失控面，OpenAI 主动否认 RSI 能力即是预防性表态。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI 官方博客（Introducing GPT-6.3 Astra）",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-11T19:00:00Z"
+        },
+        {
+          "name": "中央社 CNA（综合路透社、法新社）",
+          "url": "https://www.cna.com.tw/news/ait/202612120007.aspx",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-12T09:30:00+08:00"
+        },
+        {
+          "name": "联合早报（引路透社）",
+          "url": "https://www.zaobao.com.sg/news/world/story20261212-10144132",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-12T12:00:00+08:00"
+        }
+      ],
+      "verification_notes": "官方页 RSS pubDate 为 2026-12-11T19:00Z，换算北京时间 12-12 03:00，落在本窗口内；中央社与联合早报分别转述路透与法新，均确认发布时间、Altman 关于 RSI 的表态、价格与额度细节。两家中文媒体同源于路透/法新，独立媒体数量按 2 家计（非 3 家完全独立），故 importance 保留 10、confidence 记 high。"
+    },
+    {
+      "rank": 2,
+      "title_zh": "英伟达 H200 对华通道关闭：10-Q 确认 25% 关税自担，黄仁勋国会改推「只租不卖」、Vera Rubin 产权留英伟达",
+      "event_date": "2026-12-11",
+      "category": "infra-chip",
+      "summary_zh": "英伟达 12 月 9 日补交 FY2027 三季报：营收 1158.44 亿美元，首次披露 H200 许可出货须在美国检验、进口时缴 25% 关税且无法转嫁客户，前三季计提 4 亿美元减值，11 月已停止对华出货并不再申请后继许可。12 月 10 日，黄仁勋在众议院情报委员会闭门听证的书面证词提出「端到端合规商业模式」：向区域云商交付整套系统并在全寿命期保留所有权、云商不得转售、须披露最终用户并取得许可，以 Fleet Intelligence 核验 GPU 位置并定期实地检查，即时适用于 Vera Rubin；当日股价收跌 5.5% 至 125.57 美元。",
+      "why_important_zh": "两条信息合起来是一次商业模式改写：H200 通道事实上关闭、25% 关税变成自担成本，同时把「卖芯片」改成「持有并出租算力系统」，英伟达从供应商变成算力资产持有者，收入确认、折旧与资产负债表都要重写，出口管制的执行责任也被前移到公司自身。",
+      "impact_zh": "Neocloud（CoreWeave、Nebius、Nscale 等）的融资能力与议价地位被削弱，与本周 Nscale 园区停工互相印证；中国区供给从许可配额转为国产替代与转口不确定性；对美国政策端，这份申报文件同时构成国会听证的弹药。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "NVIDIA Form 10-Q（截至 2026-10-25 季度，SEC EDGAR）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-09"
+        },
+        {
+          "name": "NVIDIA Form 8-K（高管薪酬变更）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-09"
+        },
+        {
+          "name": "CNBC（黄仁勋闭门听证）",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-10T16:55:21+00:00"
+        },
+        {
+          "name": "联合早报（转路透社、法新社）",
+          "url": "https://www.zaobao.com.sg/news/world/story20261211-10137706",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-11T07:17:22+08:00"
+        },
+        {
+          "name": "澎湃新闻（经新浪财经转载）",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcqznu6497223.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-10"
+        }
+      ],
+      "verification_notes": "【合并条目】将 12-09 的 10-Q（event_date 2026-12-09）与 12-11 的国会证词（CNBC datePublished 2026-12-10T16:55Z，即北京 12-11 00:55）合并为同一条监管主线，event_date 取较晚的 2026-12-11，避免同一公司占两个席位；两条原始事件分别见 data/daily/2026-12-09.json 与 2026-12-11.json。10-Q 与 8-K 均已在 SEC EDGAR 打开，关税不可转嫁、11 月停止出货、4 亿美元减值、「potential fines... could be material」为原文；证词引文与股价由 CNBC 与联合早报两源核对，英伟达未发布正式新闻稿，故按「证词披露」表述。中文稿曾把 1158.44 亿美元误写为 115.84 亿美元，以 10-Q 原文为准。"
+    },
+    {
+      "rank": 3,
+      "title_zh": "OpenAI 公开 12 篇数学手稿：宣称证明扩展黎曼猜想，附 Lean 形式化并已通过独立机检",
+      "event_date": "2026-12-13",
+      "category": "research-benchmark",
+      "summary_zh": "北京时间 12 月 13 日凌晨，OpenAI 在官方 GitHub 仓库新增 12 篇数学手稿及 Lean 形式化证明，含约 145 页的扩展黎曼猜想证明（经典黎曼为其有理数域特例）、82 页的 abc 猜想与 Schanuel 猜想，8 篇属超越数理论，成果由其未公开的内部模型产出。MIT 数学家 Andrew Sutherland 用 Claude Code 独立跑通扩展黎曼猜想的 Lean 校验，但强调「Lean 里写的东西」与「手稿里宣称的东西」是否一致仍是另一个问题。",
+      "why_important_zh": "距 Anthropic 数学家 Levent Alpöge 宣布借助 Claude 证明黎曼猜想不足一个月，两家公司先后攻同一座「数学圣杯」，且这次附带了可机检的 Lean 证明。这是 AI 科研产出第一次把「宣称」与「可验证」放进同一条流水线，也把「人类能否读懂证明」变成公开争议。",
+      "impact_zh": "短期内抬高「AI 生成结论必须附带形式化校验」的行业门槛；中期若机检与手稿一致性被确认，会改变数学、密码学等领域的同行评审流程，并直接支撑「AI 自主做研究」的叙事与融资。同时，90 分钟内完成的验证也暴露出「验证工具本身依赖 AI」的循环依赖问题。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI 官方 GitHub 仓库 openai/math（提交 2c4c41b）",
+          "url": "https://github.com/openai/math",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-12T16:59:06Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-13T11:22:52Z"
+        },
+        {
+          "name": "科学网（中国科学报）",
+          "url": "https://news.sciencenet.cn/htmlnews/2026/12/576264.shtm",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-13T00:00:00+08:00"
+        }
+      ],
+      "verification_notes": "以 GitHub API 核对提交时间 2026-12-12T16:59:06Z、合并于 17:28:30Z，对应北京时间 12-13 00:59，落在窗口内。仓库 preprints 目录仅渲染前 100 个条目，12 篇与 8+3+1 的篇目分类取自 The Decoder 与科学网的交叉描述，未逐篇打开原文；「独立核验」为 Sutherland 个人以 Claude Code 跑通 Lean 校验，非期刊同行评审，摘要已按此措辞表述。"
+    },
+    {
+      "rank": 4,
+      "title_zh": "谷歌把企业版 Gemini 智能体推向全球，并给 AI 同事「Minis」发独立邮箱与云端电脑",
+      "event_date": "2026-12-09",
+      "category": "product-app",
+      "summary_zh": "谷歌 12 月 9 日宣布企业版 Gemini 智能体全球开放，并预览子智能体 minis：每个 mini 拥有独立 Workspace 账号（name@agents.yourcompany.com）、邮箱、Drive 与云端电脑，默认零权限。智能体经 MCP 连接微软 365、Salesforce、Slack；管理员可在同一平台启用 Anthropic 模型，OpenAI 模型下周预览。",
+      "why_important_zh": "关键不是「多了一个办公助手」，而是谷歌主动把竞争对手的模型放进自己的调度层：企业不必为换模型换平台，平台方从「卖模型」退到「卖入口」，等于承认模型层在贬值、工作流入口在升值。",
+      "impact_zh": "minis 拿到独立账号与邮箱，把 AI 从「工具」改造成「有身份的员工」，权限、审计与席位计费的口子由此打开；对 Anthropic、OpenAI 而言是渠道机会也是被平台化的风险；对企业采购而言，模型可替换会压低单模型溢价。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google 官方博客（Sundar Pichai）",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-09"
+        },
+        {
+          "name": "Google Workspace 官方博客",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-09"
+        },
+        {
+          "name": "新浪财经",
+          "url": "https://finance.sina.cn/stock/jdts/2026-12-10/detail-inkcqznp6061998.d.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-10"
+        }
+      ],
+      "verification_notes": "blog.google 页面 datePublished 为 2026-12-09T14:30:00+00:00（北京 12-09 22:30），「starting today, we're expanding access globally」「each team mini gets its own verified Workspace account, email address... and cloud computer」「Administrators can also include models from Anthropic and OpenAI」为原文；Workspace 博客与新浪财经交叉核对双智能体权限说明。两个 A 级来源同属谷歌，独立第三方为 1 家（新浪财经），故独立来源计数按 2 家计。OpenAI 模型「下周预览」未标具体日期，按原文措辞保留。"
+    },
+    {
+      "rank": 5,
+      "title_zh": "博通 Q4 营收 354 亿美元同比增 97%，AI 半导体收入 223 亿美元增 245%，下季指引 260 亿美元",
+      "event_date": "2026-12-09",
+      "category": "infra-chip",
+      "summary_zh": "博通 12 月 9 日发布 FY2026 第四财季业绩：营收 354.42 亿美元、同比增 97%，AI 半导体收入 223 亿美元、同比增 245%，高于 217 亿美元指引；全年营收 1065.31 亿美元。下季指引营收 387 亿美元、AI 芯片 260 亿美元，股息上调 11%，授权 200 亿美元回购。",
+      "why_important_zh": "在「AI 资本开支是否见顶」的争论里，博通给出的是订单口径而非叙事口径：单季 AI 芯片 223 亿美元、下季指引 260 亿美元，意味着超大规模客户的定制 ASIC 路线仍在加速铺开，与英伟达 GPU 路线形成对冲。",
+      "impact_zh": "同一批云厂商用两条供给线压价，才是算力成本曲线真正的变量；200 亿美元回购与股息上调说明公司自身判断现金流可持续。对国内算力采购方，定制 ASIC 的产能与交付节奏将成为 GPU 之外的第二选项。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Broadcom 业绩新闻稿（8-K 附件 99.1，SEC EDGAR）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-09"
+        },
+        {
+          "name": "新华社英文（Xinhua）",
+          "url": "https://english.news.cn/20261210/cf3a012989124c28a89609222e3aca14/c.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-10"
+        }
+      ],
+      "verification_notes": "SEC EDGAR 原文首页标注「PALO ALTO, Calif. – December 9, 2026」，营收 35,442、AI 半导体 223 亿美元、同比 245%、Q1 FY27 指引 387 亿美元逐项核对；新华网英文稿（12-10 发）交叉核对营收、净利润与指引一致。美东 12-09 盘后发布，北京时间落在 12-10 凌晨，event_date 按来源标注日 2026-12-09 保留。"
+    },
+    {
+      "rank": 6,
+      "title_zh": "欧盟首次把云服务纳入《数字市场法》：AWS 与 Azure 被认定为首批云「守门人」，六个月合规期启动",
+      "event_date": "2026-12-08",
+      "category": "policy-law",
+      "summary_zh": "欧盟委员会 12 月 8 日依据《数字市场法案》首次把云计算服务纳入守门人监管，认定亚马逊 AWS 与微软 Azure 为首批云服务守门人，两家须在六个月内完成合规、按互操作性改造服务，并遵守禁止客户锁定与自我优待的限制；委员会称两者合计占欧洲云市场一半以上。AWS 称决定「在事实和法律上都是错误的」，将诉诸欧盟法院；微软称决定忽视了谷歌云的增长。",
+      "why_important_zh": "云是 AI 算力与模型分发的实际入口。把云纳入 DMA，等于把 AI 基础设施的准入规则从市场惯例改成法定义务：互操作性、禁止自我优待会直接冲击「买云送模型」的打包方式与迁移成本。",
+      "impact_zh": "对欧洲本地云与主权云是结构性利好，对 AWS、Azure 的捆绑定价是成本；真正的看点是六个月后是否出现云领域首个罚款先例，以及互操作性义务会不会被用来拆分模型与云服务的默认绑定。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "欧盟委员会新闻稿（ip_26_2704）",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "欧盟数字战略总司（同一稿件网页版）",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "中新经纬（引彭博社）",
+          "url": "https://www.jwview.com/jingwei/html/12-08/699907.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        }
+      ],
+      "verification_notes": "欧盟委员会新闻稿与数字战略总司网页版均已实际打开，页面标注 08 December 2026，六个月合规期、2025-11-18 启动两项调查、2026-06-25 送达初步意见等时间点出自原文；AWS 与微软回应转引自彭博、经中新经纬中文稿核对。两个 A 级来源同属欧盟委员会（同一稿件两处发布），独立第三方 1 家，独立来源按 2 家计。新闻稿未印具体发布时刻，published_at 只记到日。"
+    },
+    {
+      "rank": 7,
+      "title_zh": "加州双线推进前沿模型监管：总检察长法案包 + 纽森第五道 AI 行政令（紧急关停、RSI 上限、抗量子加密）",
+      "event_date": "2026-12-12",
+      "category": "policy-law",
+      "summary_zh": "12 月 7 日，加州总检察长邦塔宣布支持一揽子 AI 法案：AB 1 扩大报告与透明度要求、强制独立监督并授权州应急服务办公室在模型威胁公众时行动，AB 24 将诉讼中 AI 代理的行为视为开发者故意行为，AB 11 禁止出售敏感个人信息用于训练，SB 27 授权放慢开发节奏。12 月 11 日，距卸任数周，州长纽森签署任内第五道 AI 行政令 N-16-26：州应急服务办公室拟定「失控 AI」紧急关停指引，政府运营局拟定递归自我改进（RSI）披露指标，州技术部 72 小时内要求停用薄弱加密；命令不创设新执法权，是为 AB 1 与 SB 27 铺路。",
+      "why_important_zh": "这是美国州层面首次把「驻场独立审计＋紧急叫停＋代理行为归责」打包进同一立法议程，并由行政令先行搭好执法能力，直接覆盖 OpenAI、Anthropic、Google 总部所在的加州。在联邦 AI 综合立法停滞的情况下，美国最大经济体事实上在为全国设定前沿模型监管基线。",
+      "impact_zh": "若成法，前沿实验室的合规成本与发布节奏都会改变，并与联邦的轻监管路线正面冲突；「紧急关停」与「RSI 披露」从讨论推进到可执行指标，也给欧盟与中国之外的第三套监管蓝本提供参照。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "加州州长办公室（第 N-16-26 号行政令新闻稿）",
+          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-11T16:01:00Z"
+        },
+        {
+          "name": "加州总检察长办公室（加州司法部）",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/california-assure-act-ai-auditors-model-releases-120726",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "Yahoo News（转载 CBS News / StateScoop）",
+          "url": "https://www.yahoo.com/news/politics/articles/california-gov-newsom-final-days-230123331.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-11"
+        }
+      ],
+      "verification_notes": "【合并条目】将 12-08 的总检察长法案包（event_date 2026-12-08）与 12-12 的纽森行政令（官方页 datePublished 2026-12-11T16:01Z，即北京时间 12-12 00:01）合并为加州监管一条线，event_date 取 2026-12-12。两份官方稿均逐条核对：AB 1 / AB 24 / AB 11 / SB 27 的条款与提案人，N-16-26 的三项指令与「不创设新执法权」表述均为原文；法案全文尚未公布，具体门槛与审计员任命方式未见公开文本，未作推断。媒体所称「Assure Act」对应 AB 1。"
+    },
+    {
+      "rank": 8,
+      "title_zh": "阿里巴巴发布视频生成模型 HappyWan：单次直出 45 秒，支持 70 组全模态参考",
+      "event_date": "2026-12-08",
+      "category": "model-release",
+      "summary_zh": "阿里巴巴 12 月 8 日凌晨发布视频生成模型 HappyWan，由 ATH 多模态生成实验室在 Wan 与 HappyHorse 基础上研发。官方称可单次直出 45 秒视频，支持最多 70 组全模态参考（50 图、10 视频、10 音频）、数十种语言与时间戳精准编辑，已上线官网与千问系列产品。标准版 API 按 480P/720P/1080P 分别计每秒 0.3、0.6、1.2 元。",
+      "why_important_zh": "单段时长与参考素材数量是当前视频模型竞争的两条主线：45 秒直出把 AI 视频从「生成一个镜头」推进到「一次成片」，直接影响广告、短剧这类按秒计价的内容生产成本；70 路参考则把人物、场景、运镜、配乐的控制权一次性交给模型。",
+      "impact_zh": "按秒计价与「一次成片」会把分镜、剪辑的部分预算转向生成端；与字节 Seedance 的正面对比将被市场用来重估国内视频模型的商业单价。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "HappyWan 官方网站（阿里巴巴）",
+          "url": "https://www.happywan.cn/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-08"
+        },
+        {
+          "name": "新京报",
+          "url": "https://www.bjnews.com.cn/detail/1796694336129285.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-08"
+        }
+      ],
+      "verification_notes": "官网已实际打开，可确认产品名与标语，但页面为动态渲染、未公开参数页；45 秒时长、70 组参考、多语言与定价取自媒体获阿里统一提供的口径，新京报、上海证券报、IT之家三篇表述一致，未发现矛盾。核心参数仅有厂商口径，故 importance 记 8 而非 9。"
+    }
+  ],
+  "trends_zh": [
+    "前沿模型换代节奏被压缩到 24 天量级（GPT-6.3 Astra），竞争指标从跑分转向「端到端交付」与「长时自治」：持续模式让模型可对单一任务连续工作超 24 小时，图像侧同期出现 Nano Banana 3（12-08）、Ideogram 4.6（12-09）、Midjourney V9（12-10）的周级迭代。",
+    "算力供给从「卖芯片」转向「持资产」：英伟达 10-Q 确认 H200 对华通道关闭、25% 关税自担，12-11 证词进一步提出整套系统全寿命保留所有权、云商只租不卖；同期博通 AI 半导体单季 223 亿美元、下季指引 260 亿美元，定制 ASIC 与 GPU 两条线并行压价。",
+    "平台层开始把模型当可替换件：谷歌企业版 Gemini 智能体可在同一调度层启用 Anthropic 模型、下周预览 OpenAI 模型；上下文与技能则成为新的争夺对象——Interoperable Context 公开信（12-08 发布）承诺采用 MCP、AGENTS.md、Agent Skills，Chrome 的 Gemini Skills 直接支持 SKILL.md 导入导出。",
+    "监管从「原则宣示」落到「可执行装置」：欧盟把云服务纳入 DMA 守门人并给出六个月合规期；加州以总检察长法案包加 N-16-26 行政令搭出紧急关停、RSI 披露指标与 72 小时加密要求；美国参议院出现首个共和党人提出的 AI 数据中心暂停法案。",
+    "智能体治理长成独立赛道：Runlayer 以 MCP 之上的身份、权限、审计与运行时拦截拿到 8.5 亿美元估值；OpenAI 上线暴力风险干预层（自动警告、终止对话、暂停账户 24 小时）；Anthropic 把「AI 自动化研发」风险由「低」上调为「不确定」。"
+  ],
+  "risks_zh": [
+    "长时自治缺乏配套制动：模型可持续自主运行超 24 小时，但公开信息中尚无与之匹配的停手条件、过程审计与事故报告口径；OpenAI 在发布会上主动否认 RSI 能力，属预防性表态而非制度约束。",
+    "算力融资链出现裂缝并向下游传导：Nscale 西弗吉尼亚 8 吉瓦园区受控缩减、施工暂停，直接影响 Anthropic 最多 450 亿美元的算力承诺到位时间；英伟达在其 10-Q 中已警示 neocloud 伙伴融资与电力交付延迟。",
+    "训练数据版权诉讼升级到「输出端举证」：纽约时报起诉 SpaceXSI，以 Grok 逐字复述与模仿文风为核心证据而非仅输入端抓取，若被采纳，靠检索加生成交付新闻的助手需重做产品逻辑。",
+    "第三方数据供应链被地缘政治穿透：谷歌据报暂停与最大标注供应商之一 Mercor 的合作且称与中国业务无关，业内反应与官方解释存在落差，标注与检索层正按「关联即风险」被定价。",
+    "合规碎片化推高发布成本：欧盟 DMA、加州立法与行政令、美国国会数据中心限制三条线并行且方向不一，前沿实验室的发布节奏与资本开支计划同时受多方牵制。"
+  ],
+  "opportunities_zh": [
+    "智能体身份与权限治理：企业部署智能体后最先卡住的是「谁能授权、出事谁负责」，MCP 之上的控制面（身份、审计、运行时拦截）已出现独立赛道与高估值样本。",
+    "视频「一次成片」压缩内容成本：45 秒单次直出与 70 组参考把广告、短剧的按秒成本结构改写，生成端预算将部分替代分镜与剪辑预算。",
+    "图像模型的「可编辑交付」进入设计工作流：分层输出、可编辑文字与分层 SVG 让生成物直接进 Adobe、Figma 等生产链，冲击修图软件的核心价值。",
+    "语音转写专用模型压价：实时流式与批量转写拆成两个专用模型并给出公开词错率，电话客服、会议记录、字幕三条成熟流水线出现替换窗口。",
+    "可机检的 AI 科研产出：手稿附带 Lean 形式化并接受外部独立校验，为数学、密码学等领域的验证服务与审计工具创造需求。"
+  ],
+  "watchlist_zh": [
+    "欧盟 DMA 云守门人六个月合规期内的互操作性方案，以及是否出现云领域首个罚款先例。",
+    "英伟达「只租不卖」对 CoreWeave、Nebius、Nscale 等 neocloud 融资与议价能力的实际影响，以及 Vera Rubin 交付节奏。",
+    "加州 AB 1 / SB 27 的立法进程与联邦轻监管路线的冲突走向。",
+    "GPT-6.3 Astra 持续模式上线后的滥用与事故报告，及对手同季度跟进多模态原生输入的情况。",
+    "OpenAI 2027 年上半年 IPO 计划与 11 月内部目标缺口（企业业务 42%、广告近 20%）的后续披露。",
+    "谷歌暂停 Mercor 合作后，数据标注供应链的替代与审查扩散。"
+  ],
+  "excluded_notes": [
+    "2026-12-07（周一）在 data/daily/ 下无对应每日 JSON，为本窗口唯一缺档日；按规则未做网络补检，缺口不以外检索填补。窗口内其余 6 天（12-08 至 12-13）文件齐备并全部纳入汇总。",
+    "data/daily/2026-01-01.json 实际存在，但属于 2026-W01（2025-12-29 至 2026-01-04），在本周窗口之外，不纳入。",
+    "剔除《时代》周刊 2026 年度人物授予 Anthropic CEO 达里奥·阿莫代伊（importance 10）：仅有 1 个独立来源（路透社稿件经 The Star 转载，time.com 在本环境返回 HTTP 000 无法打开），重大事件需 2 个独立来源，不满足条件。",
+    "剔除 Nscale 西弗吉尼亚 8 吉瓦园区停工（importance 9）：仅 TechCrunch 单一 B 级来源，WV MetroNews、nscale.com 与官方 Facebook 声明均被拦截，置信度 medium，未满足重大事件的双来源要求。",
+    "剔除《华尔街日报》报道 OpenAI 11 月几乎全面未达目标（importance 7）：wsj.com 付费且被拦，仅 The Decoder 单一转述来源，置信度 medium。",
+    "剔除 Midjourney V9 发布（importance 8）：仅官方文档单一来源，无第二家独立媒体；剔除 Claude Duet 结束研究预览（importance 8）与 Gemini Transcribe 双模型（importance 7）：来源均为厂商自有页面，无独立第三方报道。",
+    "剔除 CBS 报道商务部官员称黄仁勋与特朗普关系令芯片走私调查受阻（importance 7）：cbsnews.com 被 451 拦截，两家转述媒体同源于 CBS，按非一手处理，置信度 medium。",
+    "剔除 12-08 的 Suno「人类创作」标识、Instinct×DoorDash 代理下单，12-09 的 Mazda×OpenAI 风阻优化、OpenAI 能耗水耗报告、Exa 5 亿美元 D 轮，12-10 的 Conduct、Grok/Dots 外呼、智能眼镜开售、App Store 榜单，12-11 的 Rogo、Runlayer、Chrome Skills，12-12 的 Andon Labs 创业实验、Hyprlabs 配送机器人，12-13 的微缩胶片扫描仪、Tetris 干扰实验、Encode 人事流动：均为 importance ≤ 7 的次级动态，受 8 条上限限制未入选，未做来源降级处理。",
+    "未收录但来源合规的本周事件（受 8 条上限挤出，非来源不合格）：纽约时报起诉 SpaceXSI（CNBC + 卫报，importance 9）、霍利提出《AI 数据中心暂停法案》（参议员官网 + TechCrunch，importance 9）、Anthropic 把「AI 自动化研发」风险上调为「不确定」（官方页 + 联合早报，importance 8）、Interoperable Context 公开信（官方站 + 中央社，importance 8）、Anthropic 禁止密码分析用途（官方更新日志 + 中央社，importance 8）、谷歌 Nano Banana 3（两篇官方博客 + 财联社，importance 8）、Claude Explore（官方文章 + TechCrunch，importance 8）。",
+    "合并去重说明：英伟达 12-09 的 10-Q 与 12-11 的国会证词合并为 rank 2（同一对华出口管制与商业模式主线）；加州 12-08 总检察长法案包与 12-12 纽森 N-16-26 行政令合并为 rank 7（同一监管议程的立法与行政两支）。合并后本周 8 条事件对应原始日报条目 10 条。",
+    "窗口外事件已按日报 skipped 记录剔除，未引入上周之外的新事件：蓝色起源逾 100 亿美元融资（12-07）、CoreWeave 筹资逾 95 亿美元（12-07）、Meta 个人智能体 Muse 向欧盟开放（12-07）、AMD 收购 Robotec.ai（12-07）、韩国 NHN Cloud 数据中心入侵（12-06/07）、三星收购 Modexus（12-09 首尔）、OpenAI GPT-6.3 源码曝光（仅开发者爆料）、淘宝闲鱼 AI 商品治理公告（无平台原文）等。",
+    "全部 8 条事件的 event_date 均落在 2026-12-07 至 2026-12-13 之间；每条至少 1 个 A 或 B 级来源，重大事件均有 2 个及以上独立来源（同机构多页面按 1 家计，已在各条 verification_notes 中标明）。"
+  ]
+}
