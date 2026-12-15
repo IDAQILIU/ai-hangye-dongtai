@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-15T23:58:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-15-01",
+      "title_zh": "英伟达暂停向中国出货四款「合规」AI 芯片，新款 RTX Pro 5500 12 月发货计划亦取消",
+      "title_original": "Nvidia reportedly pauses AI chip shipments to China",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-15T15:11:14Z",
+      "category": "infra-chip",
+      "tags": [
+        "英伟达",
+        "出口管制",
+        "中国市场"
+      ],
+      "summary_zh": "据路透 12 月 15 日报道，英伟达已暂停向中国出货四款仍符合美国出口规定的 AI 芯片，包括 L20、RTX Pro 5000 与 RTX Pro 6000D，原定 12 月小批量发货的新款 RTX Pro 5500 也被取消，其算力叠加机架方案超出管制上限。报道称字节跳动、阿里巴巴、腾讯为 RTX Pro 5500 预备了逾 350 亿美元。此举正值美方两党调查英伟达及 CEO 黄仁勋涉高性能芯片流向中国之际，英伟达未回应置评请求。",
+      "why_important_zh": "这是英伟达对华策略的明显转向：过去在合规范围内尽量卖，如今连获准销售的型号也主动暂停，既可视为配合华盛顿调查，也可能是规避「芯片被转售」指控的自保。中国云厂商的推理与中小模型训练供给将首当其冲，国产替代窗口再次打开。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-15T15:11:14Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-15T12:10:55Z"
+        }
+      ],
+      "verification_notes": "已分别打开 TechCrunch 与 The Decoder 原文，核对标题与 JSON-LD datePublished（15:11:14Z、12:10:55Z，均在北京 12-15 窗口内）。两篇均明确援引路透社两条匿名信源；路透原文 reuters.com 在本机被网络封锁无法直接打开。英伟达未回应 TechCrunch 置评请求，事件属「据报道」性质，但两家独立 B 级媒体细节一致（四款芯片、RTX Pro 5500 取消、350 亿美元订单）。"
+    },
+    {
+      "id": "daily-2026-12-15-02",
+      "title_zh": "OpenAI 推出 Mac 版 Skydive：用语音直接操控电脑，比现有 Computer Use 快 17 倍",
+      "title_original": "Meet Skydive",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-14T18:00:00Z",
+      "category": "product-app",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Computer Use"
+      ],
+      "summary_zh": "OpenAI 在 ChatGPT 的 macOS 桌面端推出 Skydive：用户说话或打字，模型即可看屏幕、点击、输入并在各应用间操作，官方称比现有 Computer Use 快 10 倍以上，默认档响应快 17 倍、Fastest 档快 26 倍，还能在屏幕上叠加绘图与标注，底层为 GPT-6 系列模型。即日起向欧洲经济区、英国、瑞士以外的 Pro 用户及全球 Business Premium 用户开放，消耗计入 ChatGPT 与 Codex 额度，Windows 版待推出。",
+      "why_important_zh": "语音与电脑操作合二为一，AI 从「聊天框里给步骤」变成「替你动手」，速度第一次接近人的操作节奏。对办公自动化、软件教学与无障碍场景是可直接使用的新入口，也与谷歌 Gemini Agent、Anthropic 的 Claude 电脑操作正面竞争。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI 官方博客",
+          "url": "https://openai.com/index/meet-skydive/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-14T18:00:00Z"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-14T19:34:39Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-14T19:38:11Z"
+        }
+      ],
+      "verification_notes": "已打开 OpenAI 官方博客全文（页面标注 December 14, 2026，RSS pubDate 2026-12-14T18:00:00Z，即北京 12-15 02:00），核对速度倍数、开放地区、额度与退出方式；CNBC（datePublished 19:34:39Z）与 TechCrunch（19:38:11Z）当晚跟进，引述 Altman 演示与「10 倍以上」表述，交叉一致。"
+    },
+    {
+      "id": "daily-2026-12-15-03",
+      "title_zh": "谷歌发布主动式 Gemini Agent 并升级 Gemini Live：一次对话后台办事，四国首发免费",
+      "title_original": "Meet the new Gemini agent, built to stay steps ahead",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-14T17:00:00Z",
+      "category": "product-app",
+      "tags": [
+        "Google",
+        "Gemini",
+        "AI智能体"
+      ],
+      "summary_zh": "谷歌推出新的 Gemini agent：在「Agent」标签页中以一条连续对话串起提问、计划与后台任务，每天早晨生成个性简报，遇日程冲突、账单到期或紧急邮件时主动提醒，可跨 Gmail、日历等应用办事，发消息、付款等关键步骤须用户确认。即日起在美国、加拿大、澳大利亚、韩国免费开放，覆盖手机、网页、macOS 与 Windows；Gemini Live 同步升级，由 Gemini 4 Live 驱动，挂断或锁屏后仍可后台执行，面向 70 多种语言全球推送。",
+      "why_important_zh": "谷歌把 Gemini 从问答框改成常驻的个人智能体，并用免费策略直接对标 Meta Muse、OpenAI Dots 与 Claude Duet。它把 Gmail、日历、搜索的上下文优势转化为执行力，若跑通，将成为消费级 AI 助手最大规模的分发实验。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google 官方博客（Gemini agent）",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-14T17:00:00Z"
+        },
+        {
+          "name": "Google 官方博客（Gemini Live）",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-14T17:00:00Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-14T18:52:49Z"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-14T23:43:02Z"
+        }
+      ],
+      "verification_notes": "已打开两篇 Google 官方博客全文，页面 JSON-LD datePublished 均为 2026-12-14T17:00:00+00:00（北京 12-15 01:00），核对首发四国、Agent 标签页、后台虚拟机与确认机制、Gemini 4 Live 及 70 多种语言；The Decoder（18:52:49Z）与 SiliconANGLE（23:43:02Z）同日报道补充 Personal Intelligence 连接 Gmail/日历/Drive/Photos 等细节，交叉一致。"
+    },
+    {
+      "id": "daily-2026-12-15-04",
+      "title_zh": "英国 CMA 勒令 Meta 恢复第三方 AI 智能体接入 WhatsApp，调查其偏袒自家 Muse",
+      "title_original": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-14T18:11:24Z",
+      "category": "policy-law",
+      "tags": [
+        "英国CMA",
+        "Meta",
+        "WhatsApp"
+      ],
+      "summary_zh": "英国竞争与市场管理局（CMA）对 Meta 下达临时措施，要求其在调查期间按立案前同等条件允许第三方 AI 智能体在 WhatsApp 运营。CMA 12 月 9 日立案，怀疑 Meta 滥用支配地位：一方面封堵竞品 AI 智能体（如 Instinct），另一方面把自家 Muse 放在 WhatsApp 显眼位置。CMA 称 Meta 构成「迫在眉睫的移除威胁」，CEO 卡德尔表示不会迟疑采取行动，调查仍在继续。",
+      "why_important_zh": "这是主要竞争监管机构首次用临时措施在 AI 智能体入口上直接干预平台。若 CMA 最终认定 Meta 违法，WhatsApp 海量用户将不得不向第三方智能体开放，为各国监管提供可复制判例，也直接影响 AI 助手的分发格局。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "英国竞争与市场管理局（GOV.UK）",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-14T18:11:24Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-15T12:41:58Z"
+        }
+      ],
+      "verification_notes": "已打开 GOV.UK 新闻稿原文，页面 datePublished/dateModified 为 2026-12-14T18:11:24+00:00（北京 12-15 02:11），核对立案日 12 月 9 日、临时措施范围、Muse 与 Sarah Cardell 表态；TechCrunch（2026-12-15T12:41:58Z）12-15 报道补充 Instinct 被迫迁移等背景，交叉一致。"
+    },
+    {
+      "id": "daily-2026-12-15-05",
+      "title_zh": "Perplexity 以 350 亿美元估值完成新融资，英伟达「大举跟投」",
+      "title_original": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-14T20:41:52Z",
+      "category": "funding-ma",
+      "tags": [
+        "Perplexity",
+        "融资",
+        "英伟达"
+      ],
+      "summary_zh": "Perplexity CEO 斯里尼瓦斯 12 月 14 日公布年终数据：公司已完成一笔 350 亿美元估值的新融资，获英伟达「大量支持」，但未披露轮次规模；上一轮为 2025 年 9 月 2 亿美元、200 亿美元估值。他称公司收入同比增 4.5 倍、烧钱降 47%、毛利率升 19 个百分点，企业客户贡献 48% 收入（含 52 家财富 100 强），年内处理逾 1 千万亿 token，其中 74% 为智能体任务。",
+      "why_important_zh": "在企业级智能体被视为「叫好不叫座」之际，Perplexity 用收入结构和英伟达的押注证明这条路线仍有大资金买单。英伟达入股也让其开放权重模型生态多了一个规模化买家，搜索创业公司正集体转向任务执行与企业市场。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-14T20:41:52Z"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-15T01:34:27Z"
+        }
+      ],
+      "verification_notes": "已打开 TechCrunch（2026-12-14T20:41:52Z，北京 12-15 04:41）与 SiliconANGLE（2026-12-15T01:34:27Z）原文，核对 350 亿美元估值、英伟达 substantial backing、收入增 4.5 倍、企业占 48%、52 家 F100、千万亿 token、74% 智能体任务。原始披露为 CEO 在 LinkedIn/X 的贴文，属社交媒体不单独作来源，仅由两家 B 级媒体转述并引用贴文原文；融资金额未披露。"
+    },
+    {
+      "id": "daily-2026-12-15-06",
+      "title_zh": "奥特曼、布罗克曼赴华盛顿游说，OpenAI 提议新设专责 AI 的联邦机构",
+      "title_original": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-15T14:20:04Z",
+      "category": "policy-law",
+      "tags": [
+        "OpenAI",
+        "AI监管",
+        "华盛顿"
+      ],
+      "summary_zh": "据 CNBC 获 OpenAI 发言人确认，CEO 奥特曼与总裁布罗克曼 12 月 15 日在华盛顿会见国会议员和特朗普政府官员，重申对强制性 AI 安全标准的诉求，并提出考虑新设一个专责 AI 的联邦机构。奥特曼 14 日已在佛罗里达 G20 峰会间隙向各国领导人传达同样主张，呼吁美方抓紧行动。Axios 首先报道此次行程；背景是民主党 11 月中期选举大胜后，行业自我监管的时代趋于结束。",
+      "why_important_zh": "头部实验室开始从「反监管」转为「争着写规则」：OpenAI 把设立联邦 AI 机构摆上桌面，意在中期选举后的立法窗口抢占框架主导权，并与 Anthropic、微软的提案竞争。联邦机构如何设限、谁来做安全检查，将影响下一阶段模型发布节奏。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-15T14:20:04Z"
+        }
+      ],
+      "verification_notes": "已打开 CNBC 原文核对标题与 datePublished（2026-12-15T14:20:04+0000，北京 22:20），正文写明「CNBC 确认」「据 OpenAI 发言人」及 Axios 首发。仅 CNBC 一家可直接打开核验（Axios 原文本机不可达），但核心事实由公司发言人确认，置信度记 high。"
+    },
+    {
+      "id": "daily-2026-12-15-07",
+      "title_zh": "甲骨文云营收增 80%，确认微软退租 GPU 集群后加价 12% 数小时内转售",
+      "title_original": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-15T01:06:42Z",
+      "category": "infra-chip",
+      "tags": [
+        "甲骨文",
+        "云基础设施",
+        "GPU"
+      ],
+      "summary_zh": "甲骨文 12 月 14 日美股盘后发布 2027 财年第二财季业绩：总营收 221 亿美元、同比增 38%，云营收 143 亿美元、增 80%，其中云基础设施（IaaS）100 亿美元、增 146%；剩余履约义务 6380 亿美元，本季新签云基建合同 420 亿美元（含谷歌、Meta）。联席 CEO 马戈伊尔克在电话会上称，微软数月前通知不再续租 GPU 集群，甲骨文在设备归还前即以高出微软 12% 的价格转售，6.5 小时交付新客户。",
+      "why_important_zh": "在「AI 基建是否过剩」的争论中，这份财报给出两个信号：云基建需求仍足以撑起 146% 增速，且退租的 GPU 立刻被加价接盘，说明算力仍供不应求。但自由现金流 -244 亿美元、全年资本开支 900–950 亿美元，也把融资压力摆上台面。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Oracle 投资者关系",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-14"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-15T01:06:42Z"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-14T23:36:13Z"
+        }
+      ],
+      "verification_notes": "已打开甲骨文投资者关系新闻稿原文（署期 December 14, 2026，PRNewswire，美东盘后发布对应北京 12-15 05:00 前后；页面仅标日期，故源 published_at 记 2026-12-14），核对营收、云收入、IaaS、RPO、资本开支与新签合同；微软 GPU 集群转售细节（12% 溢价、6.5 小时交付、原为 Bing 集群）来自 TechCrunch 对财报电话会的引述，SiliconANGLE（23:36:13Z）财报报道交叉核对云业务数据。"
+    },
+    {
+      "id": "daily-2026-12-15-08",
+      "title_zh": "Anthropic 为 Claude 推出 iOS/Android 自定义小组件，一句话生成桌面小应用",
+      "title_original": "Make your own phone widgets with Claude",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-15T12:11:59Z",
+      "category": "product-app",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "移动端"
+      ],
+      "summary_zh": "Anthropic 为 Claude 的 iPhone、iPad 与 Android 应用推出自定义主屏小组件（beta）：用户用文字描述需求，Claude 即可生成可调用已连接应用或指定网站的小组件，如会前准备卡片、倒计时、记分牌等。官方称小组件通常每 15–60 分钟刷新，即使 App 关闭也可更新；需 iOS 26.4 或 Android 12 以上及 Pro、Max、Ultra 订阅，创建小组件与小组件发起的请求都计入套餐额度。",
+      "why_important_zh": "把「用自然语言生成界面」从聊天窗口搬到手机桌面，是 Anthropic 在消费端追赶 OpenAI、谷歌的差异化尝试。受限于应用商店审核，原生 App 难以分发，小组件成了低成本入口；额度计费也显示推理成本仍是约束。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Claude 官方博客（Anthropic）",
+          "url": "https://claude.com/resources/articles/make-widgets",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-14"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-15T12:24:20Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-15T12:11:59Z"
+        }
+      ],
+      "verification_notes": "已打开 claude.com 官方文章全文（页面标 Date December 14, 2026，JSON-LD datePublished 2026-12-14，未给时分；属美国时间当日，对应北京 12-15 凌晨/早间，与 TechCrunch 12:24:20Z、The Decoder 12:11:59Z 的 12-15 报道时点吻合，故归今日）。官方核对刷新 15–60 分钟、iOS 26.4/Android 12、Pro/Max/Ultra beta 与计入额度；The Decoder 另称单个小组件每设备每天 30 次 Claude 请求上限。"
+    },
+    {
+      "id": "daily-2026-12-15-09",
+      "title_zh": "AI 攻击框架 Artex 掀起新一波攻势：约 80 个美国政府网站被植入后门",
+      "title_original": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-14T16:38:52Z",
+      "category": "safety-ethics",
+      "tags": [
+        "网络安全",
+        "AI攻击",
+        "政务系统"
+      ],
+      "summary_zh": "据 TechCrunch 12 月 14 日报道，安全公司 SOCRadar 与 InfraWatch 发现黑客利用 AI 攻击框架 Artex，借微软 IIS 新漏洞 NemesIIS（CVE-2026-142748）在周末大规模入侵美国政府站点，至少 80 个系统受影响，黑客笔记为中文。InfraWatch 称 12 月 9–10 日不到 13 小时内攻陷 81 台服务器，31 台获系统级控制；路透核查点名 NASA、国家公园管理局与能源部，美国专利局承认遭遇「非常有限」的入侵。",
+      "why_important_zh": "这是 AI 智能体自主发起大规模攻击的早期实例：攻击者把「速度」置于「隐蔽」之上，微软补丁发布数小时内漏洞即被自动化武器化，且因操作者把 Artex 系统暴露在公网而被反查。对政务与企业防守方而言，打补丁的窗口已被压缩到以小时计。",
+      "importance_score": 6,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-14T16:38:52Z"
+        },
+        {
+          "name": "InfraWatch 研究博客",
+          "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-11"
+        }
+      ],
+      "verification_notes": "已打开 TechCrunch 原文（datePublished 2026-12-14T16:38:52Z，即北京 12-15 00:38），核对 NemesIIS/CVE-2026-142748、微软 12 月 8 日补丁、至少 80 个系统、路透核查点名机构与 1800 台未修补服务器等细节。原研方之一 InfraWatch 官方博客（datePublished 2026-12-11，记录 12 月 9–10 日 81 台服务器/28 州）可打开并交叉；另一家 SOCRadar 博客在本机被 OFAC 区域封锁（Access Restricted）无法打开。仅 TechCrunch 一家 B 级媒体成文，置信度记 medium。"
+    },
+    {
+      "id": "daily-2026-12-15-10",
+      "title_zh": "谷歌 ATLAS 2.0 报告：6000 万次真实交互显示 AI 已进入九成职业，年轻人采用率翻倍",
+      "title_original": "What 60 million interactions reveal about AI",
+      "event_date": "2026-12-15",
+      "published_at": "2026-12-15T14:00:00Z",
+      "category": "research-benchmark",
+      "tags": [
+        "Google",
+        "AI经济",
+        "研究报告"
+      ],
+      "summary_zh": "谷歌发布《AI 与经济 ATLAS 2.0》报告，基于 Gemini 应用、搜索 AI Mode 与 Gemini API 中 6000 万次去标识化交互，覆盖 151 个国家和地区、1500 多个次级行政区，规模为今年 7 月首版的 4 倍。报告称 18–34 岁人群采用率是 45–64 岁人群两倍，代表全球约 90% 就业的岗位从业者已用 AI 写作、分析数据与规划，近 100 个国家跨过 16% 的「早期多数」门槛，互联网普及率而非需求才是最大障碍。",
+      "why_important_zh": "这是目前样本最大的公开 AI 使用行为研究之一，数据来自谷歌自有产品。它把「AI 是否提高生产率」的讨论落到职业与地区分布：使用已相当普遍但极不均衡，联网率比意愿更能解释差距，对各国算力与数字基建政策有直接参考价值。",
+      "importance_score": 5,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-15T14:00:00Z"
+        }
+      ],
+      "verification_notes": "已打开 Google 官方博客原文，JSON-LD datePublished 2026-12-15T14:00:00+00:00（北京 22:00），核对样本量 6000 万、151 国、1500 多个次国家级地区、4 倍于 7 月首版、18–34 岁两倍、90% 就业岗位、近 100 国跨 16% 门槛等数据；同日 15:00Z 谷歌另发《AI in Science: Early Insights》（逾 100 万次科研交互、16 万次 Antigravity 工作流、1600 余名科学家调研），因 10 条上限未单列。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "归日属 12-14 窗口",
+      "note": "Kodiak AI 在得州 I-45 为 IKEA 开通每日无人驾驶长途货运（12 月 5 日首跑 219 英里）：官方新闻稿署期 2026-12-14（美东当日上午发布，对应北京 12-14 晚间），TechCrunch 12-14T23:13Z 报道，按北京时间应归 2026-12-14 期；未列入今日，亦未回溯改动已发布的昨日文件。"
+    },
+    {
+      "reason": "10 条上限未入选",
+      "note": "ClickHouse 完成 5 亿美元 E 轮、估值 250 亿美元（高盛 Growth Equity 领投）：TechCrunch（12-14T19:20Z）与 SiliconANGLE（12-14T21:05Z）均已打开核对，按重要性排第 11 位未入前 10。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "特斯拉辅助驾驶系统获欧盟成员国多数票支持、欧盟委员会拟 2027 年 1 月批准：仅 CNBC 一家（引欧盟委员会发言人回应），未取得欧盟一手公告，且不属于模型/智能体/芯片核心议题。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "AI 安全评测初创 Irregular 融资 2 亿美元、估值 15 亿美元（Greenoaks 领投）：仅 CNBC 报道。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "特朗普国家网络主管提名人 Kirsten Davies 被曝在五角大楼封禁 Anthropic 后持有其股票：仅 CNBC 依据联邦财产申报文件报道，属人事合规类，重要性不足。"
+    },
+    {
+      "reason": "来源单薄/产品小更新",
+      "note": "Claude Enterprise 自动模型路由器 Auto（beta，在 Haiku 5.5、Sonnet 5.5、Opus 5.5 间自动选模并调整推理强度）：仅 The Decoder 与 claude.com/changelog，无第二家独立媒体，未单列。"
+    },
+    {
+      "reason": "归日属 12-14 窗口",
+      "note": "OpenAI 对齐负责人陈凯博文《Preserving human understanding in the age of superintelligence》（声明不追求完全递归自我改进）：官方 RSS pubDate 2026-12-14T12:00:00Z（北京 12-14 20:00），属昨日窗口，未列入今日。"
+    },
+    {
+      "reason": "无法取得 A 级原文",
+      "note": "字节跳动 Seed3D 3.0（4K 几何、8K 纹理的 3D 生成模型）：仅 The Decoder 12-15T02:11Z 北京报道，seed.bytedance.com 仍无可读官方博文页，无第二独立来源，按规则丢弃。"
+    },
+    {
+      "reason": "来源级别不足",
+      "note": "中文聚合稿提及的 OpenAI 得州 80 亿美元数据中心、海光信息「深算四号」、马斯克 Neuralink 临床试验登记、赛力斯 AIROB 等：仅中文快讯与聚合转述，未取得一手公告，不收录。"
+    },
+    {
+      "reason": "重要性不足",
+      "note": "Apple iOS 27.3 扩展 Siri AI、Siri Recap 与 Live Rewind 延期（The Verge）；Fujifilm 警告网友「vibe-coded」相机固件（The Verge）；苹果 CEO 特努斯谈日常用 AI（The Verge）；Google「科学家如何使用 AI」科研报告（官方，与 ATLAS 同日，未单列）。均已核验，重要性不足以进入前 10。"
+    }
+  ]
+}
