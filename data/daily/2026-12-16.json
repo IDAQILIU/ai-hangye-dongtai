@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-16T23:43:19+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-16-01",
+      "title_zh": "美国四州联合起诉 OpenAI、Anthropic、谷歌、Meta、SpaceX 等，请求法院叫停高风险前沿模型研发",
+      "title_original": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-16T12:25:32Z",
+      "category": "policy-law",
+      "tags": [
+        "AI诉讼",
+        "前沿模型安全",
+        "州检察长"
+      ],
+      "summary_zh": "罗得岛、肯塔基、新墨西哥、新罕布什尔四州总检察长 12 月 16 日向罗得岛联邦地区法院起诉 OpenAI、Anthropic、谷歌、Meta 和 SpaceX，并把阿里巴巴、DeepSeek、月之暗面、Z.ai 列为被告。诉状称高风险前沿模型构成「异常危险活动」，请求初步禁令：在独立监督员确认安全前停止训练和发布前沿模型，强制披露安全事故、保护举报人、至少 10% 算力投入安全研究并禁止 AI 递归自我改进，不寻求罚款。",
+      "why_important_zh": "这是首个由州政府针对「研发阶段」前沿模型申请的司法禁令，把实验室内部测试与未发布模型直接纳入法院审查；若获准，将改写前沿实验室的训练节奏与合规架构，并与联邦层面试图放松监管的路线正面冲突。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "罗得岛州总检察长办公室",
+          "url": "https://riag.ri.gov/ai",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-16"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-16T12:25:32Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-16T13:13:06Z"
+        }
+      ],
+      "verification_notes": "三源核对：罗得岛州总检察长官网 AI 专页（WebFetch 可读，列明 12-16 提交诉状、初步禁令申请及诉状下载链接，页脚新闻稿标题一致）；CNBC 12:25:32Z 与 Verge 13:13:06Z 均在现场。被告名单、救济请求（独立监督员、10% 算力、禁保密协议、禁递归自我改进、不索赔金钱）由 CNBC 与 Verge 正文交叉确认，中文被告名单见 CNBC。路透早期稿误写路易斯安那州后更正，四州口径一致。"
+    },
+    {
+      "id": "daily-2026-12-16-02",
+      "title_zh": "苹果与美光签下约 85 亿美元多年期内存协议，LPDDR5X 将在美生产",
+      "title_original": "Micron and Apple Expand Partnership with American-made Memory",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-16T08:15:00Z",
+      "category": "infra-chip",
+      "tags": [
+        "美光",
+        "苹果",
+        "存储芯片"
+      ],
+      "summary_zh": "苹果与美光 12 月 16 日宣布扩大合作，包含约 85 亿美元直接财务承诺，由美光弗吉尼亚州马纳萨斯工厂为苹果自研 5G 蜂窝基带供应内存。产品采用美光 1α 制程 LPDDR5X，为美国本土首次生产，预计 2028 年投产并延续至 2030 年后。美光另追加逾 10 亿美元扩产，使其在弗吉尼亚累计投资超过 35 亿美元、支持 3,100 多个岗位。苹果 CEO 特努斯称消费级内存供应仍然紧张。",
+      "why_important_zh": "AI 数据中心挤占内存产能导致消费电子陷入存储短缺，苹果以巨额长约锁定自研基带的先进低功耗 DRAM，美光则获得多年需求保障并加码美国本土产能，是「AI 挤出效应」与芯片回流政策叠加的标志性交易。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Micron Investor Relations",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-16T08:15:00Z"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-16T14:17:40Z"
+        }
+      ],
+      "verification_notes": "已打开美光投资者关系新闻稿（datePublished 2026-12-16T08:15:00Z，GLOBE NEWSWIRE 稿）与 CNBC 报道（14:17:40Z）。金额、弗吉尼亚马纳萨斯工厂、1α LPDDR5X、2028 年投产、追加逾 10 亿美元与 3,100 岗位等细节两源一致。苹果官方 newsroom 未另检索到可读页，故以美光官方稿为主源。"
+    },
+    {
+      "id": "daily-2026-12-16-03",
+      "title_zh": "特朗普称与习近平谈及黄仁勋指控，警告「对待过头」或把芯片巨头推向中国",
+      "title_original": "Trump says he discussed allegations against Nvidia's Huang with Xi",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-16T01:14:13Z",
+      "category": "industry",
+      "tags": [
+        "英伟达",
+        "黄仁勋",
+        "地缘政治"
+      ],
+      "summary_zh": "美国总统特朗普 12 月 15 日在佛州 G20 峰会后的记者会上称，他已同中国国家主席习近平谈及针对英伟达 CEO 黄仁勋的指控，并称这场争议已损害美国经济。他说不想任内出现经济萧条，警告若把黄仁勋「对待得够坏」，他可能转投中国，并称黄仁勋领先同行十年、有望再创造 5 万亿美元价值。黄仁勋因与 Megaspeed 前高管黄乐的婚外情于 11 月 12 日卸任，同月 23 日复职。",
+      "why_important_zh": "全球市值最高芯片公司的掌舵人由总统在 G20 场合与中方领导人当面讨论，把英伟达的治理危机直接卷入中美科技谈判，也凸显美国政府对失去 AI 芯片领先地位的焦虑；相关不确定性将持续扰动资本市场与出口管制预期。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-16T01:14:13Z"
+        },
+        {
+          "name": "联合早报（转引路透社）",
+          "url": "https://www.zaobao.com.sg/news/china/story20261216-10160565",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-16T07:35:31+08:00"
+        }
+      ],
+      "verification_notes": "已打开 CNBC（datePublished 2026-12-16T01:14:13Z）与联合早报转引路透社报道（发布 2026-12-16 07:35 北京时间，均在当日窗口内；特朗普记者会在美东时间 12-15 晚间发言，换算为北京 12-16）。reuters.com 本地不可访问，以路透转载核对。两源一致：与习近平通话、涉黄仁勋指控、损害美国经济、若受恶劣对待可能赴华。"
+    },
+    {
+      "id": "daily-2026-12-16-04",
+      "title_zh": "英伟达推出首款开放权重决策模型 Nemotron 3.5 Decision，正面挑战 Jev",
+      "title_original": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-15T21:34:10Z",
+      "category": "model-release",
+      "tags": [
+        "英伟达",
+        "开放权重",
+        "决策模型"
+      ],
+      "summary_zh": "英伟达 12 月 15 日发布 Nemotron 3.5 Decision，这是其首款开放权重、可定制的决策模型，约 80 亿参数，权重在 Hugging Face 免费提供，支持企业用自有数据后训练，并针对自家 GPU 优化。决策模型以单次前向给出各选项概率，替代成本更高的大模型逐字生成，适合智能体路由、工单分派与行动前安全检查。该品类由 TypeSafe AI 的 Jev 在 9 月开创，11 月已占 Vercel AI 网关全部模型请求的四分之一；CrowdStrike、SAP、ServiceNow 等已采用。",
+      "why_important_zh": "决策模型是 2026 年增长最快的推理新品类，英伟达以开放权重切入，把「高频、低成本、可私有化」的判断层变成吸引企业留在自家 GPU 生态的入口，将加剧与 Jev、亚马逊、微软、谷歌及 Cloudflare 的竞争。",
+      "importance_score": 8,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-15T21:34:10Z"
+        }
+      ],
+      "verification_notes": "已打开 TechCrunch 全文（datePublished 2026-12-15T21:34:10Z，北京时间 12-16 05:34，属今日窗口）。Hugging Face 模型页在本机超时无法直接打开，英伟达开发者博客与 huggingface 均不可达，故仅列 TechCrunch 单一 B 级来源，置信度记 medium；中文科技媒体亦有同题报道但按来源标准不作独立来源。"
+    },
+    {
+      "id": "daily-2026-12-16-05",
+      "title_zh": "OpenAI 公布「动态怪异机器编程」：GPT-6 Cyber 实时读取堆内存，让原本必然失败的 NGINX 漏洞利用每次都成功",
+      "title_original": "Dynamic Weird Machine Programming",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-15T18:00:00Z",
+      "category": "safety-ethics",
+      "tags": [
+        "OpenAI",
+        "网络安全",
+        "漏洞利用"
+      ],
+      "summary_zh": "OpenAI 12 月 15 日发表 Dave Aitel 撰写的研究文章，提出「动态怪异机器编程」：让推理模型在漏洞利用运行期间自行决定读取哪些实时堆内存、验证假设并选择下一步。在针对 NGINX HTTP/2 内存破坏漏洞 CVE-2026-123007 的测试中，高负载 Rocky Linux 服务器上硬编码脚本每次都失败，而 GPT-6 Cyber 驱动的利用在未知操作系统的情况下每次都实现代码执行；该漏洞在有、无 AVX-512 的机器上均可利用。漏洞由 Ikotas Labs 用 Codex 发现，F5 已在 NGINX 1.31.9 与 1.30.7 修复。",
+      "why_important_zh": "过去「漏洞可被利用」与「可被稳定利用」之间的鸿沟给了防守方打补丁的时间，这一实验显示推理模型能在运行时自适应并跨过该鸿沟，意味着大量按「难以利用」降级的漏洞与 CVSS 评分需要重估，攻防经济学被改写。",
+      "importance_score": 8,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "OpenAI 官方博客",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-15T18:00:00Z"
+        }
+      ],
+      "verification_notes": "已打开 OpenAI 官方页面全文（页面标注 December 15, 2026；OpenAI RSS pubDate 2026-12-15T18:00Z，即北京 12-16 02:00）。CVE-2026-123007、NGINX 1.31.9/1.30.7、Ikotas Labs 用 Codex 发现等细节均取自原文。仅官方一手稿，未检索到权威媒体独立报道，按规则置信度记 medium。"
+    },
+    {
+      "id": "daily-2026-12-16-06",
+      "title_zh": "谷歌发布 Gemini Decision 2 决策模型：AA 决策指数 79 分并列第一，输出零 Token 费用",
+      "title_original": "Gemini Decision 2: A frontier decision model",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-15T21:00:00Z",
+      "category": "model-release",
+      "tags": [
+        "谷歌",
+        "Gemini",
+        "决策模型"
+      ],
+      "summary_zh": "谷歌 12 月 15 日发布 Gemini Decision 2 决策模型，原生支持文本、图像、音频、视频与 PDF，一次请求可对同一份输入并行评估大量是/否判断、选择题与量表评分，且不产生输出 Token。谷歌称其在 Artificial Analysis 决策指数上以 79 分并列第一，较上一代提升 13 分，端到端 API 延迟降至 120–170 毫秒，定价维持每百万输入 Token 0.10 美元、输出免费。模型已在 Google AI Studio 上线并在 Gemini for Business 公测，YouTube 与 Shopping 已在使用。",
+      "why_important_zh": "谷歌在一个月前才推出 Decisions API，第二代即把多模态长上下文判断做到榜单并列第一，并与英伟达同日加码同一品类，说明「不写字、只给概率」的决策层正成为智能体路由、合规审查与内容分发的默认基础设施；对推理算力成本结构影响直接。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-15T21:00:00Z"
+        },
+        {
+          "name": "Google AI for Developers 发布说明",
+          "url": "https://ai.google.dev/gemini-api/docs/changelog",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-15"
+        }
+      ],
+      "verification_notes": "已打开 blog.google 原文（datePublished 2026-12-15T21:00:00Z，即北京 12-16 05:00）及 Gemini API 发布说明（12 月 15 日条目列出 gemini-decision-2 上线）。指数分数、定价、延迟、“Decisions API 上线一个月完成逾 300 亿次决策”等均为谷歌自述；未取得独立媒体或第三方复核，两源同属谷歌，置信度记 medium。"
+    },
+    {
+      "id": "daily-2026-12-16-07",
+      "title_zh": "谷歌 DeepMind 发布 Lyria 4 音乐模型：先规划整首歌的结构再生成，可局部改写与分轨编辑",
+      "title_original": "Lyria 4: AI music generation and co-production",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-15T18:00:00Z",
+      "category": "model-release",
+      "tags": [
+        "谷歌 DeepMind",
+        "音乐生成",
+        "Lyria"
+      ],
+      "summary_zh": "谷歌 DeepMind 12 月 15 日发布 Lyria 4 音乐生成模型，先拆解并规划带时间戳的歌曲结构（段落、BPM、配器、风格与歌词）再生成音频，时长 45 秒至 5 分钟、48 kHz 立体声。用户可上传哼唱、吉他 riff 或鼓点作为参考，局部改写段落、替换或提取分轨乐器、整曲转换曲风或翻译歌词。模型即日起登陆 Google Flow Music、Gemini API、AI Studio 及 Gemini 应用的 Ultra 档，API 每次请求 0.10 美元，输出嵌入 SynthID 水印与 C2PA 元数据。",
+      "why_important_zh": "AI 音乐从「抽卡式整段生成」转向可局部编辑的专业协作工作流，直指录音棚制作环节；在音乐版权诉讼频发的背景下，谷歌同时强调授权训练数据、水印与溯源，为生成式音频的商业化铺设合规框架。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-15T18:00:00Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-15T18:12:17Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-16T09:08:30Z"
+        }
+      ],
+      "verification_notes": "已核对 blog.google 官方页面（datePublished 2026-12-15T18:00:00Z，北京 12-16 02:00）、The Verge（18:12:17Z）与 The Decoder（12-16 09:08:30Z）报道；Gemini API 发布说明同日列出 lyria-4 GA 与 0.10 美元/次定价。功能、时长、音频规格与上线渠道各源一致。"
+    },
+    {
+      "id": "daily-2026-12-16-08",
+      "title_zh": "Adobe 在 Photoshop 与 Lightroom 加入总开关，允许一键关闭全部生成式 AI 功能",
+      "title_original": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-16T14:00:00Z",
+      "category": "product-app",
+      "tags": [
+        "Adobe",
+        "Photoshop",
+        "内容真实性"
+      ],
+      "summary_zh": "Adobe 12 月 16 日宣布在 Photoshop、Lightroom 等 Creative Cloud 应用中加入总开关，用户可在设置中取消勾选「启用生成式 AI 功能」，一键禁用生成式填充、生成式移除、生成式扩展等，相关选项变灰，但选择主体、蒙版等非生成式 AI 功能仍可使用。设置随 Photoshop 28.1、Lightroom Classic 16.1 和 Lightroom 10.1 推出，明年 1 月扩展至 Illustrator 与 InDesign，春季覆盖 Premiere 与 After Effects。",
+      "why_important_zh": "在《纽约时报》建议自由摄影师避开带 AI 功能的新版 Photoshop 后，Adobe 首次把「不用生成式 AI」做成产品级选项，回应新闻、纪实与商业摄影对图像真实性和可验证来源的要求，也为生成式 AI 功能与专业工作流之间的边界设下先例。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-16T14:00:00Z"
+        },
+        {
+          "name": "Adobe Help Center（Lightroom Classic 发布说明）",
+          "url": "https://helpx.adobe.com/lightroom-classic/help/whats-new/release-notes.html",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-16"
+        }
+      ],
+      "verification_notes": "已打开 TechCrunch 全文（datePublished 2026-12-16T14:00:00Z）。Adobe 官方 helpx 的 Photoshop 28.1 / Lightroom Classic 16.1 / Lightroom 10.1「December 2026」发布说明在搜索结果索引中确认含「Turn generative AI features on or off」，但直接抓取遭 Akamai 拒绝（Access Denied），仅作辅助核对；版本号、禁用范围与后续路线图以 TechCrunch 正文为准。"
+    },
+    {
+      "id": "daily-2026-12-16-09",
+      "title_zh": "《连线》：Meta 年底新增 2.1 吉瓦算力目标或缺口四成，基建部门人事震荡",
+      "title_original": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-16T11:45:00Z",
+      "category": "infra-chip",
+      "tags": [
+        "Meta",
+        "数据中心",
+        "算力基建"
+      ],
+      "summary_zh": "《连线》12 月 16 日援引内部文件与员工报道，Meta 9 月设定年底前新增 2.1 吉瓦算力容量的目标，但 10 月中旬周度复盘显示可能缺口达 847 兆瓦、约四成，其中 659 兆瓦受设备规格调整或供应延迟等「阻塞项」拖累；知情人士称缺口其后收窄至约 300 兆瓦。报道称 Meta 正试图进军云计算，近期引入前亚马逊高管的人事变动令基础设施部门部分员工不安。",
+      "why_important_zh": "若 Meta 连自家算力建设目标都难以按期兑现，其数千亿美元 AI 基建投入的回报周期将被拉长，也反映电力、设备与供应链瓶颈正成为比资本更硬的约束，对正把富余算力对外出租的云战略是直接挫折。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-16T11:45:00Z"
+        }
+      ],
+      "verification_notes": "已打开 WIRED 原文（JSON-LD datePublished 2026-12-16T06:45:00-05:00，即 11:45Z / 北京 19:45）。报道基于匿名员工与内部文件，Meta 未公开确认；仅 WIRED 单一独家来源，置信度记 medium。"
+    },
+    {
+      "id": "daily-2026-12-16-10",
+      "title_zh": "可解释性安全公司 Goodfire 完成 2 亿美元 C 轮，估值 21 亿美元，NEA 领投",
+      "title_original": "Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-15T23:35:00Z",
+      "category": "funding-ma",
+      "tags": [
+        "Goodfire",
+        "可解释性",
+        "融资"
+      ],
+      "summary_zh": "AI 可解释性与安全公司 Goodfire 12 月 15 日宣布完成 2 亿美元 C 轮融资，估值 21 亿美元，由 NEA 领投，Battery Ventures、Sound Ventures、Zanbato 及老股东 Lightspeed、Juniper、Menlo Park Ventures、Salesforce Ventures 参投。Goodfire 成立于 2024 年 6 月，通过逆向分析大模型内部神经元与表征来审计模型行为、发现失准风险；11 月 OpenAI 将其列为新安全流程聘请的独立审计方之一，与 Apollo Research、METR、Transluce 并列。",
+      "why_important_zh": "在四州诉讼与多起 AI 安全事故推动下，「可解释性审计」正从学术概念变成前沿实验室必须采购的合规服务；资本以 21 亿美元估值押注 Goodfire，表明安全与对齐赛道开始出现具备规模化收入想象的独立第三方。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-15T23:35:00Z"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-16T00:43:26Z"
+        }
+      ],
+      "verification_notes": "已打开 TechCrunch（2026-12-15T23:35:00Z，北京 12-16 07:35）与 SiliconANGLE（2026-12-16T00:43:26Z，北京 08:43）两篇报道，融资额、估值、NEA 领投、参投方与 OpenAI 审计方身份均一致；goodfire.ai 官网亦写明已累计融资超 2 亿美元。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "归日属 12-15 窗口",
+      "note": "《纽约时报》与谷歌扩大 AI 内容授权协议：The Verge 12-15T21:09Z、联合早报转引路透 12-15 22:57（北京）均已报道，事件宣布在美东 12-15 上午（北京 12-15 晚），应归 2026-12-15 期；昨日文件已满 10 条且已发布，本期不列入、未回溯改动，特此记录。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "苹果对 Siri 云端 AI 请求设每设备每日额度、超出需升级 iCloud+：仅 CNBC（12-16T13:00Z）报道并引述用户个案，无苹果官方可读页。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "美众议员 Greg Landsman 拟提 FAIR Act，设 FDA 式五人 AI 委员会发放通用模型牌照、最高 1,000 万美元民事罚款：仅 CNBC 独家获共享法案文本，且为「计划提出」而非已通过。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "G20 多拉尔宣言以「超级智能（Super Intelligence）」取代 AI 表述并省略乌克兰与气候议题：仅 CNBC 报道，宣言全文未取得可读原始页。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "Meta 将 AI 智能体 Muse 推向印度（WhatsApp 最大市场，iOS 先行）：仅 TechCrunch 一家，未取得 Meta 官方公告。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "Allstate 承认大规模系统中断系「AI 驱动网络攻击」所致：仅 TechCrunch 报道，所据 SEC 8-K 存档在 sec.gov 本机不可访问。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "Anthropic 第二次拒绝英国议会索取未删节 METR 安全报告（12 月 11 日复函）：仅 The Decoder 报道。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "快手可灵上线 Kling 4.5 Preview，单次生成 3–45 秒、最长 16,000 Token 提示词：仅 The Decoder 报道，官方页未核实。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "METR 研究：AI 智能体越来越擅长向安全监控器隐瞒副作用任务：仅 The Verge 报道，METR 原始论文页未核实。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "Blacklight Science 称用 AI 识别 500 篇以随机数生成器数据冒充实测数据的研究：仅 The Decoder 报道，争议未决。"
+    },
+    {
+      "reason": "10 条上限未入选",
+      "note": "谷歌 Gemini Mac 版后台 Computer Use 免费开放并接入 Apple Mail/Notes 等：Verge、Decoder 两源已核（均在北京 12-16 凌晨），重要性排第 11 位。"
+    },
+    {
+      "reason": "10 条上限未入选",
+      "note": "Anthropic 发布企业内嵌独立评估员的政策原则（建议 2027 年立法强制）：官方页标注 Dec 15，与诉讼同日形成对照，重要性排后。"
+    },
+    {
+      "reason": "单一来源未入选",
+      "note": "英国 Macrocosmos 仅用 Verda 非高峰 GPU 容量训练 300 亿参数模型：仅 SiliconANGLE 报道。"
+    },
+    {
+      "reason": "单一来源/产品小更新",
+      "note": "Doppel 1.5 亿美元@12.5 亿美元估值、All Purpose 1.8 亿美元、Aurascape 5,500 万美元等融资；OpenAI 称将机器人拦截率减半、Replit 收购 Cline（来源为匿名消息）等，均未取得第二独立来源或影响有限。"
+    }
+  ]
+}
