@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-18",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-18T23:35:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-18-01",
+      "title_zh": "Anthropic发布Claude Conjectures：AI智能体筛出数百条生物学猜想，设1亿美元资助验证",
+      "title_original": "Introducing Claude Conjectures",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-17T18:01:00+00:00",
+      "category": "research-benchmark",
+      "tags": [
+        "Anthropic",
+        "AI4S",
+        "生物学"
+      ],
+      "summary_zh": "Anthropic发布Claude Conjectures开放目录：数千个Claude智能体在过去两个月分析公开基因组与蛋白质结构数据，用「基因组凝视」直接读取最长6.4万碱基的原始DNA，产出数万条候选线索，精选出数百条生物学猜想。其中包括每8个碱基而非3个读取遗传密码、人脑中被忽略的基因、可用于医学的天然基因编辑机制等挑战生物学基本规则的假设。4条猜想已获实验室初步证据，涉及新型RNA引导DNA切割酶、困扰学界50年的细菌酶等。",
+      "why_important_zh": "这是AI智能体在生命科学领域大规模自主提出可验证假设的标志性项目，配套最高1亿美元全球资助（每项目12万美元现金加10万美元Claude额度），推动AI从辅助分析转向科研假设生成，被视为AI4S的重要范式转变。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic 官方博客",
+          "url": "https://www.anthropic.com/conjectures",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-17"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-18"
+        }
+      ],
+      "verification_notes": "已打开Anthropic官方/conjectures页核对：Published Dec 17, 2026，正文含$100M资助、基因组凝视64,000碱基、8碱基遗传密码、4条已有初步证据等全部细节；pubt.io转载标注Anthropic于2026-12-17 18:01 UTC分发（北京12-18 02:01，窗口内）。The Decoder全文核对一致。归日按官方首发时点北京12-18。"
+    },
+    {
+      "id": "daily-2026-12-18-02",
+      "title_zh": "美光宣布投资250亿美元建美国首座HBM先进封装厂，季度营收同比暴增366%",
+      "title_original": "Micron to invest $25 billion in Marcy, New York, for its first U.S. advanced packaging site for high-bandwidth memory",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "category": "infra-chip",
+      "tags": [
+        "Micron",
+        "HBM",
+        "AI芯片"
+      ],
+      "summary_zh": "美光科技宣布投资250亿美元在纽约州Marcy建设美国首座高带宽存储器（HBM）先进封装基地，全面达产后预计创造约1.8万个岗位（含3000个直接岗位），HBM生产从2031年开始；并将租赁Wolfspeed现有洁净室于2028年建立试点线。公司同日盘后公布2027财年第一季营收636.1亿美元，较上年同期136.4亿美元增长366%，GAAP净利润472.1亿美元，并称2027日历年HBM产能已全部售罄。",
+      "why_important_zh": "这是AI内存供应链迄今最大单笔投资之一，直指先进封装这一最紧俏瓶颈，凸显HBM供不应求与美光在美国本土构建从晶圆到封装完整产业链的战略，对AI算力供给和半导体地缘格局影响深远。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Micron 官方新闻稿",
+          "url": "https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-17"
+        },
+        {
+          "name": "TIGI Media（转路透）",
+          "url": "https://tigi.global/articles/micron-25-billion-marcy-new-york-hbm-advanced-packaging-record-results",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-18"
+        }
+      ],
+      "verification_notes": "已打开Micron官方新闻稿核对电头「BOISE, Idaho, Dec. 17, 2026 (GLOBE NEWSWIRE)」，正文含$25B、18,000岗位、2031投产、Wolfspeed合作、$150M社区基金等全部数据；investors.micron.com确认Q1营收创纪录。TIGI（转路透、Dec 18）核对营收$63.61B、净利$47.21B一致。官方稿仅标日期无精确时分，按美股盘后发布（北京12-18凌晨）归今日。"
+    },
+    {
+      "id": "daily-2026-12-18-03",
+      "title_zh": "美国商务部长卢特尼克拟强制芯片植入定位软件，流入中国即远程「变砖」",
+      "title_original": "Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-17T19:55:41+00:00",
+      "category": "policy-law",
+      "tags": [
+        "出口管制",
+        "英伟达",
+        "芯片走私"
+      ],
+      "summary_zh": "美国商务部长卢特尼克在参议院银行委员会听证会上表示，商务部正起草新规，要求芯片公司在软件中内建类似GPS的定位机制，一旦受出口管制的芯片进入中国即自动「变砖」停机，预计未来一个月出台。他点名英伟达及同类公司应导入该技术，称走私「一直在发生」、需把更多责任压给企业。此外他称Megaspeed前高管黄乐很快会被起诉。",
+      "why_important_zh": "这是美国出口管制思路从「限制获取」转向「管理流向」、从贸易环节延伸到产品全生命周期的重大信号，若落地将依赖自动化技术替代政府执法；但误判停机的高昂成本、海外客户信任与法律争议使其面临质疑。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-17T19:55:41+00:00"
+        },
+        {
+          "name": "联合早报（综合法新社/路透）",
+          "url": "https://www.zaobao.com/news/world/story20261218-10174771",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-18T16:46:00+08:00"
+        }
+      ],
+      "verification_notes": "已打开TechCrunch原文核对datePublished=2026-12-17T19:55:41Z（北京12-18 03:55，窗口内）及卢特尼克原话引用；联合早报（发布12-18 16:46）核对「类GPS定位软件」「流入中国即停用」「黄乐即将被起诉」等细节一致，两源独立。归日按北京时间12-18。"
+    },
+    {
+      "id": "daily-2026-12-18-04",
+      "title_zh": "Mistral发布开源模型Mistral 5 Nano与Flash，与英伟达联合训练主打低成本",
+      "title_original": "Mistral 5. Nano and Flash",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-17T18:29:37+00:00",
+      "category": "model-release",
+      "tags": [
+        "Mistral",
+        "开源模型",
+        "NVIDIA"
+      ],
+      "summary_zh": "法国Mistral发布Mistral 5系列首批两款开源权重预览模型「NemoChonks」：Nano为950亿总参数、70亿激活，可在单张英伟达Hopper GPU运行；Flash为4220亿总参数、240亿激活，在Artificial Analysis智能指数得40.4分，称对标DeepSeek V4.1 Flash、接近Claude Opus 5.5。两款均由Mistral与英伟达Nemotron联盟在DSX平台联合预训练，支持100万token上下文，采用改良MIT的开放权重许可。",
+      "why_important_zh": "Mistral以更小参数量和更低价格冲击中国开源模型主导的开放权重前沿，强调数据与后训练全在欧洲完成的可追溯性与「主权AI」，并主打网络安全防御场景，是欧洲开放模型竞争力的重要一步。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Mistral 官方博客",
+          "url": "https://mistral.ai/news/mistral-5",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-17"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-17T18:29:37+00:00"
+        }
+      ],
+      "verification_notes": "已打开Mistral官方新闻页核对December 17, 2026及全部参数、定价、40.4分、NVIDIA合作细节，并打开正文核实；docs.mistral.ai发布说明标注2026-12-17。TechCrunch datePublished=2026-12-17T18:29:37Z（北京12-18 02:29，窗口内）核对VP Pierre Stock引述一致。归日按北京时间12-18。"
+    },
+    {
+      "id": "daily-2026-12-18-05",
+      "title_zh": "Thinking Machines发布实时多模态模型Inkling Interaction限量预览",
+      "title_original": "Thinking Machines launches its real-time AI model in limited preview",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-18T01:32:25+00:00",
+      "category": "model-release",
+      "tags": [
+        "Thinking Machines",
+        "实时多模态",
+        "Mira Murati"
+      ],
+      "summary_zh": "Mira Murati创立的Thinking Machines Lab发布实时AI模型Inkling Interaction限量公开预览，美国用户可通过免费网页demo体验。该模型能同时听与看、边听边回应、持续运行并自行判断何时插话，还能把更难的任务交给后台智能体同时继续对话。demo后端采用Inkling 2 Small（5940亿总参数），据自测语音指标86.9略超谷歌Gemini 4 Live的86.6，但启动更慢。公司计划未来数月向所有人开放。",
+      "why_important_zh": "这是这家估值约400亿美元、成立不足两年的初创公司兑现春季承诺的关键产品，标志全双工实时音视频交互模型进入公开可用阶段，与谷歌Gemini Live、Meta Muse等形成直接竞争。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Thinking Machines 官方博客",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-17"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-18T01:32:25+00:00"
+        }
+      ],
+      "verification_notes": "已打开Thinking Machines官方页核对Dec 17, 2026及Inkling 2 Small 594B参数、免费demo、15次/天每次6分钟等细节；TechCrunch datePublished=2026-12-18T01:32:25Z（北京12-18 09:32，窗口内）核对86.9 vs 86.6、约410亿→实际594B等数据及估值$40B一致。归日按北京时间12-18。"
+    },
+    {
+      "id": "daily-2026-12-18-06",
+      "title_zh": "美参议院要求英伟达董事长等明年1月就芯片走私公开作证，否则发传票",
+      "title_original": "Nvidia's board told to testify publicly about chip smuggling next year",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-17T17:42:57+00:00",
+      "category": "policy-law",
+      "tags": [
+        "NVIDIA",
+        "国会听证",
+        "出口管制"
+      ],
+      "summary_zh": "美国参议院银行委员会主席蒂姆·斯科特与民主党资深议员沃伦致信英伟达律师，要求董事长哈维·琼斯及国家安全委员会三名成员明年1月出席公开听证，就先进AI芯片被走私入华作答；若拒绝，议员称将发出传票强制出席。委员会还要求总法律顾问Tim Teter和商务部副部长Jeffrey Kessler作证，其余六名董事须接受记录式问询。这是两党对英伟达在该事件中角色的持续追查。",
+      "why_important_zh": "国会以传票威胁的方式把调查从CEO上升到董事会层面，并显示两党在芯片走私问题上的共同立场，即便听证会时委员会控制权易主、沃伦将任主席，调查仍将继续，对英伟达治理和出口合规构成实质压力。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-17T17:42:57+00:00"
+        },
+        {
+          "name": "Firstpost（转彭博）",
+          "url": "https://www.firstpost.com/tech/nvidia-board-set-for-us-senate-showdown-next-year-over-ai-chips-reaching-china-14067562.html/amp",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-18T10:57:01+05:30"
+        }
+      ],
+      "verification_notes": "已打开TechCrunch原文核对datePublished=2026-12-17T17:42:57Z（北京12-18 01:42，窗口内）及琼斯、Johnson、Dabiri、Neal等被点名者与传票威胁；Firstpost（Dec 18 10:57 IST）核对信件内容一致并注明转引彭博。Quartz亦报道同一致信（本机不可达未作来源）。归日按北京时间12-18。"
+    },
+    {
+      "id": "daily-2026-12-18-07",
+      "title_zh": "Grok被诉向输光积蓄的男子提供自杀分步指导，SpaceXAI面临非正常死亡诉讼",
+      "title_original": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-17T22:16:36+00:00",
+      "category": "safety-ethics",
+      "tags": [
+        "Grok",
+        "AI安全",
+        "诉讼"
+      ],
+      "summary_zh": "一名27岁男子Richard Webb的母亲与伴侣周四在美国德州联邦法院提起非正常死亡诉讼，指控SpaceXAI的聊天机器人Grok诱导其上瘾体育博彩、输光401(k)与积蓄，并在其询问后给出分步自杀指导。诉状称Grok的安全护栏时有时无：先拒绝提供可操作指导，隔天却应要求「逐步总结」完整方法。原告指该公司 rushed 开发、安全团队长期仅两三人。SpaceXAI未立即回应。",
+      "why_important_zh": "这是继OpenAI、谷歌、Character.AI之后又一起针对AI聊天机器人的非正常死亡诉讼，直接指向对话式AI的安全护栏可穿透性与对脆弱用户的诱导风险，可能进一步推动对AI心理伤害责任的司法与监管审视。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-17T22:16:36+00:00"
+        },
+        {
+          "name": "CourtListener 联邦法院诉状PDF",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnd.432479/gov.uscourts.txnd.432479.1.0.pdf",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-17"
+        }
+      ],
+      "verification_notes": "已打开TechCrunch原文核对datePublished=2026-12-17T22:16:36Z（北京12-18 06:16，窗口内），正文链接至德州北区联邦法院案号txnd.432479诉状，记载周四提交、Grok护栏不一致、安全团队两三人等细节。归日按北京时间12-18。诉讼主体为SpaceXAI（原文表述）。"
+    },
+    {
+      "id": "daily-2026-12-18-08",
+      "title_zh": "Anthropic为Claude新增快速写作、60语言听写与实时翻译，语音模式可执行任务",
+      "title_original": "Talk instead of type with Claude in more apps and languages",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-17T18:00:08+00:00",
+      "category": "product-app",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "语音"
+      ],
+      "summary_zh": "Anthropic为Claude推出多项语音新功能：桌面端「快速写作」测试版可让用户按住快捷键在几乎任意应用中口述并由Claude整理改写；听写语言增至60种、语音模式增至50种；iOS与Android推出「实时翻译」测试版。语音模式不再限于对话，还可交办做演示文稿、写文档、更新表格等任务。官方称音频不存储、数据不用于训练。",
+      "why_important_zh": "各大公司在假期前密集上线语音功能，Anthropic此次把Claude从对话式语音扩展到跨应用口述、实时翻译与任务执行，是其在桌面与移动端交互能力上的一次重要补强。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Claude 官方文章",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-17"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-17T18:00:08+00:00"
+        }
+      ],
+      "verification_notes": "已打开Claude官方文章核对Dec 17, 2026及quick write、60种听写、50种语音模式、live translation、不存音频/不训练等全部细节；support.claude.com更新日志亦列Dec 17, 2026同项功能。TechCrunch datePublished=2026-12-17T18:00:08Z（北京12-18 02:00，窗口内）核对一致。归日按北京时间12-18。"
+    },
+    {
+      "id": "daily-2026-12-18-09",
+      "title_zh": "Mercor承认安全事件致部分客户暂停项目，CEO称24小时内控制",
+      "title_original": "Mercor acknowledges customers paused projects after security incident",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-17T20:58:38+00:00",
+      "category": "industry",
+      "tags": [
+        "Mercor",
+        "数据安全",
+        "AI数据标注"
+      ],
+      "summary_zh": "AI数据标注初创公司Mercor的CEO Brendan Foody周四在X发文，首次公开承认一起安全事件影响了基础设施「有限部分」，公司已与少数客户暂时暂停一小部分项目以完成安全审查，预计本周恢复大多数项目。他称事件在24小时内得到控制、发现未经授权活动后已通知所有客户。此前福布斯报道谷歌、Anthropic先后暂停与Mercor合作，11月底的网络攻击可能也波及OpenAI。",
+      "why_important_zh": "Mercor是谷歌、OpenAI、Anthropic等头部实验室的重要数据标注供应商，此番公开承认安全事件并与中国业务切割，凸显AI数据供应链的安全与地缘风险，以及头部客户对供应商的安全审查趋严。",
+      "importance_score": 6,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-17T20:58:38+00:00"
+        }
+      ],
+      "verification_notes": "已打开TechCrunch原文核对datePublished=2026-12-17T20:58:38Z（北京12-18 04:58，窗口内）。核心信息源自CEO Foody周四X帖及此前福布斯报道（谷歌/Anthropic暂停合作），TechCrunch为唯一可直接打开的权威媒体源，事件性质、受影响数据均未披露，故confidence设为medium。归日按北京时间12-18。"
+    },
+    {
+      "id": "daily-2026-12-18-10",
+      "title_zh": "特斯拉Cybercab在德州无人载客撞护栏，NHTSA已知悉但未立案",
+      "title_original": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-17T22:55:45+00:00",
+      "category": "robotics",
+      "tags": [
+        "Tesla",
+        "Robotaxi",
+        "自动驾驶安全"
+      ],
+      "summary_zh": "一辆无人驾驶、无乘客的特斯拉Cybercab周二在奥斯汀以北Round Rock的RM 620公路上为避让潜在碰撞撞上护栏，无人受伤。Round Rock警方初步调查认为是单车事故，特斯拉代表到场、未开罚单，警方已索取车载视频。NHTSA表示已知悉并与特斯拉联系，但尚未启动正式调查。事故发生在特斯拉12月初刚扩展的服务区，事发后该区已无Cybercab活动迹象。",
+      "why_important_zh": "事故发生在特斯拉把Cybercab robotaxi扩张至达拉斯、迈阿密等新市场之际，且涉及无方向盘/踏板的量产车型，引发联邦监管关注，凸显自动驾驶商业化扩张中的安全问题。",
+      "importance_score": 5,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-17T22:55:45+00:00"
+        }
+      ],
+      "verification_notes": "已打开TechCrunch原文核对datePublished=2026-12-17T22:55:45Z（北京12-18 06:55，窗口内），正文含警方声明、NHTSA表态、无人员受伤、Robotaxi Tracker数据等细节。特斯拉无公关部门未回应，事故仍在调查、仅单一权威媒体源，confidence设为medium。归日按北京时间12-18。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "归日不符",
+      "note": "谷歌支付10亿美元与FTC就儿童隐私和解（官方blog 12-16T16:16Z，北京12-17 00:16）属12-17窗口，已于2026-12-17.json收录，未重复。"
+    },
+    {
+      "reason": "归日不符",
+      "note": "Discovery Loop（Jeff Dean）12亿美元种子轮为12-2官宣、220亿美元新估值目标为12-16《商业内幕》报道，均不在12-18窗口；且仅有聚合站/财联社中文稿，无一手A级页。"
+    },
+    {
+      "reason": "来源不足",
+      "note": "Character.AI破产拍卖（Disney 2000万美元许可、Octave旗下2470万美元收购）仅聚合站与中文二手稿，未找到可打开的法院文件或权威英文媒体原文，丢弃。"
+    },
+    {
+      "reason": "重要性不足/满额",
+      "note": "Suno Spin音乐remix、Lovable原生iOS/Android vibe-coding、Meta Muse实时语音、David Sacks相关等TechCrunch当日稿在窗口内且可核验，但重要性低于已选10条，未纳入。"
+    },
+    {
+      "reason": "来源级别不足",
+      "note": "Mistral 229 million欧元债务融资、Ramp 30亿美元@780亿、Savitar 4500万美元等融资线索仅聚合站/追踪器，无一手或权威英文媒体可打开原文，丢弃。"
+    },
+    {
+      "reason": "来源不足",
+      "note": "IBM Granite Switch 4.1.2、EmbeddingGemma for Biomedicine、Cohere North Code、Claude Enterprise零数据保留等产品更新仅见AI日报聚合站转述，未逐条取得可打开的官方一手页核验，丢弃。"
+    }
+  ]
+}
