@@ -1,0 +1,308 @@
+{
+  "week": "2026-W51",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-21T09:21:00+08:00",
+  "status": "ok",
+  "headline_zh": "四州总检察长把前沿模型研发本身告上法庭、谷歌以 10 亿美元为儿童默认开启 Gemini 买单，而 OpenAI 与 Anthropic 同周用 AI 产出千禧年难题证明与数百条生物学猜想——治理补位与科研产出同时加速，芯片与 HBM 则进一步向「美国制造 + 可远程关停」收拢。",
+  "top_events": [
+    {
+      "rank": 1,
+      "title_zh": "美国四州联合起诉 OpenAI、Anthropic、谷歌、Meta、SpaceX 等，请求法院在独立监督员确认安全前叫停前沿模型训练与发布",
+      "event_date": "2026-12-16",
+      "category": "policy-law",
+      "summary_zh": "罗得岛、肯塔基、新墨西哥、新罕布什尔四州总检察长 12 月 16 日向罗得岛联邦地区法院起诉 OpenAI、Anthropic、谷歌、Meta 和 SpaceX，并把阿里巴巴、DeepSeek、月之暗面、Z.ai 列为被告。诉状称高风险前沿模型构成「异常危险活动」，请求初步禁令：在独立监督员确认安全前停止训练和发布前沿模型，强制披露安全事故、保护举报人、至少 10% 算力投入安全研究并禁止 AI 递归自我改进，不寻求罚款。",
+      "why_important_zh": "这是首个由州政府针对「研发阶段」前沿模型申请的司法禁令，把实验室内部测试与未发布模型直接纳入法院审查；若获准将改写前沿实验室的训练节奏与合规架构，并与联邦层面试图放松监管的路线正面冲突。被告名单纳入四家中国厂商，也使诉讼带有跨境管辖与竞争意味。",
+      "impact_zh": "短期迫使被告在答辩期准备训练日志、安全报告与举报人保护材料，任何训练暂停裁定都会直接冲击下一代模型时间表；中期把「安全投入不低于 10% 算力」「禁止递归自我改进」「安全监督员前置」写成可司法执行的义务模板，可能被其他州与海外监管援引；同时加速厂商「先自证合规」的动作，Anthropic 同周封锁用户预训练研究即是同一压力下的自缰式回应。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "罗得岛州总检察长办公室（AI 专页）",
+          "url": "https://riag.ri.gov/ai",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-16"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-16T12:25:32Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-16T13:13:06Z"
+        }
+      ],
+      "verification_notes": "三源核对：罗得岛州总检察长官网 AI 专页列明 12-16 提交诉状、初步禁令申请及诉状下载；CNBC 12:25:32Z 与 The Verge 13:13:06Z 现场报道。被告名单、救济请求（独立监督员、10% 算力、禁保密协议、禁递归自我改进、不索赔金钱）由 CNBC 与 Verge 正文交叉确认，中文被告名单见 CNBC。路透早期稿误写路易斯安那州后更正，四州口径一致。三家独立来源（1A+2B），满足重大事件双来源要求。"
+    },
+    {
+      "rank": 2,
+      "title_zh": "OpenAI 内部模型宣称证明千禧年难题伯奇-斯温纳顿-戴尔猜想：约 900 页手稿附 Lean 形式化，尚未经独立验证",
+      "event_date": "2026-12-20",
+      "category": "research-benchmark",
+      "summary_zh": "OpenAI 科学家 Dan Roberts 宣布，其未命名内部模型给出伯奇-斯温纳顿-戴尔猜想（BSD，七个千禧年大奖难题之一，悬置约 60 年）的证明，含约 900 页手稿与 Lean 形式化验证，已在 GitHub 仓库 openai/math 的 12 月 19 日更新中发布两个版本，覆盖弱形式。结果尚未经独立验证，克莱数学研究所要求正式发表并经受两年检验才考虑百万美元奖金。这是继纳维-斯托克斯、黎曼猜想之后第三个由未发布前沿 AI 模型声称攻克的千禧年难题。",
+      "why_important_zh": "若成立，将是 AI 从「辅助证明」走向「独立产出新数学知识」的第三个样本，并与上期黎曼手稿形成周级连续节奏；同时把「AI 生成研究洪水与人类验证能力不足」的矛盾推到台前——手稿可以一夜产出，独立检验仍需两年。",
+      "impact_zh": "需求端直接利好形式化验证（Lean）工具链、数学审稿与独立复现服务；风险在于未经验证的声明被当作结论引用，以及「内部未发布模型」绕过外部评测与安全披露；若克莱研究所最终确认，AI 在基础科学中的角色、科研资助分配与同行评审流程都将被重新设计。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI 官方 GitHub 仓库 openai/math（history.md）",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-19"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-20T11:59:15+00:00"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-20T11:15:08+00:00"
+        }
+      ],
+      "verification_notes": "GitHub openai/math history.md 的 December 19, 2026 条目列出四篇手稿，证明 BSD 秩猜想与 Tate-Shafarevich 群有限性；The Verge（11:59:15Z）与 The Decoder（11:15:08Z，北京 12-20 19:15/19:59）全文核对猜想名称、约 900 页手稿、Lean 形式化与两版覆盖弱形式。官方提交标注 12-19，媒体公开报道与事件归日 12-20。克莱研究所的发表与两年检验规则来自 The Verge。两家独立媒体均使用「宣称」口径，结论未经独立验证。"
+    },
+    {
+      "rank": 3,
+      "title_zh": "英伟达暂停向中国出货四款仍「合规」的 AI 芯片，新款 RTX Pro 5500 12 月发货计划取消",
+      "event_date": "2026-12-15",
+      "category": "infra-chip",
+      "summary_zh": "据路透 12 月 15 日报道，英伟达已暂停向中国出货四款仍符合美国出口规定的 AI 芯片，包括 L20、RTX Pro 5000 与 RTX Pro 6000D，原定 12 月小批量发货的新款 RTX Pro 5500 也被取消，其算力叠加机架方案超出管制上限。报道称字节跳动、阿里巴巴、腾讯为 RTX Pro 5500 预备了逾 350 亿美元。此举正值美方两党调查英伟达及 CEO 黄仁勋涉高性能芯片流向中国之际，英伟达未回应置评请求。",
+      "why_important_zh": "这是英伟达对华策略的明显转向：过去在合规范围内尽量卖，如今连获准销售的型号也主动暂停，既可视为配合华盛顿调查，也可能是规避「芯片被转售」指控的自保。它与上期 H200 通道关闭、黄仁勋「只租不卖」的证词连成一条线：对华供给正从「配额管理」走向「企业自我收缩」。",
+      "impact_zh": "中国云厂商的推理与中小模型训练供给首当其冲，350 亿美元级预算转向国产替代或转口；英伟达中国区收入确认与库存风险上升。同周特朗普 12-15 称与习近平谈及黄仁勋指控、商务部长卢特尼克 12-18 放话要求芯片植入定位软件「流入中国即变砖」，三条信号叠加，对华芯片的政策不确定性在周内持续放大。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-15T15:11:14Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-15T12:10:55Z"
+        }
+      ],
+      "verification_notes": "TechCrunch（15:11:14Z）与 The Decoder（12:10:55Z，均在北京 12-15 窗口内）原文已核对，细节一致：四款芯片、RTX Pro 5500 取消、350 亿美元订单。两篇均明确援引路透社两条匿名信源，路透原文在本机不可达；英伟达未回应置评，事件属「据报道」性质。两家为独立媒体但同源于路透同一独家报道，按 2 家独立来源计（非完全独立采访），置信度保留 high 并在此披露同源。"
+    },
+    {
+      "rank": 4,
+      "title_zh": "谷歌以 10 亿美元与 FTC 和解：COPPA 史上最大罚单，全球学校与家长首次可一键关闭 AI 搜索",
+      "event_date": "2026-12-17",
+      "category": "policy-law",
+      "summary_zh": "谷歌同意支付 10 亿美元与美国联邦贸易委员会和解，这是 FTC 依据《儿童在线隐私保护法》（COPPA）开出的史上最大罚单。FTC 指控谷歌在 AI 竞赛中未经家长同意即在儿童账户默认开启 Gemini，且无视内部安全警告。和解后，全球 K-12 学校管理员可切换至不含 AI 概览、AI 模式和 Lens 的搜索版本，家长可通过 Family Link 关闭家庭账户 AI 功能；谷歌教育副总裁 Chris Phillips 在官方博客确认这一政策转向。",
+      "why_important_zh": "这是 AI 功能向儿童默认推送所付出的最大监管代价，首次把「AI 功能默认可关闭」写成和解义务，为各国监管同类未成年人 AI 产品提供参照；也与本周四州起诉一起，构成州总检察长与联邦机构同时收紧头部平台 AI 默认设置的双线。",
+      "impact_zh": "全球学校与家长多出一条可执行的退出路径，教育场景的「AI 默认开启」增长策略需重做；对谷歌，10 亿美元是可控成本，但 COPPA 口径可能被复制到 Gemini 消费端与 Android 默认集成；其他同时向未成年人默认开放 AI 助手的平台面临同类追溯风险，家长与学校的「选择权」将成产品默认设计项。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google 官方博客（Education 产品控制）",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-16T16:16:00+00:00"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-17T01:11:00+00:00"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-17T10:49:51+00:00"
+        }
+      ],
+      "verification_notes": "谷歌官方博客 datePublished=2026-12-16T16:16Z（北京 12-17 00:16，落在窗口起点后），正文含 Chris Phillips 表态及 10 亿美元、COPPA 表述；SiliconANGLE 与 The Decoder 两篇 B 级报道全文核对一致，两家均转引路透。按北京时间归日 12-17。三家来源（1A+2B）。"
+    },
+    {
+      "rank": 5,
+      "title_zh": "Anthropic 发布 Claude Conjectures：数千个智能体筛出数百条生物学猜想，设最高 1 亿美元资助验证",
+      "event_date": "2026-12-18",
+      "category": "research-benchmark",
+      "summary_zh": "Anthropic 发布 Claude Conjectures 开放目录：数千个 Claude 智能体过去两个月分析公开基因组与蛋白质结构数据，用「基因组凝视」直接读取最长 6.4 万碱基的原始 DNA，产出数万条候选线索，精选出数百条生物学猜想，包括每 8 个碱基而非 3 个读取遗传密码、人脑中被忽略的基因、可用于医学的天然基因编辑机制等挑战生物学基本规则的假设。4 条猜想已获实验室初步证据，涉及新型 RNA 引导 DNA 切割酶与困扰学界 50 年的细菌酶。配套最高 1 亿美元全球资助，每项目 12 万美元现金加 10 万美元 Claude 额度。",
+      "why_important_zh": "AI 智能体从辅助分析转向大规模自主提出可验证假设，并用真金白银悬赏实验验证，是 AI4S 的标志性范式项目；与同周 OpenAI 的 BSD 证明一起，说明头部实验室已把「产出新知识」当作下一阶段的竞争指标，而非只拼基准分数。",
+      "impact_zh": "短期给生物学实验室带来一批可立即验证的假设与配套经费，验证能力而非生成能力成为瓶颈；中期「AI 提假设—人类做实验—资助方兜底」的分工可能固化，催生针对 AI 生成假设的实验验证服务与审计标准；同时也带来「量产猜想稀释学术声誉」与署名、优先权归属的争议。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic 官方博客（Claude Conjectures）",
+          "url": "https://www.anthropic.com/conjectures",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-17"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-18"
+        }
+      ],
+      "verification_notes": "Anthropic 官方 /conjectures 页核对：Published Dec 17, 2026，正文含 1 亿美元资助、6.4 万碱基、8 碱基遗传密码、4 条已获初步证据等细节；pubt.io 转载标注 Anthropic 于 2026-12-17 18:01 UTC 分发（北京 12-18 02:01，窗口内），The Decoder 全文核对一致。官方仅标日期无时分，归日按北京 12-18。两家独立来源（1A+1B）。"
+    },
+    {
+      "rank": 6,
+      "title_zh": "谷歌发布首款专用前沿网络安全模型 Gemini Titanium：仅向获批伙伴开放，48 小时发现百余个零日漏洞",
+      "event_date": "2026-12-17",
+      "category": "model-release",
+      "summary_zh": "谷歌发布首款专用网络安全前沿模型 Gemini Titanium，仅向小部分获批伙伴开放，包括关键基础设施运营方、盟国政府和授权红队。模型面向漏洞发现、利用、渗透测试、漏洞修补、恶意软件逆向、安全运维辅助和 AI 红队七类任务。谷歌称其在部分基准上超越竞品，五组研究人员试用 48 小时即报告 100 多个此前未知的零日漏洞。为防滥用，谷歌通过新设审核分层 Fairwind Beacon 限制访问。",
+      "why_important_zh": "头部实验室首次把前沿模型能力定向用于攻防网络安全并以「封闭 + 审核分层」部署，既展示 AI 发现漏洞的实战价值，也把「谁有资格持有攻击性模型」的治理问题摆上台面；与上周 GPT-6 Cyber 实时读堆内存完成 NGINX 利用、本周微软因 AI 风险把后量子迁移提前到 2027 年底相呼应，攻防两侧正被同一代模型同时重写。",
+      "impact_zh": "关键基础设施与政府客户获得可采购的专用防御模型，传统扫描器与人力红队的分工被压缩；漏洞披露节奏加快，大量按「难以利用」降级的漏洞与 CVSS 评分需要重估；访问分层（Fairwind Beacon）可能成为前沿能力定向释放的模板，但也带来准入资格与能力扩散的争议。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google DeepMind 官方博客",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-16T16:00:35+00:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-16T22:01:11+00:00"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-16T22:29:00+00:00"
+        }
+      ],
+      "verification_notes": "DeepMind 官方 RSS 给出精确 datePublished=2026-12-16T16:00:35Z（北京 12-17 00:00:35，窗口起点后）；七类安全任务与 Fairwind Beacon 经 TechCrunch（22:01Z）与 SiliconANGLE（22:29Z）全文交叉核对。按北京时间归日 12-17。三家来源（1A+2B），两家 B 级为独立采访报道。"
+    },
+    {
+      "rank": 7,
+      "title_zh": "美光 250 亿美元在纽约建美国首座 HBM 先进封装厂：季度营收同比增 366%，2027 年 HBM 产能已全部售罄",
+      "event_date": "2026-12-18",
+      "category": "infra-chip",
+      "summary_zh": "美光科技宣布投资 250 亿美元在纽约州 Marcy 建设美国首座高带宽存储器（HBM）先进封装基地，全面达产后预计创造约 1.8 万个岗位（含 3000 个直接岗位），HBM 生产从 2031 年开始，并将租赁 Wolfspeed 现有洁净室于 2028 年建立试点线。公司同日盘后公布 2027 财年第一季营收 636.1 亿美元，较上年同期 136.4 亿美元增长 366%，GAAP 净利润 472.1 亿美元，并称 2027 日历年 HBM 产能已全部售罄。",
+      "why_important_zh": "这是 AI 内存供应链迄今最大单笔投资之一，直指先进封装这一最紧俏瓶颈；营收与净利数字说明 HBM 定价权仍在上游，「2027 年产能售罄」意味着算力扩张的硬约束正从 GPU 转向内存。与本周苹果 85 亿美元长约锁定美光 LPDDR5X 美国产线合看，存储成为 AI 时代继 GPU 之后的第二个结构性紧缺环节。",
+      "impact_zh": "美国本土形成从晶圆到封装的 HBM 完整链条，地缘上减少对亚洲封装产能的依赖；2031 年才投产意味着 2027–2030 年的 HBM 缺口无法靠此厂缓解，云厂商与 GPU 厂商的长期锁单谈判将更早启动；消费级内存被数据中心挤出的局面延续（苹果 CEO 特努斯称消费级内存供应仍然紧张）。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Micron 官方新闻稿",
+          "url": "https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-17"
+        },
+        {
+          "name": "TIGI Media（转路透）",
+          "url": "https://tigi.global/articles/micron-25-billion-marcy-new-york-hbm-advanced-packaging-record-results",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-18"
+        }
+      ],
+      "verification_notes": "美光官方新闻稿电头「BOISE, Idaho, Dec. 17, 2026 (GLOBE NEWSWIRE)」，正文含 250 亿美元、1.8 万岗位、2031 投产、Wolfspeed 合作与 1.5 亿美元社区基金；investors.micron.com 确认 Q1 创纪录；TIGI（转路透，12-18）核对营收 636.1 亿美元、净利 472.1 亿美元一致。官方稿仅标日期，按美股盘后发布（北京 12-18 凌晨）归日 12-18。两家独立来源（公司一手 + 路透）。"
+    },
+    {
+      "rank": 8,
+      "title_zh": "Anthropic 宣布从下一代 Opus 起默认拦截用户的 AI 预训练研究请求，自家实验室豁免",
+      "event_date": "2026-12-19",
+      "category": "safety-ethics",
+      "summary_zh": "Anthropic 宣布从下一代 Opus 模型起，默认拦截涉及大语言模型预训练的请求，覆盖预训练数据、分词器、架构、优化器与扩展，内部研究模型不受限制。被拦请求会自动回退到较早的 Claude 模型，API 开发者可选择加入。公司称 AI 正快速发现能大幅降低芯片需求的「算力倍增器」，担忧危险模型扩散、进步超出人类控制及中国追赶。",
+      "why_important_zh": "头部实验室首次以产品级默认拦截限制公开模型的前沿研发能力，并罕见点名地缘竞争，是「自缰式」安全治理的标志性升级——在四州起诉要求法院叫停训练的同周，厂商选择先自己划线以争取监管空间；但内部模型豁免也留下「双重标准」争议。",
+      "impact_zh": "以 Claude 做预训练研究的团队被迫换模型或申请加入，学术界的低成本预训练研究受直接影响；若 OpenAI、谷歌跟进，前沿研发能力将分化为「持牌实验室」与「受限用户」两层；「算力倍增器」被官方点名为现实风险，也会强化出口管制与算力审查的理由。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic 官方博客（Expanding our safeguards on AI research）",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-18"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-19T12:04:45+00:00"
+        }
+      ],
+      "verification_notes": "Anthropic 官方原文（Sam McCandlish 署名）核对：预训练数据、分词器、架构、优化器、扩展五类拦截范围、内部模型豁免、回退旧版、算力倍增器与「中国追赶」论述均在文中。官方页仅标 Dec 18、无时刻，The Decoder 12-19T12:04:45Z（北京 12-19 20:04）为首发带时刻报道，按公开报道时点归日 12-19；官方日期 12-18 与归日差一日属时差与分发延迟，两日均在窗口内。两家独立来源（1A+1B）。"
+    }
+  ],
+  "trends_zh": [
+    "AI 从「辅助推导」转为「批量产出可验证新知识」：OpenAI 内部模型 12-20 宣称证明 BSD 猜想（约 900 页手稿 + Lean 形式化），Anthropic 12-18 让数千智能体筛出数百条生物学猜想并设 1 亿美元验证基金；加上上期黎曼手稿，三周内第三次出现「前沿 AI 产出科学声明」，验证能力而非生成能力成为新瓶颈。",
+    "前沿模型研发本身成为被诉对象：四州总检察长请求法院在独立监督员确认安全前叫停训练与发布（12-16），Anthropic 在同期选择默认拦截用户预训练研究（12-18/19），谷歌以 10 亿美元就儿童默认开启 Gemini 与 FTC 和解（12-16/17）——司法、监管、厂商自缰三条线在同一周收紧。",
+    "对华芯片从「配额管理」转向「企业自我收缩 + 可远程关停」：英伟达暂停四款合规芯片出货（12-15）；特朗普 12-15 称与习近平谈及黄仁勋指控；商务部长卢特尼克 12-18 称将强制芯片植入定位软件、流入中国即「变砖」。出口管制的执行点从贸易环节延伸到产品全生命周期。",
+    "存储与先进封装成为算力扩张的硬约束：美光 250 亿美元在纽约建首座美国 HBM 封装厂、Q1 营收同比增 366%、2027 年 HBM 产能已售罄（12-17/18）；苹果 85 亿美元长约锁定美光 LPDDR5X 美国产线（12-16）；消费级内存被数据中心挤出。",
+    "模型分层为「通用前沿 + 垂直专用」：谷歌 Gemini Titanium（网络安全，12-17）、Gemini Decision 2（决策，12-16）、Lyria 4（音乐，12-16）、英伟达 Nemotron 3.5 Decision（12-15/16）、Mistral 5 Nano/Flash（12-18）密集发布；OpenAI Skydive（Mac 12-15、Windows 12-19）与谷歌 Gemini Agent（12-15）把语音与电脑操作合成新的消费入口。",
+    "具身智能的任务时域跨过分钟门槛：Physical Intelligence 发布 π1，物理任务时域接近 7 分钟（前代 π0.7 为 39 秒），同日宣布 15 亿美元融资、累计约 35 亿美元（12-17）。"
+  ],
+  "risks_zh": [
+    "前沿研发能力的「双层结构」：Anthropic 拦截用户的预训练研究却对内部模型豁免，OpenAI 用未发布内部模型产出数学证明——最强的研发能力集中在不对外披露的模型上，外部既难评估也难监管。",
+    "未经验证的科学声明被提前定价：BSD 证明仅有约 900 页手稿与 Lean 形式化，独立验证与克莱研究所两年检验尚未开始；若后续被证伪或需修补，媒体与市场已先行定价。",
+    "对华芯片进入「不可预期期」：英伟达未置评的停供、总统涉黄仁勋的公开表态、强制定位「变砖」的立法草案同时出现，350 亿美元级订单与国产替代的切换成本由云厂商承担，库存与收入确认风险上升。",
+    "AI 攻击能力扩散压缩防御窗口：Gemini Titanium 48 小时报出百余零日漏洞、GPT-6 Cyber 可稳定利用 NGINX 漏洞；微软因 AI 可能发现密码学新攻击把后量子迁移从 2029 提前至 2027 年底，加密基础设施进入倒计时。",
+    "未成年人保护成为诉讼密集区：谷歌 FTC 10 亿美元和解确立「AI 默认可关闭」，四州诉讼把未发布模型也纳入审查，平台面向未成年人的默认开启策略面临追溯性责任。",
+    "内存供给刚性：2027 年 HBM 产能售罄、美国首座 HBM 封装厂要到 2031 年投产，2027–2030 年缺口仍在，内存涨价将向云价格与消费电子传导。"
+  ],
+  "opportunities_zh": [
+    "形式化验证与数学审计：BSD 手稿带 Lean 形式化、Anthropic 同周发布可把代码正确性验到机器码的 Rattle（12-19）、微软后量子迁移提速（12-19），形式化工具链与独立验证服务出现明确需求。",
+    "AI4S 的实验验证外包：Claude Conjectures 最高 1 亿美元资助、每项目 12 万美元现金 + 10 万美元 Claude 额度，实验室验证能力成为稀缺资源，合同研究组织与实验外包可直接接单。",
+    "存储与先进封装产业链：美光纽约 HBM 封装厂、租赁 Wolfspeed 洁净室建试点线、苹果 LPDDR5X 美国产线，本土设备、洁净室运营与先进封装人才需求确定。",
+    "企业 AI 治理与合规工具：四州诉讼要求安全事故披露、举报人保护、不低于 10% 算力投安全，谷歌和解要求 AI 可关闭——合规审计、红队、模型卡与未成年人保护方案成为刚需。",
+    "面向关键基础设施的防御性 AI 采购：Gemini Titanium 只对关键基础设施运营方、盟国政府与授权红队开放，持牌红队与防御性安全服务出现窗口，门槛在审核分层。",
+    "语音优先的电脑操作入口：Skydive 两周内从 Mac 扩到 Windows 并向 Plus 用户限时开放、Gemini Agent 免费四国首发，办公自动化、无障碍与软件教学出现可落地场景。"
+  ],
+  "watchlist_zh": [
+    "四州诉讼的初步禁令裁决与被告答辩：法院是否接受「异常危险活动」理论、是否要求暂停前沿模型训练。",
+    "BSD 证明与 Claude Conjectures 中 4 条初步证据的独立复现，尤其克莱数学研究所的检验与实验室重复结果。",
+    "英伟达停供是否扩展到更多型号、商务部长「定位变砖」新规是否在未来一个月出台，以及中国云厂商国产替代与转口路径。",
+    "Gemini Titanium 的 Fairwind Beacon 审核标准与漏洞披露节奏；OpenAI、微软是否跟进专用网络安全模型。",
+    "美光 2027 年 HBM 售罄后的长协价格与纽约厂 2031 投产是否提前；苹果 LPDDR5X 2028 年投产进展。",
+    "Anthropic 预训练封锁的连锁反应：OpenAI、谷歌是否设限，以及 Anthropic 内部模型豁免是否被监管追问。",
+    "OpenAI 未发布内部模型的安全披露与「AI 自动化研发」风险口径在州诉讼压力下的变化。"
+  ],
+  "excluded_notes": [
+    "窗口 2026-12-14（周一）至 2026-12-20（周日）共 7 天，data/daily/ 下 7 个每日 JSON 全部齐备（12-14 至 12-20），无缺档日；按规则未用网络检索补充任何内容。",
+    "data/daily/2026-01-01.json 实际存在，但属于 2026-W01（2025-12-29 至 2026-01-04），在窗口之外，不纳入。七天日报合计 65 条原始条目，经去重与来源复核后保留 8 条事件；本周 8 条均为单一事件独立成条，未做跨日合并。",
+    "剔除 DeepSeek V4.1-Flash-1214（12-14，importance 8）：仅 DeepSeek 官方更新日志单一 A 级来源，无第二家独立来源，未满足重大事件双来源要求（若作非重大条目本可收录，但受 8 条上限与重要性排序挤出）。",
+    "剔除 Meta「Project Vellum」纸书扫描计划（12-14，importance 8）：The Verge 与 The Decoder 两篇均指向 Politico 同一调查，且诉讼文件本体未取得，按单一原始来源计，不列为重大事件。",
+    "剔除荷兰借 G20 阻击美国 MATCH 法案（12-14，importance 8）：仅 CNBC 单一来源，置信度 medium；剔除微软总裁史密斯呼吁联邦立法（12-14，6）、摩根大通谈 AI 基建支出触顶（12-14，6）等单源或观点类条目。",
+    "来源合规但受 8 条上限挤出、未单列为 top_events 的条目（在 trends/risks/watchlist 中作背景引用）：OpenAI Skydive 语音控电脑（12-15，8，3 源）、谷歌 Gemini Agent 与 Gemini Live 升级（12-15，8，5 源）、英国 CMA 勒令 Meta 恢复第三方智能体接入 WhatsApp（12-15，8，2 源）、Perplexity 350 亿美元估值融资（12-15，7，2 源）、甲骨文云营收增 80%（12-15，6，3 源）、苹果与美光约 85 亿美元 LPDDR5X 协议（12-16，8，2 源）、特朗普谈与习近平提及黄仁勋指控（12-16，8，2 源）、谷歌 Gemini Decision 2（12-16，7）、Lyria 4（12-16，7，3 源）、Adobe 一键关闭生成式 AI 总开关（12-16，7，2 源）、Physical Intelligence π1 与 15 亿美元融资（12-17，8，3 源）、Databricks 40 亿美元@2360 亿美元估值（12-17，8，3 源）、Cyera 10 亿美元融资（12-17，7，2 源）、Mistral 5 Nano/Flash（12-18，8，2 源）、卢特尼克拟强制芯片植入定位软件（12-18，8，2 源）、美参议院要求英伟达董事长作证（12-18，7，2 源）、Grok 非正常死亡诉讼（12-18，7，2 源）、微软后量子迁移提前至 2027 年底（12-19，8，2 源）、Anthropic Rattle 语言（12-19，8，2 源）、FAA 空管 AI 吹哨人（12-20，7，3 源）。",
+    "剔除单源或重要性不足条目：英伟达 Nemotron 3.5 Decision（12-16，仅 TechCrunch）、OpenAI GPT-6 Cyber「动态怪异机器编程」（12-16，仅官方博客）、谷歌 ATLAS 2.0 报告（12-15，仅官方）、Meta Muse Glimmer 1.5（12-19，仅 Decoder）、OpenAI 用 AI 为陌生芯片写推理内核（12-20，2 源但 importance 6）、Meta 把 Muse 聊天转个性化广告（12-20，2 源但 importance 7）。",
+    "窗口外事件已按各日报 skipped 记录排除，未引入上周之外的新事件：世界人工智能合作组织理事会首次全体会议（12-19 上海）、工信部人形机器人标准体系指南（12-18）、FTC 与司法部反向人才收购政策声明（12-17）、OpenAI GPT-Live-1.2（12-18）、前研究员宣誓证词（12-16）等。",
+    "来源复核：8 条事件每条至少 1 个 A/B 级来源，重大事件均不少于 2 家独立来源——rank1 3 家（1A+2B）、rank2 3 家（1A+2B）、rank3 2 家（均 B，同源路透同一独家，已在 verification_notes 披露）、rank4 3 家（1A+2B）、rank5 2 家（1A+1B）、rank6 3 家（1A+2B）、rank7 2 家（1A+1B，路透）、rank8 2 家（1A+1B）；同机构多页面按 1 家计。",
+    "全部 8 条 event_date 均落在 2026-12-14 至 2026-12-20 之间；跨日条目（谷歌 FTC 和解官方博客 12-16T16:16Z→北京 12-17、Gemini Titanium 12-16T16:00:35Z→北京 12-17、美光官方稿 12-17 美东→北京 12-18、Anthropic 预训练封锁官方页 12-18→媒体锚点 12-19）的归日依据已逐条写入 verification_notes。"
+  ]
+}
