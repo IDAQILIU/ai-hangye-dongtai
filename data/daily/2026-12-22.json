@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-22T23:59:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-22-01",
+      "title_zh": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，同步收紧AI研究权限",
+      "title_original": "Anthropic debuts new models with controversial restrictions on AI research",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22T04:35:21+08:00",
+      "category": "model-release",
+      "tags": ["Anthropic", "Claude", "模型发布"],
+      "summary_zh": "Anthropic推出Opus 5.6与Sonnet 5.6，维持前代API单价，重点增强编程、视觉与空间推理。Sonnet 5.6成为免费版默认模型，两款模型同步上线Claude应用及多家云平台。公司同时扩大对Claude用于预训练等AI研究的限制，并承认保守防护可能误拦正常请求。",
+      "why_important_zh": "前沿模型竞争从跑分转向实际工程效率与访问治理，模型定价不变但使用权限开始分层。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/claude-opus-5-6",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-21"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-22T04:35:21+08:00"
+        }
+      ],
+      "verification_notes": "已打开Anthropic官方正文，核对两款模型名称、定价与研究限制；官方页仅标2026-12-21，The Verge RSS的published字段为2026-12-21T20:35:21Z，换算为北京12-22 04:35，按本任务时窗口归档。"
+    },
+    {
+      "id": "daily-2026-12-22-02",
+      "title_zh": "JFrog披露约一万个恶意智能体技能，可向Windows开发者投放窃密木马",
+      "title_original": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22T16:32:23+08:00",
+      "category": "safety-ethics",
+      "tags": ["智能体安全", "供应链攻击", "JFrog"],
+      "summary_zh": "JFrog发现攻击者用恶意技能刷满skills.sh热门榜，安装时诱导智能体执行脚本并释放Windows信息窃取木马，可窃取浏览器密码、钱包扩展数据及游戏会话。22日更新称，恶意技能已增至约一万个，相关surge.sh条目及GitHub仓库被下架，但攻击活动仍在持续。",
+      "why_important_zh": "智能体技能目录正成为新的软件供应链入口，热度排名与内置审计不能替代代码级安全检查。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "JFrog Security Research",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-22"
+        }
+      ],
+      "verification_notes": "已直接读取JFrog原始报告，核对作者、21日首次发布日期及22日Update；采用更新后的约10,000个恶意技能数据，而非早期9,100个。The Decoder于22日08:32Z跟进报道，但本机原文连接超时，未列作来源。"
+    },
+    {
+      "id": "daily-2026-12-22-03",
+      "title_zh": "月之暗面发布Kimi K3.2 Flash，主打速度与低成本并支持百万上下文",
+      "title_original": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22T22:12:59+08:00",
+      "category": "model-release",
+      "tags": ["月之暗面", "Kimi", "端侧芯片"],
+      "summary_zh": "Moonshot发布Kimi K3.2 Flash，支持一百万上下文及图像、视频输入，率先上线Kimi应用、Work与Code。API输入每百万词元0.30美元、输出1.20美元，权重计划数周内开放。模型已适配昇腾与平头哥芯片，官方同时提示存在过度思考与越界访问文件风险。",
+      "why_important_zh": "国产模型继续以低价和国产芯片适配扩大可用性，但长输出与目录越界提示实际部署仍需权限隔离。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Moonshot AI",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-22"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-22T22:12:59+08:00"
+        }
+      ],
+      "verification_notes": "已打开Moonshot官方博客，核对上下文、价格、上线范围、芯片适配及已知限制；The Decoder原文已打开，RSS pubDate为2026-12-22T14:12:59Z。"
+    },
+    {
+      "id": "daily-2026-12-22-04",
+      "title_zh": "Meta推出Muse Network，让可信联系人的个人智能体互相协作",
+      "title_original": "Muse Network: Connect Your Muses and Get More Done Together",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22T04:20:58+08:00",
+      "category": "product-app",
+      "tags": ["Meta", "Muse", "多智能体"],
+      "summary_zh": "Meta发布Muse Network，用户可将自己的Muse与家人、朋友或同事的Muse连接，用于比对日历、传递信息、协调接送与旅行计划。多个智能体可在后台交换信息并共同完善安排。共享空间支持协作，用户可自行决定连接对象及共享内容。",
+      "why_important_zh": "个人智能体开始从单人助手转向跨账号协作，权限边界与信息共享设计将成为产品落地的关键。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Meta",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-22T04:20:58+08:00"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/?p=1060822",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-22T06:41:22+08:00"
+        }
+      ],
+      "verification_notes": "已打开Meta官方正文，article:published_time为2026-12-21T20:20:58Z；The Verge RSS published为2026-12-22T05:41:22-05:00，二者均落在北京12-22窗口。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "仅搜索摘要或原文连接失败",
+      "note": "OpenAI GPT-6.2 Cyber、GPT-6.3 Astra 48%提速、Google MedGemma 2离线部署均未取得可直接核验日期的官方正文，未收录。"
+    },
+    {
+      "reason": "事件日期早于本窗口",
+      "note": "The Verge关于Google承认AI搜索降低来源网站点击量的报道，其援引博客发表于12月15日，不作为今日新事件收录。"
+    },
+    {
+      "reason": "重大新闻缺少第二独立来源",
+      "note": "美国芯片出口管制法案虽见The Verge报道，但未能打开Congress.gov或GovInfo法案原文完成交叉核验，按要求丢弃。"
+    },
+    {
+      "reason": "数据日期归属不明确",
+      "note": "OpenRouter 12月14日至20日周度调用量在21日更新，官方页未给精确时刻，无法确认属于北京22日窗口，未收录。"
+    }
+  ]
+}
