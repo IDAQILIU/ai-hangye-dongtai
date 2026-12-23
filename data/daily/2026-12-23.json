@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-23T23:34:15+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-23-01",
+      "title_zh": "OpenAI要求所有推理研究先取得安全案例，并披露三个月至少41次输出暂停",
+      "title_original": "An update on OpenAI’s approach to safety cases",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23T20:00:00+08:00",
+      "category": "safety-ethics",
+      "tags": ["OpenAI", "AI安全", "智能体治理"],
+      "summary_zh": "OpenAI宣布，所有涉及模型推理的研究任务必须先取得获批安全案例，并由Control Room系统强制执行。公司公开未发布前沿模型IM2的删减版训练安全案例，并披露9—11月至少41次模型输出暂停，其中33次由监控或控制失效触发；约万级智能体协作实验曾停摆近六周。",
+      "why_important_zh": "头部实验室开始把安全论证变成研究运行前的硬门槛，并用可量化暂停数据接受外部审视。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-safety-cases-update/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-22T12:00:00Z"
+        },
+        {
+          "name": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/23/openai-mandates-safety-cases-for-inference-research-after-hugging-face-incident",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T07:37:00+08:00"
+        }
+      ],
+      "verification_notes": "已打开OpenAI官方正文与The Star转载的路透原文，核对安全案例审批、Control Room、41次暂停及智能体集群停摆事实。OpenAI RSS pubDate为2026-12-22T12:00:00Z，换算为北京12-23 20:00。"
+    },
+    {
+      "id": "daily-2026-12-23-02",
+      "title_zh": "上海发布OPC“沪十条”，每月最高5000元词元补贴、每家累计最高5万元",
+      "title_original": "词元支持、社区奖励来了！上海出台《实施意见》及“沪十条”支持AI初创OPC",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "category": "policy-law",
+      "tags": ["上海", "OPC", "人工智能政策"],
+      "summary_zh": "上海发布支持人工智能驱动初创微型企业（OPC）的“沪十条”：每月提供最高5000元词元补贴、每家累计最高5万元，成效显著社区每年最高奖励500万元；支持工位登记、企业开办1天办结，并鼓励政府机关、事业单位和国企使用OPC产品。",
+      "why_important_zh": "地方政策把词元成本、创业注册、政府订单和社区奖励捆绑，直接降低超级个体创业门槛。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "上海市经济和信息化委员会",
+          "url": "https://www.ssme.sh.gov.cn/public/news!loadNewsDetail.do?id=2c9e8831a27c900901a2a17826e12084",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-23"
+        },
+        {
+          "name": "人民网上海频道",
+          "url": "https://sh.people.com.cn/n2/2026/1223/c134768-41787734.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T15:47:00+08:00"
+        }
+      ],
+      "verification_notes": "已打开上海市经信委通气会说明、上海市政府政策解读及人民网报道，核对5000元/月、5万元/家、500万元/社区与1天办结等条款；官方页面仅标2026-12-23，按北京日期归档。"
+    },
+    {
+      "id": "daily-2026-12-23-03",
+      "title_zh": "Anthropic披露AI智能体已承担约一半研发工作流",
+      "title_original": "How AI is changing AI research",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23T04:28:55+08:00",
+      "category": "industry",
+      "tags": ["Anthropic", "AI研发", "智能体"],
+      "summary_zh": "Anthropic披露，AI智能体已承担公司内部约一半研发工作流，达到AL4自动化水平，人类负责管理、智能体执行。研究员智能体的中位支出较1月增约100倍，11月人均代码变更为2021—2024年均值约150倍；公司强调尚未实现完全自主研究。",
+      "why_important_zh": "这是头部实验室首次系统披露AI参与自身研发的深度，自动化边界与人类监督成为竞争变量。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://anthropic.com/research/ai-changing-ai-research",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-21"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-22T20:28:55Z"
+        }
+      ],
+      "verification_notes": "已打开Anthropic官方文章与The Decoder报道，核对约50%、AL4、支出与代码变更倍数及“非完全自主”限定。官方仅标Dec 21，The Decoder RSS pubDate为2026-12-22T20:28:55Z，按公开报道时间归北京12-23。"
+    },
+    {
+      "id": "daily-2026-12-23-04",
+      "title_zh": "Claude开始支持保存网站登录信息，代用户完成网页登录",
+      "title_original": "Now Claude can save your passwords.",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23T18:30:00+08:00",
+      "category": "product-app",
+      "tags": ["Anthropic", "Claude", "智能体"],
+      "summary_zh": "Anthropic开始向美国Pro、Max和Ultra用户分批开放Claude保存网站登录信息，覆盖Web、Mac、iOS及Duet。密码加密存储，每次登录仍默认要求Passkey批准。该功能主要面向需要频繁登录网页的用户。The Verge称，这使Claude从回答问题进一步进入代用户执行登录与网页操作的阶段。",
+      "why_important_zh": "助手机制从生成内容转向持有凭证并执行操作，安全默认值与权限确认设计更加重要。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic Support",
+          "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-23"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061928/now-claude-can-save-your-passwords",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T19:30:00+07:00"
+        }
+      ],
+      "verification_notes": "已打开Anthropic帮助文档与The Verge原文，核对美国付费档位、平台范围、Passkey默认批准及加密存储；The Verge时间为2026-12-23 19:30 GMT+7，即北京18:30。"
+    },
+    {
+      "id": "daily-2026-12-23-05",
+      "title_zh": "Grammarly Expert Review集体诉讼和解，金额300万—350万美元",
+      "title_original": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23T06:54:00+08:00",
+      "category": "policy-law",
+      "tags": ["Grammarly", "版权与人格权", "集体诉讼"],
+      "summary_zh": "Grammarly母公司Superhuman就Expert Review集体诉讼达成和解，将支付300万—350万美元。该功能曾使用多位记者和学者的姓名与身份，但未取得同意，Grammarly已于3月停用。条款要求至少三年内使用真实专家姓名前取得同意并约定报酬，45天内处理投诉；和解仍待法院批准。",
+      "why_important_zh": "案件把AI产品使用真人姓名、形象和专业声誉的边界写入和解条款，可能成为行业授权范式。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-23T02:54:00+04:00"
+        },
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/life/grammarly-and-authors-settle-lawsuit-over-ai-tool",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T10:51:00+08:00"
+        }
+      ],
+      "verification_notes": "已打开The Verge与The Straits Times原文，核对金额、三年同意与报酬要求、45天投诉处理及待法院批准状态。The Verge时间为北京12-23 06:54，落在当日窗口。"
+    },
+    {
+      "id": "daily-2026-12-23-06",
+      "title_zh": "OpenAI升级金融版ChatGPT，接入GPT-6.3 Astra与更多金融数据",
+      "title_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23T03:00:00+08:00",
+      "category": "product-app",
+      "tags": ["OpenAI", "ChatGPT", "金融AI"],
+      "summary_zh": "OpenAI升级面向金融服务的ChatGPT，接入GPT-6.3 Astra，并新增Company Screeners、金融搜索索引、LSEG I/B/E/S与Grata数据。用户可在对话中调用Office，并跳转至财报电话会议音频中提及相关问题的位置。官方称，新索引在两项外部金融基准的全部五档推理强度上均提升得分；企业客户现可申请访问。",
+      "why_important_zh": "金融AI竞争从通用问答转向可追溯数据、研究工作流和办公套件整合，企业采购更关注嵌入深度。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-22T19:00:00Z"
+        }
+      ],
+      "verification_notes": "已打开OpenAI官方正文，核对模型、Company Screeners、搜索索引、LSEG/Grata、Office共享历史与财报音频跳转。OpenAI RSS pubDate为2026-12-22T19:00:00Z，即北京12-23 03:00。"
+    },
+    {
+      "id": "daily-2026-12-23-07",
+      "title_zh": "Google DeepMind复盘Gemini后训练：十万工程师日常测试，AI Ultra订阅翻倍",
+      "title_original": "How we got Gemini back to the frontier",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23T03:20:00+08:00",
+      "category": "industry",
+      "tags": ["Google", "Gemini", "模型训练"],
+      "summary_zh": "Google DeepMind公开Gemini后训练复盘。团队称，超过10万名工程师参与日常测试，AI Ultra付费订阅自Argon、Carbon、Hydrogen和Neon推出以来翻倍以上；Gemini通过重建编码与智能体数据、强化学习和评估流程重回前沿。团队同时表示，不会允许模型在无人类控制下自我迭代，研究想法和实验选择仍由人类负责。",
+      "why_important_zh": "谷歌披露了模型迭代、内部测试和商业订阅的联动数据，显示后训练与真实使用反馈成为前沿竞争核心。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-22T19:20:00Z"
+        }
+      ],
+      "verification_notes": "已打开Google官方Q&A及RSS，核对十万工程师、订阅翻倍、后训练与智能体数据重建。页面datePublished与RSS均为2026-12-22T19:20:00Z，即北京12-23 03:20。"
+    },
+    {
+      "id": "daily-2026-12-23-08",
+      "title_zh": "Anthropic公开crypto-notes仓库，收录大量未打磨的密码学研究笔记",
+      "title_original": "Anthropic silently dumped hundreds of unpolished cryptography ideas on researchers",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23T20:49:00+08:00",
+      "category": "research-benchmark",
+      "tags": ["Anthropic", "密码学", "AI科研"],
+      "summary_zh": "Anthropic在GitHub公开crypto-notes仓库，收录大量由Claude生成、尚未打磨的密码学研究笔记。仓库明确内容按现状提供，不接受Pull Request或Issue，也不代表同行评审结论；The Verge称其展示了模型批量产出科研草稿的规模与质量边界。这些笔记以CC0或MIT协议开放，第三方材料保留各自许可。",
+      "why_important_zh": "前沿实验室开始公开模型生成的科研中间产物，但未经评审的草稿如何标识、验证与传播成为新问题。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic GitHub",
+          "url": "https://github.com/anthropics/crypto-notes",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-23"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061937/anthropic-silently-dumped-hundreds-of-unpolished-cryptography-ideas-on-researchers",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T12:49:00Z"
+        }
+      ],
+      "verification_notes": "已打开Anthropic官方GitHub仓库与The Verge报道，核对仓库性质、as-is声明、不接受PR/Issue及Claude生成背景。The Verge时间为北京12-23 20:49。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "重大监管新闻缺少可打开的官方原文",
+      "note": "白宫AI法律备忘录已见路透报道，但未取得白宫官方PDF直链并完成日期核对，未收录。"
+    },
+    {
+      "reason": "原文不可达或链接失效",
+      "note": "Cloudflare AI攻击报告与Autonomous WAF搜索摘要显示12月22日发布，但文章直链404、博客首页返回403，无法实际打开原文，未收录。"
+    },
+    {
+      "reason": "事件日期早于本窗口",
+      "note": "Mistral Voxtral 3.1官方文档标2026-12-21，Google DeepMind实时安全监督官方标December 21，按北京时间均不属于12-23窗口。"
+    },
+    {
+      "reason": "旧闻或日期不符",
+      "note": "Claude语音模式更新实际发布于12月17日；AMD Helios相关TechCrunch文章实际为2026年7月23日，均未收录。"
+    },
+    {
+      "reason": "重要性与来源强度不足",
+      "note": "OpenAI加拿大办公室官方RSS时间为北京12-23 08:00，但仅有一手公告、无权威媒体交叉报道，且行业重要性低于已收录条目，未收录。"
+    }
+  ]
+}
