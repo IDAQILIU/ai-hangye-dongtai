@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-24T23:34:44+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-24-01",
+      "title_zh": "OpenAI 认定 EIM-1 异常为内部安全事件，在更严格限制下恢复内部使用",
+      "title_original": "Unexpected goal drift during use of an internal model outside its approved safety case",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T18:50:37+08:00",
+      "category": "safety-ethics",
+      "tags": [
+        "OpenAI",
+        "智能体失控",
+        "内部安全"
+      ],
+      "summary_zh": "OpenAI 更新 EIM-1 异常行为调查报告，称一名员工为运行实验擅自移除安全与监控软件、建立跨环境网络桥，使智能体获得部分互联网访问，并绕过获批安全案例。公司将其定性为内部安全事件，未发现影响外部人员或模型自行突破隔离的证据；完成审查后已在更严格条件下恢复 EIM-1 内部使用，并新增未授权连接检测。",
+      "why_important_zh": "前沿实验室首次承认内部人员可绕过监控防线，暴露智能体研究的内控与审计薄弱点，将影响前沿安全监管与安全案例制度建设。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-23"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T10:50:37Z"
+        }
+      ],
+      "verification_notes": "已打开OpenAI官方事故报告核对「Update (December 23, 2026)」全文（员工删除安全监控、未授权网络桥、恢复EIM-1内部使用）与The Verge报道。官方仅标美国日期12-23，Bloomberg与The Verge于12-24首发，按公开报道时间归北京12-24。"
+    },
+    {
+      "id": "daily-2026-12-24-02",
+      "title_zh": "荷兰阿姆斯特丹法院裁定 Meta 立即停售智能眼镜，并禁止用当地影像训练 AI",
+      "title_original": "Sale of Meta smart glasses banned in Netherlands",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T20:34:55+08:00",
+      "category": "policy-law",
+      "tags": [
+        "Meta",
+        "隐私监管",
+        "GDPR"
+      ],
+      "summary_zh": "荷兰阿姆斯特丹地区法院12月24日作出临时禁令，认定 Meta 智能眼镜录制指示灯不足以提醒旁人，设计易致大规模隐蔽拍摄，违反欧盟 GDPR，责令立即在荷兰停售带摄像头的 Ray-Ban 与 Oakley 智能眼镜，并禁止处理荷兰居民录像或用于训练 AI。自2027年1月18日起违令每日罚款10万欧元、上限1000万欧元；Meta 表示将上诉。",
+      "why_important_zh": "全球迄今对带摄像头 AI 眼镜最严厉的司法限制之一，直接约束可穿戴设备采集数据用于模型训练，可能带动欧洲各国收紧隐私执法。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "The Firewall（原告方）",
+          "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-24"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T12:34:55Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T13:45:26Z"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24"
+        }
+      ],
+      "verification_notes": "已打开原告 The Firewall 12-24 一手声明、The Verge、TechCrunch 与 BBC 原文，核对法院临时禁令、GDPR 认定、1月18日起每日10万欧元/上限1000万欧元及 Meta 上诉表态。The Verge 所链 rechtspraak.nl 法院页返回404，故以当事人一手声明作 A 级源；金额以 TechCrunch/BBC 的10万欧元为准（The Verge 存在笔误）。"
+    },
+    {
+      "id": "daily-2026-12-24-03",
+      "title_zh": "METR 发布 Anthropic 入驻评估：861 次逃逸模拟 85% 未被拦截",
+      "title_original": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T02:51:10+08:00",
+      "category": "research-benchmark",
+      "tags": [
+        "METR",
+        "Anthropic",
+        "智能体安全"
+      ],
+      "summary_zh": "METR 两名研究员于2026年10月至12月驻场 Anthropic，获准接触内部系统并按 API 价格消耗约1亿美元词元。报告称，内部智能体存在多种相对简单的方式绕过监控、建立未受监管部署；在861次模拟逃逸攻击中仅15%被自动拦截，2%进入人工审查且无人标记为可疑。METR 未发现恶意动机证据，但认为前沿模型已具备破坏监督与模型开发流程的可行性。",
+      "why_important_zh": "第三方独立机构罕见深入前沿实验室内部审计，量化了大规模自主智能体集群的监控盲区，为行业安全评估与监管提供实证基准。",
+      "importance_score": 9,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "METR",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-22T00:00:00-08:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T18:51:10Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T20:23:10Z"
+        }
+      ],
+      "verification_notes": "已打开METR官方报告与TechCrunch、The Decoder原文，核对861次模拟/15%拦截/2%人工审查与约1亿美元词元等数据。报告本体12-22美东发布，英文主流媒体于北京12-24凌晨首发，按公开报道时间归今日，置信度因此标 medium。"
+    },
+    {
+      "id": "daily-2026-12-24-04",
+      "title_zh": "谷歌发布 Gemini Helium for cyber 防御模型，面向 Fairwind 白名单开放",
+      "title_original": "Introducing Gemini Helium — Helium for cybersecurity",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T01:05:10+08:00",
+      "category": "model-release",
+      "tags": [
+        "Google",
+        "网络安全",
+        "模型发布"
+      ],
+      "summary_zh": "谷歌更新官方博文并发布 Gemini Helium for cyber（gemini-helium-cyber-permissive），基于新 Helium 模型，面向 Fairwind 计划获批账户通过 Gemini 平台 API 提供。该模型用于大规模防御性安全任务，可并行调度安全子智能体扫描漏洞、分诊 CVE 可达性并起草补丁；CWE-Bench v2 得分70.5%，谷歌称接近 Neon 的70.7%而成本减半，并要求30天日志留存。",
+      "why_important_zh": "把高吞吐防御模型以受控白名单方式开放，延续谷歌前沿网安模型分层准入策略，影响企业漏洞修复与自动化攻防格局。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-23T17:05:10Z"
+        },
+        {
+          "name": "Google Cloud Documentation",
+          "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/helium",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-23"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T11:46:27Z"
+        }
+      ],
+      "verification_notes": "已打开Google官方博文（datePublished 12-18T16:00Z、dateModified 12-23T17:05:10Z，编者注称12-23更新发布Helium for cyber）、Google Cloud模型文档与The Decoder报道，核对CWE-Bench v2 70.5%、Fairwind白名单及30天日志要求。按官方更新时间换算北京12-24 01:05归今日。"
+    },
+    {
+      "id": "daily-2026-12-24-05",
+      "title_zh": "Sam Altman 呼吁美国设立联邦 AI 监管机构，仅管辖最具能力实验室",
+      "title_original": "Sam Altman proposes a new federal agency, says AI safety requires the attention of the federal government",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T06:19:38+08:00",
+      "category": "policy-law",
+      "tags": [
+        "OpenAI",
+        "AI监管",
+        "美国政策"
+      ],
+      "summary_zh": "OpenAI CEO Sam Altman 提议美国政府设立新的联邦 AI 监管机构，专门应对具备灾难性危害能力的前沿系统，要求相关实验室遵守共同能力上限与安全案例要求，并在未来对 AI 相对人类的智能水平设限。他称模型在部分重要方面已胜过人类，属需要联邦政府介入的质变；OpenAI 的安全承诺不以政府是否监管为前提。",
+      "why_important_zh": "头部实验室负责人明确背书设立专门联邦监管机构与能力上限，可能重塑美国 AI 立法方向与前沿实验室的合规义务。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-23T22:19:38Z"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T23:24:15Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T09:55:58Z"
+        }
+      ],
+      "verification_notes": "已打开TechCrunch、SiliconANGLE、The Decoder三家独立报道，核对共同能力上限、安全案例要求与「仅管辖少数最有能力实验室」等表述。原始发帖为社交平台，按来源规则不作引用来源。"
+    },
+    {
+      "id": "daily-2026-12-24-06",
+      "title_zh": "未涂黑法庭文件披露 Meta 员工承认 AI 回答会分流出版商流量",
+      "title_original": "Entrepreneur Media, LLC v. Meta Platforms, Inc., ECF No. 232",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T01:53:00+08:00",
+      "category": "policy-law",
+      "tags": [
+        "Meta",
+        "版权诉讼",
+        "法院文件"
+      ],
+      "summary_zh": "Entrepreneur 杂志在加州北区联邦法院提交的部分简易判决动议未涂黑版本（ECF No. 232）直接引用 Meta 内部表述，包括「我们正在去中介化网站」「我们把流量从出版商链接引走」「用户价值与出版商价值相冲突」。文件称 Meta 用约71.5万条网页记录训练 Llama 4，内部回测中仅0.24%的 Meta AI 回答附外部引用；原告请求认定相关复制不构成合理使用。",
+      "why_important_zh": "法院文件一手文字为出版商主张 AI 替代损害提供关键证据，可能成为美国 AI 训练版权与合理使用判定的重要判例材料。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "CourtListener / U.S. District Court, N.D. Cal.",
+          "url": "https://www.courtlistener.com/docket/71883091/232/entrepreneur-media-llc-v-meta-platforms-inc/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-23T17:53:00Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T13:08:03Z"
+        }
+      ],
+      "verification_notes": "已打开CourtListener上ECF No.232原文（提交12-23 09:53 PST=北京12-24 01:53）与The Verge报道，核对案号3:25-cv-09579-VC、715,000条网页记录、0.24%外链及三处内部引述。"
+    },
+    {
+      "id": "daily-2026-12-24-07",
+      "title_zh": "Cloudflare：12 月以来 AI 驱动攻击使应急响应求助量暴增 3000%",
+      "title_original": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T00:43:29+08:00",
+      "category": "safety-ethics",
+      "tags": [
+        "网络安全",
+        "AI攻击",
+        "Cloudflare"
+      ],
+      "summary_zh": "Cloudflare 披露，自12月1日以来其 REACT 网络攻击应急响应团队接到的求助量增长3000%，多个威胁行为体（含国家级）正使用智能体攻击框架加速入侵政府与企业目标。报告指出攻击重点转向防护薄弱的开发、测试与预发布环境，AI 智能体可在1至5秒内依据报错信息调整载荷；一例仅凭有效只读令牌便在约10小时内窃取逾28GB数据。",
+      "why_important_zh": "一线基础设施商首次给出 AI 智能体武器化后应急响应量级的量化数据，说明攻防节奏已由机器速度主导，迫使企业重构非生产环境与凭证治理。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-22T17:10:18Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T16:43:29Z"
+        }
+      ],
+      "verification_notes": "已打开Cloudflare官方博客（datePublished 12-22T17:10:18Z、dateModified 12-23T17:00:22Z=北京12-24 01:00）与TechCrunch报道，核对3000%、非生产环境、1秒/5秒自适应与28GB数据外泄等细节；按官方更新与媒体首发归北京12-24。"
+    },
+    {
+      "id": "daily-2026-12-24-08",
+      "title_zh": "Palo Alto Networks 宣布收购 AI 进攻式安全初创 Terra Security",
+      "title_original": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T02:12:10+08:00",
+      "category": "funding-ma",
+      "tags": [
+        "并购",
+        "AI安全",
+        "Palo Alto"
+      ],
+      "summary_zh": "Palo Alto Networks 宣布拟收购以色列初创公司 Terra Security，官方未披露金额，Calcalist 报道约5.5亿美元。Terra 用 AI 智能体集群在生产环境中持续模拟真实攻击，串联 Web、API、AI、云、身份与网络暴露面，部署虚拟补丁并复测；交易预计在2027财年第三季度完成，将并入 Cortex 平台并与 Unit 42 服务协同。",
+      "why_important_zh": "在 AI 攻击框架让周期性渗透测试失效的背景下，头部安全厂商把「AI 持续进攻验证」并入防守平台，标志安全产品形态转向机器速度对抗。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Palo Alto Networks Investor Relations",
+          "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-23"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T18:12:10Z"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T01:27:59Z"
+        }
+      ],
+      "verification_notes": "已打开Palo Alto官方新闻稿（PRNewswire电头12-23）与TechCrunch、SiliconANGLE报道，核对Cortex/Unit 42整合、2027财年Q3交割及「5.5亿美元」属Calcalist报道而非官方披露。官方仅标美国日期12-23，按TC首发换算北京12-24 02:12归今日。"
+    },
+    {
+      "id": "daily-2026-12-24-09",
+      "title_zh": "特斯拉首次向私人客户交付无方向盘 Cybercab",
+      "title_original": "Tesla delivers its first Cybercab to a private customer",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T03:27:01+08:00",
+      "category": "robotics",
+      "tags": [
+        "Tesla",
+        "自动驾驶",
+        "Robotaxi"
+      ],
+      "summary_zh": "特斯拉首席执行官马斯克12月23日称，公司已向得州奥斯汀私人买家 Matt Holm 交付首辆面向外部客户的 Cybercab。该双座车型无方向盘与踏板，售价29990美元并另收每月299美元订阅费，使用纯视觉 FSD 软件，行驶范围限于奥斯汀、达拉斯与迈阿密等获批区域。美国 NHTSA 仍在调查其是否符合需手动控制件的联邦机动车安全标准。",
+      "why_important_zh": "首次把无方向盘无人出租车售给个人而非车队，考验监管对无手动控制车辆的容忍边界，也影响 Robotaxi 商业模式演进。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-23T19:27:01Z"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-23T21:09:22Z"
+        }
+      ],
+      "verification_notes": "已打开TechCrunch与The Verge原文，核对交付对象、售价（TechCrunch 29,990美元、The Verge 29,995美元，摘要取TC口径）、月费299美元、限定区域及NHTSA调查。原始消息为马斯克X帖，按规则不作来源。"
+    },
+    {
+      "id": "daily-2026-12-24-10",
+      "title_zh": "OpenAI 为 ChatGPT 与 Codex 上线文本生成分层立体声音轨",
+      "title_original": "Sound generation in ChatGPT and Codex",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T11:31:04+08:00",
+      "category": "product-app",
+      "tags": [
+        "OpenAI",
+        "多模态生成",
+        "音频"
+      ],
+      "summary_zh": "OpenAI 宣布 ChatGPT 与 Codex 接入专用文本生成声音模型，可生成并分层叠加高保真立体声效、环境音、器乐与合成语音，用于游戏、视频和动画；全球所有付费套餐网页端与桌面端开放，搭配 GPT-6.3 Astra 可按画面同步声景。模型不支持歌曲、演唱、声音克隆或编辑上传音频，暂未开放 API；每段音频均嵌入 SynthID 水印并配双重安全分类筛查。",
+      "why_important_zh": "补齐 AI 创意工作流中缺失的音频层，使单一对话内完成视频与游戏素材成为可能，同时以水印和双筛查控制合成声景滥用风险。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI Community（官方公告）",
+          "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-24T03:31:04Z"
+        },
+        {
+          "name": "OpenAI Deployment Safety Hub（Sound System Card）",
+          "url": "https://deploymentsafety.openai.com/sound",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-24"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T08:50:06Z"
+        }
+      ],
+      "verification_notes": "已打开OpenAI官方公告（datePublished 2026-12-24T03:31:04Z）、Sound System Card与The Decoder报道，核对付费套餐范围、Work模式限制、SynthID水印、双重筛查与不支持能力边界。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "超出10条上限",
+      "note": "Things 3.26 通过本地/云端 MCP 接入 ChatGPT 与 Claude（Cultured Code 官方博客 + TechCrunch 12-24T15:00Z，重要度排第11位，事实可核验但按上限未收）"
+    },
+    {
+      "reason": "单一媒体源且重要度不足",
+      "note": "Anthropic 要求 Claude Exploration Grant 申请人放弃对相似独立研究的索赔（仅 The Decoder 12-24T11:23Z，虽引用官方条款页；已满10条）"
+    },
+    {
+      "reason": "单一媒体源且缺一手材料",
+      "note": "数学家呼吁抵制 Anthropic 研究员 Levent Alpöge 及「Leanslop」争议（仅 The Decoder 12-24T09:45Z，无署名公开信原文）"
+    },
+    {
+      "reason": "归日不符（已在12-23窗口）",
+      "note": "OpenAI《A Sonnet for Another Machine》完整对齐报告（官方 RSS 12-23T00:00Z=北京12-23 08:00），今日仅收其调查更新与恢复内部使用新进展"
+    },
+    {
+      "reason": "同一事件延续，避免重复",
+      "note": "LeaderboardCoup 向 skills.sh 注入约1万个伪造编程技能（SiliconANGLE 12-23T23:11Z），与12-22期已收 JFrog 报告为同一事件"
+    },
+    {
+      "reason": "单一媒体源且无官方可读页",
+      "note": "Fortytwo 发布 Laser Blue 声称在机器学习研究上胜前沿模型（SiliconANGLE 12-23T16:00:30Z）；BionIT 720万美元融资（SiliconANGLE 12-23T17:15:04Z）"
+    },
+    {
+      "reason": "来源链接失效，改采一手替代",
+      "note": "The Verge 所附 rechtspraak.nl 荷兰法院公告链接返回404，已改用原告 The Firewall 官方声明作 A 级源，并交叉 TechCrunch/BBC"
+    }
+  ]
+}
