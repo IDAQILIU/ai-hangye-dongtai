@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-25T23:45:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-25-01",
+      "title_zh": "特朗普称将签署《出口管制现代化法案》，不会否决芯片出口管制",
+      "title_original": "Trump tells NBC News he won't veto chip export controls bill",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T07:42:30+08:00",
+      "category": "policy-law",
+      "tags": ["出口管制", "芯片", "美国政策"],
+      "summary_zh": "美国总统特朗普接受NBC电话采访时表示，尽管认为国会一致通过的《出口管制现代化法案》可能引发很多问题，但不会否决，将在法案送达后尽快签署。法案拟将先进芯片及部分制造设备出口限制入法，并要求境外云服务商获取英伟达显卡须经美方批准。中国外交部25日回应称，若美方推动法案落地必将坚决反制。",
+      "why_important_zh": "结束市场对法案能否生效的悬念，将先进算力出口与云端远程访问管制升格为成文法，直接影响全球GPU供应链、云服务商及中美科技贸易走向。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-24"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T23:42:30+00:00"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T18:39:51+00:00"
+        }
+      ],
+      "verification_notes": "已打开NBC页面核对标题与「despite his misgivings, he will sign sweeping new export controls into law」；SiliconANGLE datePublished=2026-12-24T23:42:30Z（北京12-25 07:42），正文引特朗普原话「I think it's a bill that can cause lots of problems but I'm going to sign it」并说明法案331-0通过、境外云商显卡须获批；CNBC实时博客含「I'm not going to do a veto」。按北京时间12-25首发归今日。"
+    },
+    {
+      "id": "daily-2026-12-25-02",
+      "title_zh": "韩国关税厅：疑似 AI 协助攻击致约 86 万人出入境申报信息可能泄露",
+      "title_original": "Data of 860,000 people may have been exposed in AI-assisted hack of S. Korea customs declaration site",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T15:44:10+08:00",
+      "category": "safety-ethics",
+      "tags": ["AI攻击", "数据泄露", "韩国"],
+      "summary_zh": "韩国关税厅25日称，旅客出入境申报网站于12月22日发现异常访问并已阻断，约86万人的个人信息可能泄露，涉及约五年间收集的姓名、出生日期、护照号前三位及随行家属人数。关税厅已通过KakaoTalk向可能受影响者发送通知，国家安全室同步加强年末年初政府、军方及民营部门的网络安全戒备。",
+      "why_important_zh": "疑似AI协助攻击波及近百万旅客敏感身份数据，是继新加坡医疗集团事件后东亚地区又一起大规模AI辅助入侵，凸显公共服务门户的身份校验与凭据防护短板。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20261225002551320",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-25T16:44:10+09:00"
+        },
+        {
+          "name": "Reuters (via The Star)",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/25/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-of-about-860000-people",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-25T06:16:00+00:00"
+        }
+      ],
+      "verification_notes": "已打开韩联社原文核对标题、datePublished=2026-12-25T16:44:10+09:00（北京15:44）及「an estimated 860,000 people」「detected unusual access Tuesday」「names, dates of birth, the first three digits of passport numbers」；Reuters经The Star与AOL同源刊载，交叉核对数字一致。"
+    },
+    {
+      "id": "daily-2026-12-25-03",
+      "title_zh": "SOCRadar：AI 智能体冒充美空军上校，攻击或探测 51 家美国政府机构",
+      "title_original": "Exposed servers reveal how AI agents are going after the US government",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T02:55:23+08:00",
+      "category": "safety-ethics",
+      "tags": ["智能体攻击", "网络安全", "ARTEX"],
+      "summary_zh": "网络安全公司SOCRadar通过攻击者暴露在公网的5台服务器还原出5轮行动：基于开源ARTEX框架的自主AI智能体攻击或探测51家美国政府机构，在3家国防供应商系统执行代码，并以虚假军方身份（含冒充空军上校）自注册国防部DevSecOps平台、完成多因素认证并获取访问令牌，另从一家枪械制造商窃取12GB数据。",
+      "why_important_zh": "首次以完整任务记录证实自主智能体可在极少人工介入下规模化实施侦察、漏洞利用与身份伪造，且现有安全框架无法验证「授权渗透测试」是否真实获准，对政府与军工身份认证体系构成新挑战。",
+      "importance_score": 9,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T18:55:23+00:00"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T22:54:33+00:00"
+        }
+      ],
+      "verification_notes": "已打开CyberScoop（datePublished=2026-12-24T18:55:23Z=北京12-25 02:55）与SiliconANGLE（12-24T22:54:33Z=北京12-25 06:54）核对51家机构、3家国防供应商、伪装空军上校、12GB数据等细节。SOCRadar原始研究为美国时间12-23（北京12-24），属事件本体稍早但权威媒体于北京12-25凌晨首发，按既有归日判例收录并降置信度为medium。"
+    },
+    {
+      "id": "daily-2026-12-25-04",
+      "title_zh": "教皇利奥十四世圣诞讲道警告 AI 风险，呼吁以人的尊严为发展准绳",
+      "title_original": "Pope Leo sounds alarm about AI in Christmas sermon",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T17:43:00+08:00",
+      "category": "safety-ethics",
+      "tags": ["AI伦理", "教皇", "技术治理"],
+      "summary_zh": "教皇利奥十四世25日在梵蒂冈圣彼得大教堂主持圣诞弥撒时再次警告人工智能风险，称AI与技术进步带来的挑战「日益复杂且紧迫」，批评将人的生命屈从于经济利益与权力追逐的倾向，强调技术进步只有以人为发展准则才算真正进步。他在随后「Urbi et Orbi」祝福中呼吁世界对技术风险与战争苦难「觉醒」。",
+      "why_important_zh": "教皇自就任以来持续将AI治理置于教廷核心议题，今年5月首份通谕《Magnifica Humanitas》主张国际协作「解除AI武装」；圣诞讲道使AI伦理议题进入全球公共舆论场，影响天主教群体与欧美政策辩论。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Reuters (via The Star)",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/25/pope-leo-sounds-alarm-about-ai-in-christmas-sermon",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-25T09:43:00+00:00"
+        },
+        {
+          "name": "CNN",
+          "url": "https://us.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-25T11:18:12+00:00"
+        }
+      ],
+      "verification_notes": "已打开Reuters经The Star刊载稿（datePublished=2026-12-25T09:43Z=北京17:43）与CNN原文（11:18:12Z=北京19:18），两家独立采编均核对到「As the challenges posed by artificial intelligence ... become increasingly complex and urgent」与「subjugate human life to economic interests and the pursuit of power」原话；事件本体为梵蒂冈当地12-25上午，归北京时间12-25。"
+    },
+    {
+      "id": "daily-2026-12-25-05",
+      "title_zh": "东京昭岛 8 名居民起诉 GLP，要求停建含 8 座数据中心的项目",
+      "title_original": "Japan residents sue GLP to halt data centre project, first suit against developer",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T18:15:00+08:00",
+      "category": "policy-law",
+      "tags": ["数据中心", "日本", "环境诉讼"],
+      "summary_zh": "东京昭岛8名居民25日向东京地方法院起诉开发商GLP Japan及4家项目特殊目的公司，要求禁令停止在58.8公顷前高尔夫球场建设3座物流中心与8座数据中心。原告律师称这是日本首起直接针对数据中心开发商的诉讼，并援引GLP预测：数据中心年耗电约363亿千瓦时、相当于全市用电6倍，年碳排约178万吨。",
+      "why_important_zh": "日本正倚重AI相关投资拉动增长且分区管制较宽松，此案是居民首次直接把数据中心开发商告上法庭；叠加日本政府计划2027年年中前出台社区共存指引，可能成为亚洲AI算力扩张与社区环境权益冲突的标杆判例。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Reuters (via The Star)",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/25/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-25T10:15:00+00:00"
+        }
+      ],
+      "verification_notes": "已打开路透经The Star全文（datePublished=2026-12-25T10:15Z=北京18:15），核对8名原告、58.8公顷、3座物流中心+8座数据中心、363亿千瓦时与178万吨碳排等数字；Straits Times、Moneycontrol均为路透同稿转载，按「同一事件多家转载只算1条」仅列路透单一来源，故置信度medium。"
+    },
+    {
+      "id": "daily-2026-12-25-06",
+      "title_zh": "Rabbit R1 获 OS3「rebirth」重构更新，转型多设备语音智能体遥控器",
+      "title_original": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T02:00:00+08:00",
+      "category": "product-app",
+      "tags": ["AI硬件", "智能体", "Rabbit"],
+      "summary_zh": "Rabbit 为老款硬件 R1 推送「r1 rebirth」软件更新，将其重建在全新 rabbit OS3 之上，定位从独立AI设备转为跨设备智能体语音遥控入口，单个账号最多可接入20台设备，并支持自带密钥与本地/云端模型切换。官方支持文档说明 OS3 与 r1 rebirth 的关系及 BYOK 机制。",
+      "why_important_zh": "曾被视为「AI硬件泡沫」代表的 R1 通过纯软件重构寻找第二生命，反映AI专用硬件向「多设备智能体控制层」转型的产品思路，对存量硬件复活与Agent入口竞争有参考价值。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Rabbit 官方",
+          "url": "https://m.rabbit.tech/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-24"
+        },
+        {
+          "name": "Rabbit 官方支持文档",
+          "url": "https://rabbit.tech/support/article/rabbitos-3",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-24"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-24T18:00:00+00:00"
+        }
+      ],
+      "verification_notes": "已打开The Verge（datePublished=2026-12-24T18:00Z=北京12-25 02:00）核对「up to 20 devices per account」「R1 then becomes a remote voice interface」；Rabbit官网标题「rabbit r1 | introducing r1 rebirth, for rabbit OS3」及官方支持页说明OS3、BYOK与本地/云端模型，构成官方+权威媒体双源。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "归日不符（已在12-24窗口）",
+      "note": "纽约州签署《Responsible Data Center Development Act》：州长官网标注 December 24, 2026 | 9:13 AM EST（北京12-24 22:13），12-25中文报道为迟报"
+    },
+    {
+      "reason": "归日不符（同一事件首发于12-24）",
+      "note": "字节跳动前AI负责人吴永辉离职并返硅谷：每日经济新闻、澎湃新闻12-24已首发多信源确认；SCMP 12-25 18:07报道「已离职、已在美国」属同一事件跟进"
+    },
+    {
+      "reason": "归日不符（原始发布早于窗口）",
+      "note": "MiniMax 联合四家国产EDA企业用前沿模型设计M4芯片：官方博客12-22，SiliconANGLE 12-25T02:35Z为迟报"
+    },
+    {
+      "reason": "归日不符（原始声明早于窗口）",
+      "note": "WavPub 封禁 Anthropic 爬虫：平台声明12-22，SCMP 12-24 18:40 HK，SiliconANGLE 12-25T01:47Z为迟报"
+    },
+    {
+      "reason": "归日不符（已在12-24窗口）",
+      "note": "SK海力士出资100亿美元设立AI/半导体投资基金：Reuters/Yonhap均于首尔时间12-24发布"
+    },
+    {
+      "reason": "归日不符（已在12-24窗口）",
+      "note": "高盛收购Tmap Mobility 81.5%股权：Yonhap 12-24 17:12 KST（北京16:12）"
+    },
+    {
+      "reason": "归日不符（官方文档首发早于窗口）",
+      "note": "OpenAI 帮助中心说明ChatGPT Search排名与个性化因素：Search Engine Roundtable已于北京12-24 20:51报道并称文档「posted last night」，The Decoder 12-25T14:32Z属迟报"
+    },
+    {
+      "reason": "归日不符（法案提交时间早于窗口）",
+      "note": "得州参议院第594号法案将AI定义为产品、禁止结婚与任职：法案12-18提交，SiliconANGLE 12-24T23:22Z（北京12-25 07:22）为迟报"
+    },
+    {
+      "reason": "原始发布早于窗口且缺可读一手原文",
+      "note": "Google DeepMind MultiVerse 基准：论文11-27、GitHub 12-22更新，The Decoder 12-25T08:00Z为Plus付费墙迟报"
+    },
+    {
+      "reason": "原始论文早于窗口",
+      "note": "Omni-CoWork 基准：arXiv 2612.33997 提交于12-21 04:30Z，The Decoder 12-25T10:15Z为Plus付费墙迟报"
+    },
+    {
+      "reason": "未找到官方一手页或第二权威源",
+      "note": "Slashy Labs Prose 与 EcoGPT EcoHuman-1/EcoSlop-9B：仅 The Decoder 12-25T09:20Z 单源报道，检索无官方发布页或第二B级独立来源"
+    },
+    {
+      "reason": "与12-24期重复",
+      "note": "荷兰法院裁定Meta立即停售AI智能眼镜：The Decoder 12-25T14:43Z、The Star 12-25 12:00为同案后续，12-24期已收"
+    },
+    {
+      "reason": "与12-24期重复",
+      "note": "OpenAI EIM-1恢复内部使用、METR评估Anthropic、Gemini Helium for cyber、Altman呼吁联邦AI监管机构：12-25多家媒体转载，均已收入12-24期"
+    },
+    {
+      "reason": "来源不合规",
+      "note": "赛迪网、钛媒体、OPC中国、AI Planet、微信公众号、X平台榜单截图等聚合/社交内容一律不作为来源"
+    },
+    {
+      "reason": "其他候选未达核验或重要度门槛",
+      "note": "包括新加坡NHG Health疑似AI攻击（路透12-24 17:01）、Anthropic东亚收书超850吨（无合格英文一手原文）、纽约州总检察长联名信（官网日期为2026-09-24）等"
+    }
+  ]
+}
