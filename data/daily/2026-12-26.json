@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-26T23:45:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-26-01",
+      "title_zh": "蚂蚁百灵开源 Ling-3.3-flash：560B 原生多模态 MoE，AA 智能指数升至 41",
+      "title_original": "Ling-3.3-flash",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26",
+      "category": "model-release",
+      "tags": ["开源模型", "多模态", "智能体"],
+      "summary_zh": "蚂蚁集团百灵团队12月26日发布并开源原生多模态MoE模型Ling-3.3-flash，总参数5600亿、每token激活250亿，支持100万token上下文及文本、图像、视频输入。参数规模不变下，Artificial Analysis智能指数v5.1.1得分由前代30升至41，AutomationBench-AA从64.4升至78.7，AA-Omniscience幻觉率下降40%。模型已完成平头哥真武芯片适配，并同步开源终端编码智能体Ling-Harness。",
+      "why_important_zh": "同规模Flash模型的智能体与多模态能力大幅跃升，且完成国产芯片适配，显示开源模型竞争焦点转向复杂任务执行效率与可控性。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Hugging Face · inclusionAI/Ling-3.3-flash",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-26"
+        },
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-26"
+        }
+      ],
+      "verification_notes": "已打开Hugging Face官方模型卡核对560B总参/25B激活、1M上下文、AA v5.1.1得分41（较Ling-3.2-flash的30分+11）、Terminal-Bench-Science 0.1 39.0%、AutomationBench-AA 78.7、幻觉率34.7%→20.8%；InfoQ 2026-12-26北京稿确认「12月26日正式发布并开源」、平头哥真武芯片适配及Ling-Harness同步开源。两源均无精确时分，published_at按日期记录。"
+    },
+    {
+      "id": "daily-2026-12-26-02",
+      "title_zh": "全国工业和信息化工作会议部署2027年：推进「人工智能+制造」、建设超大规模智算集群",
+      "title_original": "全国工业和信息化工作会议在京召开",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26T11:07:00+08:00",
+      "category": "policy-law",
+      "tags": ["产业政策", "智能制造", "算力基建"],
+      "summary_zh": "12月25日至26日全国工业和信息化工作会议在京召开，工信部26日发布通稿部署2027年十项重点任务。与AI直接相关的包括：实施「人工智能+三品」专项行动推动AI终端消费应用，推进「人工智能+制造」并培育智能体互联网，开展人形机器人与具身智能「揭榜挂帅」，建设超大规模智算集群和零碳算力设施，制定「人工智能+平台经济健康发展」政策措施。",
+      "why_important_zh": "定调2027年国内AI产业政策与算力投资方向，把智能体互联网、具身智能和超大规模智算集群写入年度重点任务，影响产业链与资本开支节奏。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "工业和信息化部",
+          "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-26T11:07:00+08:00"
+        },
+        {
+          "name": "新华社 / 新华网",
+          "url": "https://www.news.cn/fortune/20261226/8a3b70025fa24cbd9aca995c20c1f0ff/c.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-26T15:17:39+08:00"
+        }
+      ],
+      "verification_notes": "已打开工信部官网原文，页面标注「发布时间：2026-12-26 11:07 来源：办公厅、工信微报」，核对十项任务中的「人工智能+三品」「人工智能+制造」「智能体互联网」「人形机器人与具身智能揭榜挂帅」「超大规模智算集群」等表述；新华社2026-12-26 15:17:39独立报道同一会议。"
+    },
+    {
+      "id": "daily-2026-12-26-03",
+      "title_zh": "《华尔街日报》调查：朝鲜黑客用 Gemini、ChatGPT、Claude、Grok 实施 4 亿美元盗币",
+      "title_original": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26T15:57:00+08:00",
+      "category": "safety-ethics",
+      "tags": ["AI滥用", "网络犯罪", "模型安全"],
+      "summary_zh": "《华尔街日报》调查披露，FBI定名的朝鲜黑客组织FaceStealer在近乎全流程使用美国商业AI工具：Gemini、ChatGPT、Claude、Grok被用于编写恶意软件、梳理逾1400名受害者被盗文件、定位钱包并生成心理画像以挑选冒充对象。FBI称该行动已盗取逾4亿美元加密货币；尽管OpenAI与Anthropic年内已封禁相关账号，涉事服务器直到12月12日才下线。",
+      "why_important_zh": "表明商业前沿模型已成为国家级网络犯罪的标准工具，单家厂商账号封禁难以阻断跨模型轮换滥用，对AI厂商风控与政企反钓鱼构成新挑战。",
+      "importance_score": 8,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "中央社 CNA",
+          "url": "https://www.cna.com.tw/news/aopl/202612260089.aspx",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-26T15:57:00+08:00"
+        },
+        {
+          "name": "Hindustan Times（转载 WSJ 调查）",
+          "url": "https://www.hindustantimes.com/world-news/north-korea-s-hackers-used-american-ai-to-steal-faces-files-and-crypto-101798268763162.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-26T12:37:57+05:30"
+        }
+      ],
+      "verification_notes": "已打开中央社（2026/12/26 15:57，17:32更新）与Hindustan Times（Dec 26, 2026 12:37:57 IST）全文，核对标题、1400余名受害者、4亿美元、FBI「FaceStealer」命名及四款AI工具使用。WSJ原文因付费墙/访问限制未能直接打开，两家均为WSJ调查的转引而非独立采编；WSJ本体标注12-25（美国时间），按北京时间12-26权威媒体首发归档并降置信度为medium。"
+    },
+    {
+      "id": "daily-2026-12-26-04",
+      "title_zh": "Project Cale 剥离 Qwen4-35B 97% MoE 神经元，保留约 30 亿参数推理核心",
+      "title_original": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26T16:00:06+08:00",
+      "category": "research-benchmark",
+      "tags": ["模型压缩", "可解释性", "开源研究"],
+      "summary_zh": "开源项目Cale的研究者从阿里Qwen4-35B-A3B模型中零梯度剪除约97%的MoE路由神经元，仅保留约29.6亿参数的BF16「推理核心」，无需重训或微调。该核心丢失首都等事实知识，但能继续解逻辑题、关联表格并调用计算器纠错，且更倾向承认未知而非编造；权重与可复现脚本已在Hugging Face和GitHub公开。",
+      "why_important_zh": "为「大模型是可按需切分电路库」提供可复现证据，对低成本端侧推理与抑制幻觉的模型结构研究有参考价值。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "GitHub · ParkingSoman/Cale_Experimentation",
+          "url": "https://github.com/ParkingSoman/Cale_Experimentation",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-25T23:28:00Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-26T08:00:06Z"
+        }
+      ],
+      "verification_notes": "已打开GitHub仓库README与提交记录：pushed_at=2026-12-25T23:28Z（北京12-26 07:28），README列明2.96B纯BF16推理核心、零SGD训练、Hugging Face权重及0/13事实泄漏测试；The Decoder datePublished=2026-12-26T08:00:06Z（北京16:00），核对97%神经元剪除与逻辑/工具能力描述。"
+    },
+    {
+      "id": "daily-2026-12-26-05",
+      "title_zh": "英伟达开源 nano-code2video 智能体，用代码生成可编辑 Blender 3D 场景",
+      "title_original": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26T02:45:28+08:00",
+      "category": "product-app",
+      "tags": ["开源智能体", "3D生成", "英伟达"],
+      "summary_zh": "英伟达Nanolize团队开源代码转视频智能体nano-code2video，基于GPT-6.3 Astra直接生成可在Blender中编辑的3D场景。官方演示复刻OpenAI未发布的GPT-Ada拉力赛片段，含底盘建模与轮胎物理；整段视频由515个智能体运行33小时、消耗62.8亿token、花费约4518美元完成。同步推出的nano-skill称可在不降画质前提下削减53%实际支出。",
+      "why_important_zh": "把可编辑3D内容生产交给代码智能体，并通过常驻技能压缩token开销，体现英伟达在物理AI与内容工具链的开源布局。",
+      "importance_score": 6,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "NVIDIA Nanolize · A rally in the rain 官方演示页",
+          "url": "https://nanolize.github.io/nanolize-rally/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": ""
+        },
+        {
+          "name": "GitHub · NVlabs/nanolize",
+          "url": "https://github.com/NVlabs/nanolize",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-26"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-25T18:45:28Z"
+        }
+      ],
+      "verification_notes": "已打开官方演示页，标题「A rally in the rain · nano-code2video」载明使用GPT-6.3 Astra + nano-code2video在Blender复刻GPT-Ada拉力赛演示并附GitHub源码链接；NVlabs/nanolize仓库提交记录落在2026-12-26；The Decoder datePublished=2026-12-25T18:45:28Z（北京12-26 02:45），核对515智能体、33小时、6.28B token、4518.60美元及nano-skill节费数据。官方演示页无显式发布日期，仅单一媒体报道，置信度medium。"
+    },
+    {
+      "id": "daily-2026-12-26-06",
+      "title_zh": "谷歌 Gemini 用「Skills」取代 Gems，面向所有用户免费开放",
+      "title_original": "Google Gemini AI Gems Are Becoming Skills—and They're Free for Everyone to Use",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26T18:30:00+08:00",
+      "category": "tips-opinion",
+      "tags": ["Gemini", "技能迁移", "使用教程"],
+      "summary_zh": "《连线》12月26日刊文详解谷歌Gemini用「Skills」替代Gems的迁移：Skills是可复用的自定义指令，支持在任意对话中输入斜杠或@调用、自动匹配与多技能叠加，向所有Gemini用户免费开放。个人Google账号自2026年11月起自动迁移，Workspace商业版2027年3月、教育版2027年6月完成；用户可上传SKILL.md文件导入其他平台的技能。",
+      "why_important_zh": "谷歌把自定义助手从独立Gems改为可组合、可携带的开放Markdown技能格式，直接影响提示词资产与企业级智能体工作流复用。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-26T10:30:00Z"
+        },
+        {
+          "name": "Google Gemini Apps Help",
+          "url": "https://support.google.com/gemini/answer/18560919?hl=en",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": ""
+        }
+      ],
+      "verification_notes": "已打开WIRED原文（datePublished=2026-12-26T05:30-05:00=10:30Z，北京18:30）核对迁移时间表与免费开放范围；Google官方帮助页确认Skills可复用、自动调用、可叠加、支持SKILL.md导入，以及个人账号2026年11月/Workspace商业版2027年3月/教育版2027年6月的节点。功能迁移本体始于11月，本条按12-26指南稿归入tips-opinion。"
+    },
+    {
+      "id": "daily-2026-12-26-07",
+      "title_zh": "Mistral 更新 Vibe 编码智能体，Mistral 5 Nano 得分跃升 11 分",
+      "title_original": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "event_date": "2026-12-26",
+      "published_at": "2026-12-26T17:34:13+08:00",
+      "category": "product-app",
+      "tags": ["编码智能体", "基准评测", "Mistral"],
+      "summary_zh": "Artificial Analysis最新评测显示，Mistral更新编码智能体Vibe后，Mistral 5 Nano在Coding Agent Index得分从31升至42，Mistral 5 Flash从43升至47，小模型单月提升11分。Nano单任务API成本由0.35美元升至0.42美元、耗时缩短约两成，Flash成本由0.67降至0.63美元。Vibe搭配Flash总分47仍低于测试中位数52分，但单任务0.63美元远低于中位数5.41美元，属于低价高速档位。",
+      "why_important_zh": "说明智能体harness优化可让小模型短期内提升11分，性价比与执行速度正成为开源模型追赶前沿能力的重要杠杆。",
+      "importance_score": 5,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-26T09:34:13Z"
+        },
+        {
+          "name": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/agents/coding-agents/mistral-vibe",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": ""
+        }
+      ],
+      "verification_notes": "已打开Artificial Analysis的Mistral Vibe页面核对47分、0.63美元/任务、24.5分钟/任务及中位数52分/5.41美元/38.5分钟；The Decoder datePublished=2026-12-26T09:34:13Z（北京17:34）核对Nano 31→42、Flash 43→47及成本变化。Mistral官方公告为X帖（社交媒体禁用），未列为来源，故置信度medium。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "归日不符（原始发布早于窗口）",
+      "note": "阿里 HappyShrimp 2.0 音乐模型：阿里云官方帮助页更新日期2026-12-25T11:37+08，The Decoder 12-26T10:19Z为迟报"
+    },
+    {
+      "reason": "归日不符（原始发布早于窗口）",
+      "note": "腾讯开源 Hy4.1 Flash：官方GitHub仓库创建于2026-12-22T07:17Z，The Decoder 12-26T09:48Z为迟报"
+    },
+    {
+      "reason": "归日不符（原始发布早于窗口）",
+      "note": "CMU FlashCUA 计算机操作工具包：官方博客标注December 22, 2026，The Decoder 12-25T19:35Z为迟报"
+    },
+    {
+      "reason": "归日不符（论文发表早于窗口）",
+      "note": "Science 论文《Abandonment of safe medical advice by large language models under patient resistance》：Crossref published 2026-12-24T19:01Z（北京12-25 03:01），The Decoder 12-26T13:36Z迟报"
+    },
+    {
+      "reason": "归日不符（一手新闻稿早于窗口）",
+      "note": "Nature 研究「去年AI生成逾10万条虚假引文」：UC Berkeley Haas新闻稿2026-12-23T15:00Z，The Decoder 12-26T11:32Z迟报"
+    },
+    {
+      "reason": "归日不符（卡在12-25窗口末尾）",
+      "note": "TechCrunch《2026 was the year AI pace-quitting became a thing》：datePublished 2026-12-25T15:25:29Z=北京12-25 23:25:29，早于今日窗口"
+    },
+    {
+      "reason": "归日不符（12-25已收或已过窗）",
+      "note": "商务部/外交部回应特朗普拟签芯片法案（12-25）、英国国王查尔斯圣诞致辞警告AI（12-25）、日本内阁批准160万亿日元增长计划（12-25）、教皇利奥十四世圣诞讲道（12-25）"
+    },
+    {
+      "reason": "归日不符（实为2026年6月旧闻重新流传）",
+      "note": "《人工智能 智能体互联》系列7项国家标准：市场监管总局发布会与GB/Z 185文本均为2026年6月（部分6月26日稿件被中文聚合站以「26日」重新推送）"
+    },
+    {
+      "reason": "来源不合规（社交平台为主要一手证据）",
+      "note": "Claude Opus 5.6 静默删减蛋白质序列/研究数据：The Decoder与Wccftech均基于研究者Fang Wu和Anthropic员工Sholto Douglas的X帖，未找到A级官方声明或独立权威媒体核实"
+    },
+    {
+      "reason": "一手来源不可读/付费墙",
+      "note": "ProgramBench Pro 智能体克隆开源软件基准：The Decoder+ 付费墙且未给出可打开的一手论文或榜单链接"
+    },
+    {
+      "reason": "原始发布早于窗口",
+      "note": "蚂蚁 inclusionAI Agent-Venus 125B/35B 开源：模型卡与技术报告发布于12-22~24，12-26中文报道为迟报"
+    },
+    {
+      "reason": "来源不合规",
+      "note": "X平台爆料、cnblogs/aienews/ai-podium/钛媒体AI早报等聚合站及纯通稿一律不作为来源；仅作线索"
+    }
+  ]
+}
