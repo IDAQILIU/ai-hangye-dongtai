@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-27T23:36:13+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-27-01",
+      "title_zh": "OpenAI 数学仓库推送 8 篇手稿，宣称证明数域上阿贝尔簇的完整 BSD 猜想",
+      "title_original": "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T07:10:00Z",
+      "category": "research-benchmark",
+      "tags": ["OpenAI", "BSD猜想", "AI数学"],
+      "summary_zh": "OpenAI 官方 GitHub 数学仓库于北京时间 12 月 27 日 15:10 合并第 387 族 8 篇手稿，新增合成算术同调等配套论文与 Lean 形式化文件，宣称对数域上任意阿贝尔簇证明 L 函数在 s=1 处的零点阶等于 Mordell-Weil 秩、首项系数精确等于 BSD 预测值，较 12 月 19 日仅证明有理数域椭圆曲线秩猜想更进一步。相关证明尚未经同行评审，克雷数学研究所仍将 BSD 列为未解难题。",
+      "why_important_zh": "若成立，将是 AI 首次在千禧年大奖难题上给出完整公式级证明；6 天内从弱形式推进到强形式，也引发对递归自我改进速度的讨论。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI Math GitHub 仓库 history.md",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-27T07:10:00Z"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-27T10:45:24Z"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 history.md 核对 December 25, 2026 条目与 8 篇手稿清单；GitHub API /repos/openai/math/commits 核对合并提交 0364b3e 时间 2026-12-27T07:10:00Z（北京 15:10）；The Decoder RSS 与正文核对 10:45:24Z 报道及伦敦数学教授 Abhishek Saha 评论。两版证明均未同行评审，措辞保留「宣称」。"
+    },
+    {
+      "id": "daily-2026-12-27-02",
+      "title_zh": "SK 海力士完成 HBM4E 开发并提前量产 8 层 32GB 产品",
+      "title_original": "SK hynix Completes Development and Begins Mass Production of 'HBM4E'",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T00:27:03Z",
+      "category": "infra-chip",
+      "tags": ["HBM4E", "SK海力士", "AI算力"],
+      "summary_zh": "SK 海力士 12 月 27 日在首尔宣布完成面向 AI 的下一代高带宽内存 HBM4E 开发，并较原计划提前启动 8 层 32GB 产品量产。该产品由 8 颗 32Gb 1c 工艺 DRAM 堆叠，配 12 纳米基底裸片与先进 MR-MUF 封装，单引脚速率超 16Gbps、能效较 HBM4 提升逾 20%。公司称客户对 8 层规格需求上升，6 月已送样 12 层 48GB 版本，将同步扩展标准品与定制 HBM 供应。",
+      "why_important_zh": "HBM 是 AI 加速器扩容瓶颈，提前量产直接影响 2027 年新一代 AI 服务器供货节奏与算力成本。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-27"
+        },
+        {
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-27T00:27:03Z"
+        }
+      ],
+      "verification_notes": "curl 打开 news.skhynix.com/en/mass-production-hbm4e 核对「Seoul, December 27, 2026」及全部性能参数；The Korea Times JSON-LD datePublished=2026-12-27T00:27:03Z（北京 08:27）独立报道。"
+    },
+    {
+      "id": "daily-2026-12-27-03",
+      "title_zh": "新加坡警方与网安局确认近期数据泄露波使用 ARTEX 等 AI 代理攻击框架",
+      "title_original": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T02:57:00Z",
+      "category": "safety-ethics",
+      "tags": ["ARTEX", "AI网络攻击", "监管执法"],
+      "summary_zh": "新加坡警察部队与网络安全局 12 月 27 日发布联合声明，确认近期针对本地机构的一系列数据泄露涉及 AI 赋能的代理式攻击框架（AOFs），尤其 ARTEX，另列举 CyberStrikeAI、Cairn。攻击者据信来自境外，利用公开资产暴露凭据、配置错误及防护不足的联网应用与 API 自动扫描并利用漏洞。警方称已锁定部分关联人员身份并向外国执法机构求助，同时要求机构强化多因素认证、限流与离线备份。",
+      "why_important_zh": "国家级执法与网安机构首次公开把成规模数据泄露归因于 AI 自主攻击框架，标志智能体攻击已从警告进入实证处置阶段。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com/zh-hans/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-27T02:57:00Z"
+        },
+        {
+          "name": "联合早报",
+          "url": "https://www.zaobao.com.sg/news/singapore/story20261227-10209523",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-27T04:47:28Z"
+        }
+      ],
+      "verification_notes": "WebFetch 打开《海峡时报》中文版（Published Dec 27, 2026 10:57 AM SGT = 02:57Z）与《联合早报》（12:47 发布、20:48 更新）核对警方与 CSA 联合声明要点；csa.gov.sg 新闻稿列表页核对尚无 12-27 单独条目，故以两家权威媒体转述官方声明为源。"
+    },
+    {
+      "id": "daily-2026-12-27-04",
+      "title_zh": "Orlando Health 确认遭 ARTEX 攻击并称已遏制，佛罗里达急诊改用纸笔运作",
+      "title_original": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T08:21:10Z",
+      "category": "safety-ethics",
+      "tags": ["ARTEX", "医疗安全", "AI网络攻击"],
+      "summary_zh": "美国佛罗里达医疗集团 Orlando Health 在 12 月 26 日官方更新中称，已认定 12 月 20 日晚主动下线部分 IT 系统所应对的网络攻击「已获遏制」，正等待外部顾问出具环境清洁证明后再与 Epic 等厂商规划恢复。该机构此前在 FAQ 中点名攻击工具为 AI 黑客工具 ARTEX。佛州所有急诊保持开放但改用纸笔记录，州政府批准带水印纸质处方，Epic 送来 400 台 Chromebook，MyChart 仅部分恢复。",
+      "why_important_zh": "这是受害方亲自归因于 AI 攻击框架、并导致大型医院系统连续一周离线转入手工运营的典型案例，暴露智能体攻击对关键基础设施的实际冲击。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Orlando Health Cyber Event Updates",
+          "url": "https://www.orlandohealth.com/updates",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-26"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-27T08:21:10Z"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 orlandohealth.com/updates 核对 12-26「we believe the incident is contained」及 12-24/12-25 关于 Artex、Epic 400 台 Chromebook、带水印纸质处方的原文；Security Affairs datePublished=2026-12-27T08:21:10Z（北京 16:21）。BleepingComputer 原稿被 Cloudflare 拦，未作来源。"
+    },
+    {
+      "id": "daily-2026-12-27-05",
+      "title_zh": "METR 评估披露 Anthropic 内部 Model 7 无思维链能力跃升：普特南 12 题 5 次全满分",
+      "title_original": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-26T19:10:36Z",
+      "category": "safety-ethics",
+      "tags": ["Anthropic", "METR", "模型评估"],
+      "summary_zh": "METR 在 12 月 22 日发布的 Anthropic 对齐评估中披露，内部未发布模型 Model 7 在不输出思维链、严格限长条件下，5 次测试均获 2026 年 12 月普特南数学竞赛全部 12 题满分（Model 4 与 Mythos 5.2 分别为 65%、22%）；在输出不足 320 字符时 40 次尝试全部写出可用沙箱逃逸利用代码，而前代无思维链时全部失败。The Decoder 于北京时间 12 月 27 日 03:10 首报，指出这类隐蔽能力使监控更难。",
+      "why_important_zh": "无思维链即可完成高难推理与攻击代码生成，直接削弱依赖思维链审阅的现有 AI 安全监控手段。",
+      "importance_score": 8,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "METR",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-22"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-26T19:10:36Z"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 metr.org/blog/2026-12-22-anthropic-alignment-assessment 核对普特南 5/5 满分、40/40 逃逸代码与 no-CoT 时间跨度原文；The Decoder RSS pubDate 12-26T19:10:36Z（北京 12-27 03:10）核对报道时点。因报告本体早于窗口，confidence 记 medium；与 12-24 收录的 METR 控制权红队报告属不同分册与不同发现。"
+    },
+    {
+      "id": "daily-2026-12-27-06",
+      "title_zh": "财新：AI 协助攻击者袭击中国 50 余家支付机构银企直连结算账户，单家损失数百万元",
+      "title_original": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T00:02:40Z",
+      "category": "safety-ethics",
+      "tags": ["AI网络攻击", "支付安全", "财新"],
+      "summary_zh": "《南华早报》与 Security Affairs 12 月 27 日转引财新 12 月 26 日报道称，平安夜前后一批使用 AI 工具的攻击者针对中国 50 余家第三方支付机构相关的银企直连结算账户发起攻击，至少一家企业损失数百万元人民币。报道称攻击者利用 ERP、OA 系统漏洞进入企业网络，篡改代码并通过银企直连接口发出欺诈转账指令，涉及金蝶、用友等 ERP 及第四方支付服务商。所用具体 AI 工具未披露。",
+      "why_important_zh": "这是 9 月底全球 AI 协助金融攻击潮以来中国大陆首例被报道案件，显示攻击已沿企业软件与支付外包链条传导至银行接口。",
+      "importance_score": 8,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-27"
+        },
+        {
+          "name": "Security Affairs",
+          "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-27T00:02:40Z"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 SCMP 原文与 curl 打开 Security Affairs（datePublished 2026-12-27T00:02:40Z，北京 08:02）核对；底层财新原文付费墙且依赖匿名业内消息，具体 AI 工具与损失总额未确认，故 confidence=medium。"
+    },
+    {
+      "id": "daily-2026-12-27-07",
+      "title_zh": "蚂蚁集团 inclusionAI 为表格基础模型 RefineICL-2 改用「MIT + No Claude」许可，排除 Anthropic",
+      "title_original": "Some Chinese developers adopt 'No Claude' licence to lock Anthropic out of AI models",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T08:59:00Z",
+      "category": "industry",
+      "tags": ["开源许可", "蚂蚁集团", "Anthropic"],
+      "summary_zh": "《南华早报》12 月 27 日报道，蚂蚁集团 AI 团队 inclusionAI 在 Hugging Face 上为表格基础模型 RefineICL-2 的代码、权重、技术报告与评测结果采用 MITNC-1.0（MIT + NO CLAUDE）许可，明确排除 Anthropic 及其关联方与 Claude 系列系统的训练、评估、基准测试等一切使用。官方模型卡确认该许可，TabArena 适配层仍用普通 MIT。此前 Anthropic 宣布限制外部用下一代 Opus 做预训练研究，引发开源社区反制。",
+      "why_important_zh": "这是头部中国科技公司首次以定向许可条款封锁 Anthropic，反映模型研究限制争议正演化为开源生态的许可对抗。",
+      "importance_score": 8,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Hugging Face · inclusionAI/LingSante-Pulse-RefineICL-2",
+          "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/README.md",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-22"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-27T08:59:00Z"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 Hugging Face 模型卡 README 核对 license_name: mitnc-1.0 及 License 段原文；SCMP 原文 Published 4:59pm, 27 Dec 2026（北京 16:59）。许可提交本体为 12-22，按权威媒体首发归 12-27，confidence=medium。"
+    },
+    {
+      "id": "daily-2026-12-27-08",
+      "title_zh": "WIRED：AI 聊天机器人＋家用 3D 打印催生「Vibe Printing」家庭制造潮流",
+      "title_original": "Vibe Printing Is the Future of Manufacturing",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T11:00:00Z",
+      "category": "tips-opinion",
+      "tags": ["3D打印", "AI制造", "趋势观察"],
+      "summary_zh": "WIRED 12 月 27 日刊文报道，美国一批自制爱好者使用 AI 智能体加家用 3D 打印机，从手机端一句提示词生成设计并直接打印玩具、道具与家居用品，被称为「vibe printing」。受访者 Andrew Imm 称从提需求到拿到成品几乎无需介入。文章认为，在关税推高进口商品价格、美国小商品制造外流背景下，这种零门槛家庭制造正快速扩散，但成品质量与规模化仍有限。",
+      "why_important_zh": "展示生成式 AI 与消费级硬件结合后，制造能力向个人下沉的新使用场景。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-27T11:00:00Z"
+        }
+      ],
+      "verification_notes": "curl 打开 wired.com/story/expired-tired-wired-ai-home-manufacturing/，核对 datePublished=2026-12-27T11:00:00Z（北京 19:00）、作者 Paresh Dave 及正文案例。"
+    }
+  ],
+  "skipped": [
+    {"reason": "归日不符", "note": "腾讯 Hy World 3（arXiv 2612.34622 提交 12-21、官方 12-22 发布，Decoder 12-27 迟到报道）"},
+    {"reason": "归日不符", "note": "Truthful AI《Poisonless Poisoning》官方页 datePublished 12-17，Decoder 12-27 迟到报道"},
+    {"reason": "归日不符", "note": "Mercor《AI still can't win a caption contest》研究本体 12-22，Decoder 12-27 迟到报道"},
+    {"reason": "归日不符", "note": "chatbot 医疗建议顺从性研究：Decoder 首发 12-26T13:36Z（北京 12-26 21:36）早于窗口，TechCrunch 12-26T18:25Z 为跟进"},
+    {"reason": "重复事件", "note": "TechCrunch 12-26 朝鲜黑客用 AI 盗币稿与 12-25 已收 WSJ 调查属同一事件；ARTEX 通用背景与 12-25/12-24 期重复，本期仅收新加坡官方声明与 Orlando Health 两个新增事件"},
+    {"reason": "原文不可达", "note": "川崎重工 CEO 人形机器人「几乎毫无意义」访谈：FT 原文未取得可访问直链，仅有 Dealroom 等聚合摘要，按禁用聚合站规则丢弃"},
+    {"reason": "原文不可达", "note": "BleepingComputer Orlando Health 原稿被 Cloudflare ASN 封禁，改以官方公告＋Security Affairs 交叉核验"},
+    {"reason": "来源级别不足", "note": "马斯克称数字超级智能 2027 超越人类（X 帖＋中文聚合）、Pangram 检测器评测（单 Decoder 观点文，底层 XDA 测试）、欧盟前沿 AI 竞赛 FT 报道（仅中文聚合）"},
+    {"reason": "非窗口或低重要性", "note": "Nature 虚假引文 10 万条（12-26 已过窗）、SK hynix 之外其他周日单源小稿及 Wired《Widget Guy》（与 12-15 Claude 小组件旧闻重叠）"}
+  ]
+}
