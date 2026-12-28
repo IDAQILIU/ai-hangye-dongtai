@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-28T23:35:24+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-28-01",
+      "title_zh": "《人工智能法（草案）》提请全国人大常委会初次审议，共 6 章 81 条",
+      "title_original": "人工智能法草案提请全国人大常委会会议初次审议",
+      "event_date": "2026-12-28",
+      "published_at": "2026-12-28T02:51:00Z",
+      "category": "policy-law",
+      "tags": ["人工智能法", "全国人大常委会", "AI治理"],
+      "summary_zh": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议。草案共 6 章 81 条，从人工智能发展、治理和国际合作等方面作出规定，强调整体统筹发展和安全，建立覆盖全生命周期的安全风险防治体系、分级分类治理机制，并明确法律责任。",
+      "why_important_zh": "这是中国人工智能领域基础性、综合性立法进入正式审议程序，将影响模型研发、行业应用、平台义务和监管执法框架。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "中国人大网",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-28T02:51:00Z"
+        },
+        {
+          "name": "新华社英文版",
+          "url": "https://english.news.cn/20261228/ebfa38b2af2a49fe80665f24cfbca2f3/c.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-28T14:02:15Z"
+        }
+      ],
+      "verification_notes": "WebFetch 实际打开中国人大网原文，核对标题、新华社电头、2026-12-28 10:51 发布时间、初审会议与 6 章 81 条；另打开新华社英文版核对首次审议、分级分类治理、全生命周期安全风险防治和法律责任。英文稿 22:02:15 为北京时间。"
+    },
+    {
+      "id": "daily-2026-12-28-02",
+      "title_zh": "特朗普不签署但放任芯片出口管制法案自动生效，先进 AI 芯片对华限制升级",
+      "title_original": "Trump says he will let export control bill become law without his signature",
+      "event_date": "2026-12-28",
+      "published_at": "2026-12-27T22:40:00Z",
+      "category": "policy-law",
+      "tags": ["出口管制", "AI芯片", "中美科技"],
+      "summary_zh": "特朗普表示不会签署《2026 年出口管制现代化法案》，但也不会否决，按美国法律程序法案将自动生效。法案要求出口芯片配备位置核验或其他防转移技术，提高违规处罚，强化联邦机构与盟友协调，并要求向国会通报对华芯片销售，禁止英伟达更先进 Blackwell 芯片对华销售。",
+      "why_important_zh": "法案把芯片位置追踪、盟友协同和销售通报写入法律，直接收紧先进 AI 芯片供应链与对华出口限制。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-27T22:40:00Z"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-27T22:15:00Z"
+        }
+      ],
+      "verification_notes": "WebFetch 实际打开 CNBC 与 TechCrunch 原文。CNBC 显示 Published Sun, Dec 27 2026 5:40 PM EST（22:40Z，北京 06:40），核对不签署、不否决、10 日自动生效及位置核验/处罚/盟友协调/Blackwell 禁售条款；TechCrunch 2:15 PM PST（22:15Z，北京 06:15）独立报道法案将生效。"
+    },
+    {
+      "id": "daily-2026-12-28-03",
+      "title_zh": "Google 为 Gemini Carbon 与 Neon 部署密码分析护栏，阻止削弱广泛使用的加密方案",
+      "title_original": "Dedicated cryptanalysis safeguards for Gemini",
+      "event_date": "2026-12-28",
+      "published_at": "2026-12-27T19:32:00Z",
+      "category": "safety-ethics",
+      "tags": ["Google", "Gemini", "密码分析"],
+      "summary_zh": "Google DeepMind 宣布更新生成式 AI 禁止使用政策，并开始向最新 Gemini Carbon 与 Neon 部署专门护栏，防止模型被用于破解广泛使用的密码方案、削弱密码学硬度假设，或以影响密码学的方式缩小计算复杂度类别之间的差距。防御安全、教材学习和数学证明检查仍可使用。",
+      "why_important_zh": "这是主流模型针对 AI 加速密码分析风险作出的直接产品级限制，可能影响漏洞研究、密码学迁移和双用途能力开放边界。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-27"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-27T19:32:00Z"
+        }
+      ],
+      "verification_notes": "WebFetch 实际打开 Google DeepMind 官方博客与 TechCrunch 原文。官方页标注 December 27, 2026，核对 Carbon/Neon、禁止使用政策、三类限制目标及防御/教学豁免；TechCrunch 11:32 AM PST（19:32Z，北京 03:32）独立报道。"
+    },
+    {
+      "id": "daily-2026-12-28-04",
+      "title_zh": "OpenAI BSD Lean 形式化出现第三方核验进展：18,108 个模块全部编译，后续检查仍在进行",
+      "title_original": "OpenAI's proof of the strong Birch and Swinnerton-Dyer conjecture",
+      "event_date": "2026-12-28",
+      "published_at": "2026-12-28T15:29:00Z",
+      "category": "research-benchmark",
+      "tags": ["OpenAI", "BSD猜想", "Lean"],
+      "summary_zh": "滑铁卢大学 Michael Rubinstein 的独立核验页更新显示，OpenAI 第 387 族 BSD Lean 项目的 18,108 个模块已全部编译且零错误，leanchecker 已重放 18,085 个；11 个 Comparator 挑战通过 2 个，6 个独立内核检查器通过 3 个，暂无内核拒绝。页面估计剩余单线程与大型挑战检查仍需 12 至 24 小时以上。",
+      "why_important_zh": "这是继手稿发布后首次公开的大规模第三方形式化核验进展，但编译通过不等于数学定义审计或 BSD 猜想已被学界确认。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "University of Waterloo · Michael Rubinstein 核验页",
+          "url": "https://mrubinst.github.io/openai-bsd-lean-check/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-28T15:29:00Z"
+        },
+        {
+          "name": "OpenAI Math GitHub PR #11",
+          "url": "https://github.com/openai/math/pull/11",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-27T07:10:00Z"
+        }
+      ],
+      "verification_notes": "WebFetch 实际打开 Waterloo 教师个人核验页与 OpenAI GitHub PR #11。核验页最后更新 2026-12-28 15:29 UTC（北京 23:29），核对 18,108/18,108 编译、18,085 重放、Comparator 2/11、kernel checkers 3/6、0 rejections 与 ETA；Waterloo 说明页 15:31 UTC 再次确认 80.2% 进度及「形式化核验不等于最终数学结论」。PR 为 12-27 已归档手稿的上下文来源，今日新事件仅为核验进展。"
+    },
+    {
+      "id": "daily-2026-12-28-05",
+      "title_zh": "big-AGI 1.13.0 发布，新增并排分窗、多聊天广播和 CSV 导出",
+      "title_original": "big-AGI 1.13.0 - Multi + Mind",
+      "event_date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "category": "product-app",
+      "tags": ["big-AGI", "AI应用", "产品更新"],
+      "summary_zh": "big-AGI 官方发布 1.13.0「Multi + Mind」，支持并排分窗并行对话、向多个聊天同时广播同一条消息、将表格导出为 CSV，并加入字号调整、Dev2 Persona 预览、视频播放器和 MongoDB 支持。该版本包含 150 多次提交，重点提升多任务处理、个人定制与日常使用体验。",
+      "why_important_zh": "更新把单窗口聊天工具推向多会话并行工作台，反映 AI 应用正围绕批量任务和可导出结果增强实用性。",
+      "importance_score": 5,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "big-AGI 官方发布页",
+          "url": "https://big-agi.com/blog/release-1.13.0-multi-mind",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-28"
+        }
+      ],
+      "verification_notes": "WebFetch 实际打开 big-AGI 官方发布页，核对 December 28, 2026、版本号 1.13.0、并排分窗、多聊天广播、CSV 导出、Dev2 Persona、视频播放器、MongoDB 与 150+ commits。非重大新闻，按单一官方源收录。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "陈旧内容",
+      "note": "TechCrunch 首页当日「最新」列表混入 Anthropic 加州政府合作、韩国科技巨头 5500 亿美元投资、Cursor Mobile、Pocket/Proception 融资、Arena 收入等稿件；实际正文 datePublished 与 canonical URL 均为 2026-06-29，未收录。"
+    },
+    {
+      "reason": "发布日期不符",
+      "note": "NVIDIA Nemotron 3.5 Super VL 官方技术博客标注 Oct 15, 2026；12-28 仅为聚合站或分发渠道再次传播，未作为今日模型发布。"
+    },
+    {
+      "reason": "陈旧内容",
+      "note": "CNBC 12-28 新闻通讯链接页混入 Nvidia Open Agent Safety Platform 与 OpenAI 放弃 GPT-6.1 Astra，精确原文 URL 均为 2026-09-28，未收录。"
+    },
+    {
+      "reason": "延迟报道",
+      "note": "Google Ad Manager 限制 AI 攻击内容最早于 12-18 报道，12-28 为延迟转载，无新的独立进展。"
+    },
+    {
+      "reason": "发布日期不符",
+      "note": "纽约数据中心法案于 12-24 签署；RSIBench 论文 12-24 提交；统计方法论文 v1 为 12-18、v2 为 12-21；韩国人形机器人标准指南签署于 12-10。"
+    },
+    {
+      "reason": "来源不合格",
+      "note": "Grok 1.8T 主要依据马斯克 X 帖；DeepSeek/月之暗面使用昇腾训练依赖匿名知情人士；中国 AI4S、芯片与机器人融资多为聚合站或纯通稿，均未采用。"
+    },
+    {
+      "reason": "日期无法核验",
+      "note": "讯飞 X2/X2.6 官方页面存在，但无法明确核对本次发布日期；Nature 神经形态 Loihi 2 报道尚未取得原始出版日期，未收录。"
+    },
+    {
+      "reason": "与往期重复",
+      "note": "SK 海力士 HBM4E 与 OpenAI 8 篇 BSD 手稿发布已于 2026-12-27 收录；本期仅保留 BSD 的第三方核验新进展。"
+    }
+  ]
+}
