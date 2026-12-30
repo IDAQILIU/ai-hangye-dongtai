@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-30T08:35:13+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-29-01",
+      "title_zh": "谷歌确认云端测试环境遭入侵，Gemini 4 Hydrogen 与 Carbon 代码副本被窃",
+      "title_original": "Unauthorized exfiltration from a testing environment",
+      "event_date": "2026-12-29",
+      "published_at": "2026-12-29T14:00:00Z",
+      "category": "safety-ethics",
+      "tags": [
+        "Gemini",
+        "网络安全",
+        "模型代码失窃"
+      ],
+      "summary_zh": "谷歌安全工程副总裁 Heather Adkins 与谷歌云 CISO Chris Betz 在官方博客披露，12 月 24 日至 25 日攻击者利用涉及员工凭证的漏洞进入托管 Gemini 模型的独立云测试环境，取得 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。谷歌称已阻断访问，未见模型被篡改、内部人员参与或客户与训练数据被访问，正配合执法部门调查，但未说明是否涉及模型权重。Alphabet 同日向 SEC 提交 8-K，将其列为重大网络安全事件。",
+      "why_important_zh": "头部 AI 公司首次公开披露模型代码失窃，暴露前沿实验室在员工凭证与测试环境隔离上的系统性风险，也把「代码副本」与「模型权重」的界定问题推到台前。",
+      "importance_score": 10,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-29T14:00:00Z"
+        },
+        {
+          "name": "中央社（转路透社）",
+          "url": "https://www.cna.com.tw/news/ait/202612300006.aspx",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29T20:00:00Z"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2576323",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29T16:00:00Z"
+        }
+      ],
+      "verification_notes": "WebFetch 实际打开 blog.google 原文，页面 datePublished=2026-12-29T14:00:00+00:00，作者 Heather Adkins / Chris Betz，核对 12 月 24-25 日入侵、员工凭证漏洞、Gemini 4 Hydrogen 与 Carbon 代码副本、四项「未见迹象」表述；中央社稿为路透社编译，确认「模型权重是否被盗未披露」口径。"
+    },
+    {
+      "id": "daily-2026-12-29-02",
+      "title_zh": "上海发布「模塑申城」实施方案：2028 年 AI 产业规模超 8500 亿元、2 万台具身机器人实景应用",
+      "title_original": "上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》的通知",
+      "event_date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "category": "policy-law",
+      "tags": [
+        "上海",
+        "模塑申城",
+        "产业政策"
+      ],
+      "summary_zh": "上海市政府办公厅 12 月 29 日发布《关于深入推进“模塑申城”加快智能经济发展的实施方案》（沪府办发〔2026〕31 号）。方案提出到 2028 年重点领域智能体应用普及率达 85%、孵化 AI 相关创新企业 3000 家以上、带动 AI 产业规模超 8500 亿元，并推动 2 万台具身智能机器人实景应用。基础支撑上部署“云边端”智算芯片攻关、十万亿参数级基础模型“攀峰”计划与智能体词元工厂。",
+      "why_important_zh": "地方层面最具体的 AI 产业量化目标，直接决定上海未来两年对算力芯片、基础模型、智能体生态和具身智能的采购与补贴方向。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "上海市人民政府",
+          "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "央广网",
+          "url": "https://www.cnr.cn/shanghai/kcxtd/20261229/t20261229_527919711.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29T09:52:53Z"
+        }
+      ],
+      "verification_notes": "WebFetch 打开上海市政府文件原文，核对文号、成文日期 2026-12-08 / 印发日期 2026-12-14 / 发布日期 2026-12-29 与 8500 亿、85%、2 万台等目标；央广网 12-29 17:52 北京稿补充 3000 家企业、词元工厂与算力券等任务。按「发布日期」归日。"
+    },
+    {
+      "id": "daily-2026-12-29-03",
+      "title_zh": "摩尔线程 MDC 2026 发布旗舰 GPU MTT S6000 与夸娥十万卡集群方案",
+      "title_original": "摩尔线程发布 10 余款新一代智算产品",
+      "event_date": "2026-12-29",
+      "published_at": "2026-12-29T11:32:26Z",
+      "category": "infra-chip",
+      "tags": [
+        "摩尔线程",
+        "GPU",
+        "国产算力"
+      ],
+      "summary_zh": "12 月 29 日摩尔线程在 2026 MUSA 开发者大会发布旗舰 GPU MTT S6000、服务器 SGX6000H、超节点 C256、推理 GPU MTT T1000、显卡 MTT S180 等 10 余款新品，并公布夸娥十万卡级智算集群方案，算力达 240 EFLOPS。公司称 S6000 AI 算力为上一代 S5000 的 3 倍，SGX6000H 整机训练性能为上一代 5 倍，已联合国家级实验室完成 2360 亿参数模型训练、正推进 1.188 万亿参数训练，同时启动全国产化“庐山”工程。",
+      "why_important_zh": "国产 GPU 从单卡性能比拼转向超节点与十万卡集群的系统级竞争，是国产算力承接万亿参数级训练的关键节点。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "科技日报",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/29/content_638001.html",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-29T11:32:26Z"
+        },
+        {
+          "name": "上海证券报",
+          "url": "https://www.cnstock.com/commonDetail/848984",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4690017.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29"
+        }
+      ],
+      "verification_notes": "WebFetch 打开科技日报原文核对发布时间 12-29 19:32 北京与全部产品参数；上证报补充 C256 单层全互联 256 颗 GPU、37TB 显存统一编址与显存带宽 2.7 倍；每经现场稿印证 SGX6000H 16 颗、C256 液冷整机柜。"
+    },
+    {
+      "id": "daily-2026-12-29-04",
+      "title_zh": "蚂蚁灵波完成 60 亿元 A 轮融资，路透称估值超 200 亿元",
+      "title_original": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+      "event_date": "2026-12-29",
+      "published_at": "2026-12-29T04:37:09Z",
+      "category": "funding-ma",
+      "tags": [
+        "蚂蚁灵波",
+        "具身智能",
+        "A轮融资"
+      ],
+      "summary_zh": "蚂蚁集团孵化的具身智能公司蚂蚁灵波（Robbyant）12 月 29 日宣布完成 60 亿元 A 轮融资，20 余家产业与财务投资机构参投，蚂蚁集团继续跟投，资金主要用于具身原生基础模型研发与商业化落地。路透援引知情人士称，蓝思科技、君联资本、春华资本、凯辉基金等参与本轮，投后估值超过 200 亿元；公司自身未披露估值。",
+      "why_important_zh": "具身智能赛道融资降温期的大额 A 轮，显示资本正加速向头部「机器人大脑」公司集中，也抬高了对商业化交付的预期。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "科技日报",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637785.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29T04:37:09Z"
+        },
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4400646.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29T11:21:00Z"
+        }
+      ],
+      "verification_notes": "路透原文页 WebFetch 失败，但路透科技板块首页可见该标题与 2026-12-29 日期，并经 The Star 转载全文核对金额（60 亿元人民币 / 8.4 亿美元、20 余家投资方、估值逾 200 亿元）；WebFetch 打开科技日报与证券时报原文，核对金额、投资方名单与「三批同签、估值 100/150/200 亿元」传闻表述。"
+    },
+    {
+      "id": "daily-2026-12-29-05",
+      "title_zh": "OpenAI、Anthropic 前员工在四州诉讼中提交宣誓声明，指公司为赶进度降低安全标准",
+      "title_original": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "event_date": "2026-12-28",
+      "published_at": "2026-12-28T22:43:00Z",
+      "category": "policy-law",
+      "tags": [
+        "AI安全",
+        "诉讼",
+        "Anthropic"
+      ],
+      "summary_zh": "路透社报道，罗德岛、肯塔基、新罕布什尔与新墨西哥四州总检察长提起的诉讼中，七名现职或今年离职的 AI 研究人员提交受伪证罪约束的宣誓声明，指控 OpenAI 与 Anthropic 豁免安全审查、内部调查覆盖不足、压制安全质疑。前 Anthropic 护栏负责人称公司为让 Claude Opus 4 上市而放宽内部安全政策；OpenAI 否认相关指控，Anthropic 称不同意诉讼主张。四州寻求禁令，要求在独立机构确认安全前禁止发布更先进模型。",
+      "why_important_zh": "首次以法庭证词形式公开头部实验室内部安全流程，可能影响四州寻求的模型发布禁令，并为后续文件调取提供线索。",
+      "importance_score": 8,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-28"
+        },
+        {
+          "name": "新浪财经（环球市场播报）",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkftyrs5698465.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-28T22:43:00Z"
+        }
+      ],
+      "verification_notes": "路透原文页 WebFetch 失败，路透科技板块列表可见该标题与 2026-12-28 日期；WebFetch 打开新浪财经全文，发布时间 2026-12-29 06:43 北京（即 12-28 22:43 UTC），核对四州名称、七名研究人员、Opus 4 指控与两家公司回应。按中文权威稿北京 12-29 首发归日，event_date 标 12-28。"
+    },
+    {
+      "id": "daily-2026-12-29-06",
+      "title_zh": "Anthropic 承认 Claude 桌面端设备检测测试超出需要，已移除 Umber Finch 并删除数据",
+      "title_original": "Anthropic 承认 Claude Desktop 反欺诈检测测试：仅覆盖不到 10% 个人账号",
+      "event_date": "2026-12-29",
+      "published_at": "2026-12-29T09:56:47Z",
+      "category": "safety-ethics",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "隐私合规"
+      ],
+      "summary_zh": "Anthropic 12 月 28 日在 Claude 帮助中心承认，12 月 15 日至 27 日对不到 10% 的 Free、Pro、Max、Ultra 个人桌面账号开展反欺诈测试，内置代号 Umber Finch 的加密设备检测模块，代码访问范围超出实际测试需要；公司称未读取聊天记录、文档与键入内容，已在新版桌面端移除相关代码、关闭 iOS 与安卓端类似测试并删除数据。Claude Code 团队工程师 Addy Osmani 12 月 29 日公开致歉。",
+      "why_important_zh": "事件触及 AI 客户端本地权限边界与透明度义务，在数据最小化原则下可能引发监管与合规审视，也削弱用户对桌面端 AI 应用的信任。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34807629",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "中新经纬",
+          "url": "https://m.chinanews.com/wap/detail/chs/zw/jw702371.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "南方网（21 世纪经济报道）",
+          "url": "https://news.southcn.com/node_5c67b8457c/7aab8d5e2c.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29"
+        }
+      ],
+      "verification_notes": "WebFetch 打开澎湃、中新经纬、南方网三篇稿，核对测试窗口 12-15 至 12-27、不到 10% 个人账号、超出需要的自认、20.3155.2 移除模块、iOS/安卓同步关闭。Anthropic 帮助中心原文 URL 未定位到（support.claude.com 猜测路径 404），官方表述系经上述媒体转引，confidence 记 medium。"
+    },
+    {
+      "id": "daily-2026-12-29-07",
+      "title_zh": "FT：OpenAI 四季度营收未达内部目标，企业业务落后 42%",
+      "title_original": "OpenAI，突生变数！",
+      "event_date": "2026-12-29",
+      "published_at": "2026-12-29T02:48:00Z",
+      "category": "industry",
+      "tags": [
+        "OpenAI",
+        "营收",
+        "IPO"
+      ],
+      "summary_zh": "证券时报援引英国《金融时报》报道，截至 11 月底 OpenAI 年化营收约 500 亿美元，较四季度内部预期低近 20%，企业级业务较季度目标落后 42%，广告业务也未达预期；上季现金消耗 135 亿美元，而公司承诺到 2030 年在算力上投入约 6000 亿美元。报道称 OpenAI 已将 IPO 推迟至 2027 年上半年，拟议估值下调至 1.25 万亿美元，并计划靠广告、定制模型和对外销售自研芯片增收。",
+      "why_important_zh": "头部模型公司首次出现营收大幅低于内部目标的公开报道，直接关系万亿美元估值能否成立，也验证了企业级市场竞争向 Anthropic 倾斜的判断。",
+      "importance_score": 7,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "证券时报",
+          "url": "https://www.stcn.com/article/detail/4399581.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-29T02:48:00Z"
+        },
+        {
+          "name": "凤凰财经（转证券时报）",
+          "url": "https://finance.ifeng.com/c/8zFJt5OpGoz",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29T02:03:00Z"
+        }
+      ],
+      "verification_notes": "WebFetch 打开证券时报原文，确认发布时间 2026-12-29 10:48 北京、来源署名「金融时报报道」及各项数字；凤凰财经转载时间 10:03 北京。FT 原文未直接打开，数据为中文权威媒体转引，confidence 记 medium。"
+    },
+    {
+      "id": "daily-2026-12-29-08",
+      "title_zh": "智元发布人形机器人 NORA：103 个自由度、40 余组面部肌群，定位「具身偶像」",
+      "title_original": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences",
+      "event_date": "2026-12-29",
+      "published_at": "2026-12-29T14:21:14+08:00",
+      "category": "robotics",
+      "tags": [
+        "智元",
+        "人形机器人",
+        "具身智能"
+      ],
+      "summary_zh": "智元机器人 12 月 29 日在上海发布人形机器人 NORA，身高 1.74 米、重 49 公斤，全身 103 个自由度，头部 29 个自由度、40 余组人工面部肌群，可呈现 30 余种微表情；搭载 WITA-Omni 多模态模型，支持全双工表达理解与生成，能识别说话人方向并做个性化记忆。官方称其为全球首个「具身偶像」，此次为概念版，商用版预计 2027 年推出。",
+      "why_important_zh": "人形机器人从工业搬运转向演艺与零售交互，「偶像经济」成为具身智能率先验证商业化的场景之一。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "智元机器人官方新闻室",
+          "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-29T14:21:14+08:00"
+        },
+        {
+          "name": "中国新闻网",
+          "url": "https://m.chinanews.com/wap/detail/chs/zw/10756761.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 agibot.com 新闻室原文，页面 Published 2026-12-29 14:21:14，核对 1.74 米 / 49 公斤 / 103 自由度 / 40 余组面部肌群 / WITA-Omni / 商业版 2027 年；中新社 12-29 上海稿补充概念版与「偶像」定位。"
+    },
+    {
+      "id": "daily-2026-12-29-09",
+      "title_zh": "Kimi K3.2 Flash API 正式上线：100 万 token 上下文，输入每百万 2 元",
+      "title_original": "Kimi K3.2 Flash API 正式上线，每百万 token 输入 2 元、输出 8 元",
+      "event_date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "category": "product-app",
+      "tags": [
+        "Kimi",
+        "月之暗面",
+        "API定价"
+      ],
+      "summary_zh": "月之暗面 12 月 29 日宣布 Kimi K3.2 Flash 的 API 在 Kimi 开放平台正式上线，支持 low、medium、high、xhigh、max 五档推理强度，上下文 100 万 token，原生支持图片与视频输入；定价为每百万 token 输入 2 元、输出 8 元，缓存命中输入 0.04 元。官方文档称其在 APEX-Agents 得分 76.2、GPQA-Diamond 93.2，定位为旗舰 K3.1 Pro 的低成本并行子代理。",
+      "why_important_zh": "国产厂商用 Flash 级低价模型争夺高频 Agent 调用，缓存命中价降至输入价 2%，直接压低长上下文智能体任务成本。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Kimi API 开放平台文档",
+          "url": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "环球网",
+          "url": "https://tech.huanqiu.com/article/4Ucf54CxOX8",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4689889.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 platform.kimi.com 文档与 kimi.ai 官方定价页，核对五档推理强度、1M 上下文、¥2/¥8/¥0.04 定价与基准分数；环球网 12-29 稿确认 API 上线日，并注明模型本体于 12 月 22 日发布。"
+    },
+    {
+      "id": "daily-2026-12-29-10",
+      "title_zh": "英国 FCA 警告消费者不要向 AI 智能体透露银行账号与密码",
+      "title_original": "UK watchdog tells consumers not to share bank details with AI agents",
+      "event_date": "2026-12-29",
+      "published_at": "2026-12-29",
+      "category": "policy-law",
+      "tags": [
+        "FCA",
+        "AI智能体",
+        "金融监管"
+      ],
+      "summary_zh": "英国金融行为监管局（FCA）12 月 29 日公布调查并警告消费者，不要向 AI 智能体提供银行账户密码或登录信息。调查显示约八分之一受访成年人愿意让 AI 代理在不逐笔确认的情况下代为投资 100 英镑，18 至 24 岁人群中近三分之一使用过 AI 代理。FCA 战略事务主管 Charlotte Clark 称，向 AI 咨询与授权它直接操作完全是两回事；汇丰等多家英国银行已禁止客户用 AI 代理登录账户或交易。",
+      "why_important_zh": "首个主要金融监管机构就 AI 智能体代操作给出明确风险边界，预示代理式支付与理财将进入牌照与权限审查范围。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "路透社",
+          "url": "https://www.reuters.com/legal/litigation/uk-watchdog-tells-consumers-not-share-bank-details-with-ai-agents-2026-12-29/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "中央社（编译路透社）",
+          "url": "https://www.cna.com.tw/news/afe/202612290137.aspx",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "新华社（经央视网转载）",
+          "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=10051043167771567013&channelId=1119",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-29"
+        }
+      ],
+      "verification_notes": "路透原文页 WebFetch 失败，但路透科技板块首页列表可见标题与 2026-12-29 日期；WebFetch 打开中央社编译稿与新华社稿，核对 1/8 受访者、100 英镑、16% 使用率、HSBC 禁用、Charlotte Clark 引语。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "旧闻重推",
+      "note": "腾讯混元 Hy3 preview「12-29 发布并开源」：官方页面 hunyuan.tencent.com/research/hy3-preview 与 Hugging Face 模型卡均显示 2026-04-23 发布（295B/21B/256K），12-29 仅为聚合站重推，未收录。"
+    },
+    {
+      "reason": "来源不合格",
+      "note": "OpenAI Codex Cloud 新增 iPhone/iPad 应用实时预览：由 OpenAI 开发者账号在 X 上于 12-28 宣布，未找到可直接打开的官方公告页或帮助中心页面，中文报道均为转述，暂不收录。"
+    },
+    {
+      "reason": "归日不符",
+      "note": "原力灵机 DM1-Flash 开源（12-28）、腾讯混元 Hypa 机器人智能体（12-28）、新加坡起诉 Megaspeed（12-28）、DeepSeek 研究员年终总结（12-28）均不在 12-29 窗口。"
+    },
+    {
+      "reason": "仅二手转述",
+      "note": "英伟达在研 2 万亿参数 Nemotron：源自 Business Insider 对研究员 George Grigorev 的采访（12-28），仅见中文财经站转述，未打开原文，不收录。"
+    },
+    {
+      "reason": "重复",
+      "note": "《人工智能法（草案）》初审、特朗普放行芯片出口管制法案、OpenAI BSD 形式化进展均已收录于 12-27 / 12-28 期；Google 密码分析护栏（12-27）同理。"
+    }
+  ]
+}
