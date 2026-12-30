@@ -1,0 +1,405 @@
+{
+  "date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-30T23:35:00+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "id": "daily-2026-12-30-01",
+      "title_zh": "博通同意向甲骨文提供至多 157 亿美元贷款，用于采购 OpenAI 自研 Jalapeño 芯片",
+      "title_original": "資訊報：甲骨文向博通借款 157 億美元　買 OpenAI 自研晶片",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T13:00:00+08:00",
+      "category": "funding-ma",
+      "tags": [
+        "OpenAI",
+        "博通",
+        "甲骨文",
+        "AI 芯片融资"
+      ],
+      "summary_zh": "《资讯报》12 月 29 日报道，博通同意向甲骨文提供最高 157 亿美元有担保贷款，用于采购博通与 OpenAI 联合设计的推理芯片 Jalapeño；甲骨文可能直接持有芯片再租给 OpenAI。双方 10-K 与 10-Q 均披露同额、5 年期、年利率 5.5% 的延迟提款贷款，但未点名对手方。",
+      "why_important_zh": "这是 OpenAI 自研芯片首次绑定此类融资安排，把「博通借钱—甲骨文买芯片—甲骨文向 OpenAI 供算力」的循环融资结构写进两张财报，AI 基建的债务链条再延伸一环。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "中央社（编译 The Information／路透社）",
+          "url": "https://www.cna.com.tw/news/ait/202612300107.aspx",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-30T13:00:00+08:00"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2577222",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        }
+      ],
+      "verification_notes": "WebFetch 打开中央社原文，页面时间 2026/12/30 13:00，明确为「資訊報（The Information）今天報導」、路透社無法獨立查證；财联社 12-30 稿补充 5.5% 固定年利率、20 个季度等额偿还、博通对 AI 机架第一顺位担保等细节，并称可在双方 10-K/10-Q 中互相印证。原始信源为单一媒体 The Information，但金额、期限与年报/季报吻合，按两源可交叉印证处理。"
+    },
+    {
+      "id": "daily-2026-12-30-02",
+      "title_zh": "路透：谷歌 2027 年 AI 芯片产量将追平英伟达，Meta 租下 Crux AI 大部分 TPU 算力",
+      "title_original": "黃仁勳風波未平　路透：輝達對AI市場掌控力鬆動",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T09:14:00+08:00",
+      "category": "infra-chip",
+      "tags": [
+        "英伟达",
+        "谷歌 TPU",
+        "Meta",
+        "AI 芯片"
+      ],
+      "summary_zh": "路透社 12 月 29 日引述知情人士称，谷歌正把自研 TPU 从自用扩展至对外销售，预计 2027 年代工产量与英伟达大致持平；Meta 已同意租下谷歌与黑石合资企业 Crux AI 持有的 2027 年大部分 TPU 算力。受访高管称 AMD 与谷歌方案已进入客户备选清单，AI 软件也在削弱对 CUDA 的依赖。",
+      "why_important_zh": "TPU 从自用走向外供、超大规模客户公开引入第二供应商，意味着英伟达的定价权与 CUDA 锁定效应出现结构性松动，AI 算力采购从单一轨道转向多轨。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "中央社（编译路透社）",
+          "url": "https://www.cna.com.tw/news/ait/202612300028.aspx",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-30T09:14:00+08:00"
+        },
+        {
+          "name": "中新经纬",
+          "url": "https://www.jwview.com/jingwei/html/12-30/702532.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        }
+      ],
+      "verification_notes": "WebFetch 打开中央社页面，发布时间 2026/12/30 09:14，注明「中央社舊金山 29 日綜合外電報導」编译路透社；中新经纬 12-30 稿独立转述同一报道，口径一致（2027 年产量大致持平、Meta 承租 Crux AI 大部分 TPU 产能、英伟达下财年营收预计增 75%）。路透社原文链接未直接取得，以编译稿为准。"
+    },
+    {
+      "id": "daily-2026-12-30-03",
+      "title_zh": "美国众议院能源和商业委员会宣布 2027 年 2 月 9 日举行 AI 听证会，五大前沿 AI 公司 CEO 出席",
+      "title_original": "Pallone Announces February 9 Hearing with AI CEOs",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-29",
+      "category": "policy-law",
+      "tags": [
+        "美国国会",
+        "AI 监管",
+        "听证会"
+      ],
+      "summary_zh": "美国众议院能源和商业委员会候任主席帕隆 12 月 29 日宣布，将于 2027 年 2 月 9 日举行听证会，OpenAI 奥特曼、Anthropic 阿莫代伊、谷歌皮查伊、Meta 扎克伯格与 SpaceX 马斯克均已同意出席。帕隆称国会有责任为 AI 制定可执行规则；桑德斯同日也邀上述五人及微软纳德拉赴参议院作证。",
+      "why_important_zh": "五家前沿实验室掌门人首次同台受质询，是民主党重掌两院后推进 AI 立法与监管的首个标志性动作，预示联邦合规压力升级。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "美国众议院能源和商业委员会民主党党团（新闻稿）",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "中央社（编译路透社）",
+          "url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34812356",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        }
+      ],
+      "verification_notes": "WebFetch 打开众议院委员会新闻稿，页面标注 December 29, 2026，证人名单为 Amodei、Pichai、Zuckerberg、Altman、Musk 五人；中央社 12-30 09:xx 编译路透社与澎湃 12-30 稿均称五人「已同意出席、无需传票」。委员会新闻稿为美东 12-29 发布，北京时间 12-30，故 event_date 记为 12-30。"
+    },
+    {
+      "id": "daily-2026-12-30-04",
+      "title_zh": "小米发布通用机器人基座模型 Xiaomi-Robotics-2：200+ 开放任务免微调，工厂连续 20 小时折箱 3294 个",
+      "title_original": "Xiaomi-Robotics-2: A Generalist Robot Foundation Model for the Real World",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "category": "robotics",
+      "tags": [
+        "小米",
+        "具身智能",
+        "机器人基座模型"
+      ],
+      "summary_zh": "12 月 30 日小米发布 Xiaomi-Robotics-2：单套权重免微调即可在未见环境完成 200 多个开放任务，48 项测试成功率 54.2%；6 项复杂操作仅用约 20% 数据即达上一代与 π0.5 全量水平。汽车工厂两台机器人连续 20 小时折箱 3294 个，家庭洗衣收纳超 25 分钟；RoboCasa365 以 69.2% 居首，计划近期开源。",
+      "why_important_zh": "国内厂商把具身基座模型的竞争指标从演示视频推向长时稳定作业与低数据适配，且延续开源路线，直接压降机器人进入工厂与家庭的部署成本。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "小米机器人官网",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-30"
+        },
+        {
+          "name": "央广网",
+          "url": "https://www.cnr.cn/tech/techgd/20261230/t20261230_527920850.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 robotics.xiaomi.com 官方页，页头标注 Research · 2026.12.30，核对 200+ 任务免微调、20% 数据微调（平均每任务 <2 小时）、20 小时连续折箱、25 分钟以上洗衣流程、计划开源；央广网 12-30 稿补充 RoboCasa365 69.2%、较上一代提升 11.8 个百分点。注意官网首屏数字为「170+」，正文与媒体稿为「200 多个」，摘要采用正文口径。"
+    },
+    {
+      "id": "daily-2026-12-30-05",
+      "title_zh": "阿里发布 Qwen-Image-3.5：生成编辑一体，百轮编辑保持一致，单次最多 10 张参考图",
+      "title_original": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "category": "model-release",
+      "tags": [
+        "阿里",
+        "Qwen",
+        "图像生成与编辑"
+      ],
+      "summary_zh": "阿里巴巴 12 月 30 日发布 Qwen-Image-3.5，支持文生图、图生图与多轮连续编辑，官方称上百轮编辑后未改动区域仍保持像素级一致；单次最多融合 10 张参考图，原生输出带透明通道的 RGBA 图像，支持数十种语言渲染与智能体联网检索。模型已上线千问 AI 平台与阿里云百炼，1K 输出每张 0.08 元。",
+      "why_important_zh": "多轮编辑的一致性是多轮商业设计工作流的关键瓶颈，国产图像模型首次在 Arena 单图编辑、多图编辑与文生图三个榜单同时拿到国产第一，定价约为海外同级三分之一。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Qwen 官方博客",
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-30"
+        },
+        {
+          "name": "阿里云百炼模型上架记录",
+          "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        },
+        {
+          "name": "腾讯新闻",
+          "url": "https://news.qq.com/rain/a/20261230A0DS8L00",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 qwen.ai/blog?id=qwen-image-3.5，标题与四项能力（百轮一致、10 张参考图、RGBA 透明输出、多语种渲染与智能体模式）与摘要一致；qwen.ai 首页与 research 页列表标注「Qwen-Image-3.5 … Release 2026/12/30」；阿里云百炼模型上架记录 2026-12-30 收录 qwen-image-3.5，1K 输出 0.08 元/张，Token Plan 文档同日更新。"
+    },
+    {
+      "id": "daily-2026-12-30-06",
+      "title_zh": "阿里发布 Qwen-Audio-4 系列语音模型，部分后训练在自研平头哥真武芯片完成",
+      "title_original": "阿里发布新一代语音模型Qwen-Audio-4系列",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T13:15:00+08:00",
+      "category": "model-release",
+      "tags": [
+        "阿里",
+        "Qwen-Audio",
+        "语音模型",
+        "平头哥"
+      ],
+      "summary_zh": "12 月 30 日阿里发布 Qwen-Audio-4 系列，含 Live、TTS、ASR 三款：TTS 登顶 Artificial Analysis 语音合成榜，覆盖 138 种语言、24 种方言；ASR 支持 153 种语言并分离多说话人；Live 为全双工实时交互模型。官方称部分后训练在平头哥真武 810 芯片完成，三款模型均通过千问 AI 平台提供 API。",
+      "why_important_zh": "国产自研 AI 芯片从推理环节进入大模型后训练这一核心环节，实时性要求最高的语音品类先跑通软硬闭环，验证国产算力承接后训练的可行性。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "上海证券报·中国证券网",
+          "url": "https://www.cnstock.com/commonDetail/849657",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-30T13:15:00+08:00"
+        },
+        {
+          "name": "证券时报网",
+          "url": "https://www.stcn.com/article/detail/4401369.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        }
+      ],
+      "verification_notes": "WebFetch 打开上海证券报原文，发布时间 2026-12-30 13:15，核对 Live/TTS/ASR 三款、Artificial Analysis 榜首、153 种语言、真武 810 单卡每小时 465 万 token 与 60 小时语音；证券时报 12-30 稿独立确认系列构成与真武后训练。未在 qwen.ai 博客检索到对应官方发布页，故以两家权威财经媒体为据，标注无 A 级信源。"
+    },
+    {
+      "id": "daily-2026-12-30-07",
+      "title_zh": "上海印发新型信息基础设施行动方案：2030 年智能算力力争突破 500 EFlops，打造十万卡级集群",
+      "title_original": "上海市新型信息基础设施高质量发展行动方案（2027—2030年）",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "category": "policy-law",
+      "tags": [
+        "上海",
+        "算力基础设施",
+        "自主 AI 芯片"
+      ],
+      "summary_zh": "上海市经信委 12 月 30 日公开《新型信息基础设施高质量发展行动方案（2027—2030 年）》，提出到 2030 年全市智能算力力争突破 500 EFlops（FP16），在青浦、松江、金山、临港、嘉定打造十万卡级超大智算集群，提升自主 AI 芯片部署率；智算中心间光层时延小于 1 毫秒，新建智算中心 PUE 低于 1.18。",
+      "why_important_zh": "把地方算力目标从「规模」推进到自主芯片占比、集群互联与能效约束，是 2027—2030 年国产算力基础设施投资的直接指引。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "上海市人民政府（沪经信基〔2026〕830 号）",
+          "url": "https://www.shanghai.gov.cn/gwk/resource/file?download=false&filename=%E4%B8%8A%E6%B5%B7%E5%B8%82%E7%BB%8F%E6%B5%8E%E4%BF%A1%E6%81%AF%E5%8C%96%E5%A7%94%E5%85%B3%E4%BA%8E%E5%8D%B0%E5%8F%91%E3%80%8A%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%96%B0%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E8%A1%8C%E5%8A%A8%E6%96%B9%E6%A1%88%EF%BC%882027-2030%E5%B9%B4%EF%BC%89%E3%80%8B%E7%9A%84%E9%80%9A%E7%9F%A5.pdf&pathname=354ede8673f718a03e8db31b0184ca520a0677779123f65dcb554c1f8f32b525c2ba75fbe0558b66f3817f725154dcb5dd704ea5a7a3e7202b170fad200bb5f512744a5aac91e843d629b90883b6f4f3",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-30"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2577193",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        }
+      ],
+      "verification_notes": "检索结果完整抓取上海市政府公开的 PDF 正文：文号沪经信基〔2026〕830 号，落款 2026 年 12 月 22 日，办公室 12 月 29 日印发；第 8 条「构建多层次智算供给体系」明确 500 EFlops（FP16）、十万卡级集群、自主 AI 芯片部署率，第 9 条光层时延 <1 毫秒，第 11 条 PUE 低于 1.18。12-30 财联社、证券时报等集中报道为公开发布日。"
+    },
+    {
+      "id": "daily-2026-12-30-08",
+      "title_zh": "七部门印发大中小企业协同融通三年行动计划：开放算力、模型、数据集与智能体模板",
+      "title_original": "推动大中小企业协同融通发展三年行动计划（2027—2029年）",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T22:17:00+08:00",
+      "category": "policy-law",
+      "tags": [
+        "工信部",
+        "中小企业",
+        "算力开放",
+        "开源生态"
+      ],
+      "summary_zh": "工信部等七部门 12 月 30 日公布《推动大中小企业协同融通发展三年行动计划（2027—2029 年）》。AI 相关举措包括：引导大企业向中小企业开放算力等创新资源、推广平台化算力产品；发布央企人工智能行业高质量数据集；鼓励开放模型、数据集、工具链，支持行业大模型平台提供智能体模板；支持央国企牵头设立产业基金。",
+      "why_important_zh": "首度把算力、模型、数据集与智能体模板写进中小企业融通政策，意味着头部厂商的算力与开源生态要承担面向中小企业的普惠供给义务。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "中国政府网（新华社）",
+          "url": "https://www.gov.cn/lianbo/202612/content_7090080.htm",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-30T22:17:00+08:00"
+        },
+        {
+          "name": "工业和信息化部（政策解读）",
+          "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2026/art_fba2e3c282aa4bb0b2834ec909aa67db.html",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 gov.cn 原文，标注 2026-12-30 22:17 来源新华社；工信部政策解读页确认发文部门为工信部、财政部、商务部、国资委、知识产权局、数据局、全国工商联七部门，文号工信部联企业〔2026〕305 号、成文 12 月 20 日。AI 条款（开放算力/开源资源/智能体模板/央企数据集）见行动计划第（四）部分「强化数据要素及算力资源开放共享」，来源页全文可核。"
+    },
+    {
+      "id": "daily-2026-12-30-09",
+      "title_zh": "彭博：意大利因算力需求疑虑放弃投标欧盟 AI 超级工厂，奥地利与德国企业亦退出",
+      "title_original": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-29",
+      "category": "industry",
+      "tags": [
+        "欧盟",
+        "AI 超级工厂",
+        "算力投资"
+      ],
+      "summary_zh": "彭博社 12 月 29 日报道，意大利政府、意大利电信与 Leonardo 组成的财团因担忧本土算力需求不足，决定不在 12 月 30 日截止前投标欧盟 AI 超级工厂；奥地利同样未投标，德国沃达丰与 IONOS 因盈利疑虑退出。欧盟拟以 100 亿欧元支持最多 7 座工厂，大型设施需至少 10 万颗芯片、最高补贴 10 亿欧元。",
+      "why_important_zh": "欧盟以补贴撬动本土算力供给的旗舰计划遇冷，暴露欧洲缺大型本土 AI 算力买家、投资回报模型难成立，与美中算力扩张形成反差。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-29"
+        },
+        {
+          "name": "IT之家（新浪财经转载）",
+          "url": "https://finance.sina.com.cn/tech/digi/2026-12-30/doc-inkfxfah0803755.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        }
+      ],
+      "verification_notes": "Bloomberg 原文 WebFetch 被反爬拦截，但检索结果可读到标题、日期 2026-12-29 与首段（意大利财团不在 12 月 30 日截止前投标，担忧需求不足）；IT之家 12-30 稿、Yahoo 财经香港与 Investing.com 编译稿独立复述同一细节（100 亿欧元、最多 7 座、旗舰项目需至少 10 万颗芯片、最高 10 亿欧元；奥地利未投、沃达丰与 IONOS 退出）。按 B 级媒体编译稿核对，未见官方新闻稿。"
+    },
+    {
+      "id": "daily-2026-12-30-10",
+      "title_zh": "中科院软件所发布自进化元求解器：智能体协同解出 SAT／PBS 竞赛全部 2273 个测试实例",
+      "title_original": "一套算法解决多个问题　我国求解器研发取得新进展",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T19:04:44+08:00",
+      "category": "research-benchmark",
+      "tags": [
+        "中科院",
+        "LLM 智能体",
+        "求解器",
+        "组合优化"
+      ],
+      "summary_zh": "新华社 12 月 30 日报道，中科院软件所蔡少伟团队联合晞德求索发布基于大语言模型智能体的自进化元求解器框架，由智能体自主设计算法并与不同求解器协同演化。团队称解出 2024—2026 年国际 SAT 与 PBS 赛道去重后全部 2273 个实例，其中 131 个 SAT、87 个 PBS 实例此前无人解出，MIP 标准集 240 个实例全部精确求解。",
+      "why_important_zh": "让 LLM 智能体参与算法设计与多类求解器协同，是 AI 进入工业级运筹优化的新路径，已在电网调度、工业通信等真实场景测试，有望降低求解器研发门槛。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "新华网（新华社）",
+          "url": "https://www.news.cn/20261230/98bd61224b2f404a88f7fff23850c984/c.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-30T19:04:44+08:00"
+        },
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com/sh/2026/12-30/10757487.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-30"
+        }
+      ],
+      "verification_notes": "WebFetch 打开新华网原文，发布时间 2026-12-30 19:04:44，核对「12 月 30 日从中科院软件所获悉」、元求解器框架与共享算法库表述；中新网同日稿补充 2273 个去重实例、131 个 SAT 与 87 个 PBS 此前未解、MIP 240 个全部精确求解及电力调度/工业通信场景。研究团队未公开论文预印本链接，数据为团队向媒体披露口径。"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "旧闻重推",
+      "note": "OpenAI 保密递交 IPO 申请（12-30 中文媒体集中推送）：OpenAI 官网公告页 openai.com/index/openai-submits-confidential-s-1/ 标注发布时间为 2026 年 6 月 8 日，路透社亦于 6 月报道过，12-30 仅为中文聚合站重推，未收录。"
+    },
+    {
+      "reason": "旧闻重推",
+      "note": "Anthropic「北极星项目」600 亿美元债务融资、黑石 10% 票息：FT、彭博等原始报道在 2026 年 10 月，12-30 赛迪网等综述重新引用；Anthropic 洽谈约 170 亿美元英伟达芯片融资为 12-16／17 报道。均非当日新事件。"
+    },
+    {
+      "reason": "日期不符",
+      "note": "纳德拉长文《属于当代人的黄金时代》：本人博客／领英发表于当地时间 12 月 27 日，12-29 至 12-30 仅有中文媒体解读稿，不计入 12-30。"
+    },
+    {
+      "reason": "日期不符",
+      "note": "公安部刑侦局「银企直联遭 AI 攻击」提示：公安部刑侦局公众号 12 月 29 日发布，12-30 为央视财经、新京报等转载与支付清算协会回应，发布日不在当日窗口。"
+    },
+    {
+      "reason": "日期不符",
+      "note": "智平方 AlphaBrain 2.0（12-29 发布并开源）、Sand.ai MAGI-2 权重（12-29 开源）、腾讯个人助手「小元」安卓版（12-29 上架）、元点机器人 M1 5000 台交付（12-29）、字节 SeedWorld（12-29）均为前一日事件，12-30 仅为后续报道。"
+    },
+    {
+      "reason": "日期不符",
+      "note": "Meta 开源音乐分离模型 Stem Fission：Hugging Face 仓库与 GitHub 创建于 12 月 24 日，arXiv 论文 12-17 提交，12-29 Show HN 才获关注；FTC 与谷歌 10 亿美元 Gemini 儿童隐私和解为 12-16 宣布；TechCrunch 英伟达 2026 年 139 笔投资统计发布于 12-29 美国时间。均未纳入。"
+    },
+    {
+      "reason": "来源不合格",
+      "note": "GCSA「进攻性网络安全大模型 MANTA」全球公测：科技日报等刊发，但中国经济新闻网页面自注为商业广告资讯，属通稿性质，且基于 DeepSeek 微调的评测为自建 CyberEval 内部基准，不予收录。"
+    },
+    {
+      "reason": "来源不合格",
+      "note": "Ramp 用 1000 美元预算对比 DeepSeek／OpenAI／Anthropic 找漏洞（DeepSeek 34 个 vs 10 个／8 个）：原始信息为 Ramp 首席经济学家个人社交媒体发文，无官方报告或权威媒体独立核验，中文稿为中新经纬转述。"
+    },
+    {
+      "reason": "重要性排序未入前 10",
+      "note": "Axiom Math 的 DrivingBench 在封闭停车场让 Gemini 4 Carbon 与 GPT-6 Astra 零驾驶训练跑完全程（Axios 12-30，Gemini 单圈 26—49 分钟 vs 人类约 3 分钟）；Moonshot Kimi 生命科学工具包（technode 12-30）；腾讯 Joi C1-Avatar Turbo 开源权重；蚂蚁 LLaDA3.0-Live 全双工语音开源。均为 12-30 当天但重要性次于前 10，留待周报评估。"
+    }
+  ]
+}
