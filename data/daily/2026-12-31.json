@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-31",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-31T23:37:15+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "title_zh": "Anthropic 挫败与谷歌同时期的黑客攻击企图，CEO 阿莫代伊宣布 2027 年将安全列为最高优先级",
+      "title_original": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its top priority",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T19:07:00+08:00",
+      "category": "safety-ethics",
+      "tags": [
+        "Anthropic",
+        "Dario Amodei",
+        "AI 安全"
+      ],
+      "summary_zh": "路透社独家报道，Anthropic 挫败了与谷歌几乎同时遭遇的黑客入侵企图，未发现源代码、模型权重或客户数据被盗。CEO 阿莫代伊 12 月 30 日晚在 X 发文称，本周「躲过一劫」有运气成分，已把部分最优秀技术员工调往安全团队，1 月起再加码，并呼吁全行业即便放慢模型开发也要提高安全投入。",
+      "why_important_zh": "当模型权重与知识产权成为国家级攻击目标，安全从合规项变成前沿实验室的生存前提。头部实验室公开把安全置于研发速度之上，可能改变行业竞争节奏，也为把算力监管与安全门槛挂钩的立法主张提供依据。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "路透社（Euronext 财经新闻转载全文）",
+          "url": "https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-30"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31T11:07:55+00:00"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31T13:17:00+00:00"
+        }
+      ],
+      "verification_notes": "reuters.com 直接抓取返回 401，改由 Euronext 财经新闻镜像打开路透社独家全文，核对发稿内容与「无法确认是否为同一攻击者」等表述；The Decoder（Matthias Bastian，2026-12-31T11:07:55+00:00）与 TNW（12-31 13:17 GMT）逐条复述阿莫代伊在 X 的帖文，并补充：Anthropic 安全路线图 12 月 18 日更新，设 7 月 1 日目标、自评仅「moderate confidence」，公司去年 11 月曾将下一次模型预训练推迟至少 6 周至今年 1 月；路透提及 Mistral 两天前披露测试环境安全事件、Alphabet 已向 SEC 提交重大网络安全事件 8-K。阿莫代伊原帖属社交媒体，仅作被报道对象引述，未计为来源。",
+      "id": "daily-2026-12-31-01"
+    },
+    {
+      "title_zh": "美国五部门发布后量子密码后续联合声明，点名 P-256、Ed25519 等算法应优先迁移",
+      "title_original": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T18:42:00+08:00",
+      "category": "policy-law",
+      "tags": [
+        "后量子密码",
+        "CISA",
+        "NIST"
+      ],
+      "summary_zh": "美 ODNI、ONCD、NSA、CISA、NIST 发布后量子密码后续联合声明，称前沿实验室的数学进展威胁部分传统公钥密码，要求加速 PQC 迁移并点名四类优先替换算法：DSA、已弃用 DH 群组、椭圆曲线配对密码，以及 P-384/P-521 之外的素域椭圆曲线（含 P-256、Ed25519）。",
+      "why_important_zh": "在行政令 14412 要求下，美国行政部门把前沿实验室的数学能力与现有加密体系的现实风险正式挂钩，P-256、Ed25519 等主流算法被列入淘汰时间表，全球金融、TLS 与设备认证体系的密码迁移将被迫提前。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "美国 CISA（网络安全与基础设施安全局）",
+          "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-30T12:00:00Z"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31T10:42:58+00:00"
+        }
+      ],
+      "verification_notes": "用 urllib 打开 CISA 官方页面（标题「USG Follow-Up Joint Statement on Post Quantum Cryptography」，页面 datetime=2026-12-30T12:00:00Z），确认五家署名机构与四类优先迁移算法、CNSA 2.0 要求；Engadget（Daniel Cooper，2026-12-31T10:42:58+00:00）核对一致，并补充 NIST 同步公布弃用时间表、路透引官员称并非恐慌而是给资源有限机构明确路线图。声明在北京时间 12-30 20:00 即已上线，12-31 才被英文与中文媒体集中报道，12-30 期未收录，故按 12-31 报道口径收录。",
+      "id": "daily-2026-12-31-02"
+    },
+    {
+      "title_zh": "《纽约时报》称 SpaceX 用 Claude 蒸馏训练 Grok 逾一年，马斯克否认被「断供」并称系自己停用",
+      "title_original": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T08:05:00+08:00",
+      "category": "industry",
+      "tags": [
+        "SpaceX",
+        "Anthropic",
+        "Grok",
+        "模型蒸馏"
+      ],
+      "summary_zh": "《纽约时报》12 月 30 日报道，SpaceX 工程师逾一年用 Claude 蒸馏训练 Grok。马斯克否认被断供，称因「受污染数据」争议短暂停用 SpaceX 与特斯拉的 Claude，Grok 训练约用 130 万亿 token，少量 Anthropic 示例无关紧要；特斯拉上周已签长期协议。",
+      "why_important_zh": "用前沿模型做「老师」是行业普遍做法，却违反 Anthropic 服务条款。更关键的是两家既互为竞争对手，又存在 Anthropic 每月向 SpaceX 支付逾 30 亿美元租算力的深度依赖，这起争议暴露了算力甲方与模型乙方的利益冲突，以及蒸馏行为取证与追责的普遍困境。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-31T08:05:00+08:00"
+        },
+        {
+          "name": "中央社（综合法新社）",
+          "url": "https://www.cna.com.tw/news/ait/202612310272.aspx",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "联合早报（引路透社）",
+          "url": "https://www.zaobao.com/news/world/story20261231-10227789",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31"
+        }
+      ],
+      "verification_notes": "nytimes.com 与 reuters.com 对抓取返回 403/401，未能直接打开原文。WebFetch 打开 The Hill 原文（Ford McCracken，12/30/26 7:05 PM ET），核对 NYT 报道要点、马斯克 X 帖文原话与 NYT 发言人 Charlie Stadtlander 声明（称采访六名 SpaceX 现任及前任员工）；中央社（旧金山 30 日综合法新电）与联合早报（编译路透社）独立复述，并补充 SpaceX 为 Anthropic 算力租赁客户、合约至 2029 年、价值最高约 1205 亿美元，以及 NYT 称参与训练 Grok 的工程师至今未恢复访问。马斯克帖文属社交媒体，仅作被报道对象引用。",
+      "id": "daily-2026-12-31-03"
+    },
+    {
+      "title_zh": "加州联邦法官驳回 Google、Meta、TikTok 阻止 AB 1709 的请求，未成年人保护法周五生效",
+      "title_original": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T19:38:00+08:00",
+      "category": "policy-law",
+      "tags": [
+        "AB 1709",
+        "未成年人保护",
+        "第一修正案"
+      ],
+      "summary_zh": "加州联邦法官 Edward Davila 驳回 Google、Meta、TikTok 阻 AB 1709 生效的请求，该法 1 月 1 日生效，禁向 16 岁以下提供自动播放、个性化推荐等「心理剥削性」功能。法官称三家公司第一修正案与 230 条抗辩缺乏说服力，算法不属受保护表达；谷歌将上诉。",
+      "why_important_zh": "这是美国法院首次正面裁定个性化推荐算法不受第一修正案保护，直接触及社交平台推荐系统这一核心商业模式。若上诉维持，其它州的未成年人保护立法可能跟进，平台需重新设计面向青少年的默认信息流。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-31T11:38:47+00:00"
+        },
+        {
+          "name": "联合早报（编译路透社）",
+          "url": "https://www.zaobao.com/news/world/story20261231-10228003",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31"
+        }
+      ],
+      "verification_notes": "用 urllib 抓取 Engadget 原文，datePublished 2026-12-31T11:38:47+00:00，作者 Mariella Moon，核对法官 Edward Davila、61 页裁决、州长纽森 9 月 10 日签署、1 月 1 日生效、谷歌与 Meta 均将上诉等细节；联合早报（路透社）12-31 稿核对一致，并补充法官援引华盛顿特区联邦上诉法院判例、裁定仅针对初步禁令阶段、故意违规最高每名未成年人罚 5 万美元。",
+      "id": "daily-2026-12-31-04"
+    },
+    {
+      "title_zh": "腾讯总办发布 2027 新年全员信：所有核心业务站到 AI 最前线，减少层级开启「新一轮创业」",
+      "title_original": "腾讯发布新年全员信：提出坚定发展 AI 新业务、开启新一轮创业，减少不必要的层级和流程，让一线的好想法更快获得支持",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T13:39:00+08:00",
+      "category": "industry",
+      "tags": [
+        "腾讯",
+        "马化腾",
+        "AI 战略"
+      ],
+      "summary_zh": "12 月 31 日，马化腾、刘炽平及总办发全员信，提出 2027 年三方向：发展 AI 新业务、让核心业务站在 AI 革命最前线开启「新一轮创业」、联合作战。信中披露 Hy 模型入国内第一梯队、Token 日调用量超 100T、WorkBuddy 居 AI ToB 办公第一，要求打破壁垒、减少层级。",
+      "why_important_zh": "这是腾讯最高管理层首次把「整个腾讯都要重做一遍」写成全员任务，而非单设 AI 部门。在股价年内跌超四成、大模型与智能体竞争白热化的背景下，组织去层级化与核心业务 AI 化能否落地，将决定这家社交巨头在下个周期的位置。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34823369",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-31T13:39:00+08:00"
+        },
+        {
+          "name": "南华早报",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31"
+        }
+      ],
+      "verification_notes": "WebFetch 打开澎湃新闻报道全文，页面标注发布时间 2026-12-31 13:39，逐条核对三大方向与 Hy、Token 100T、WorkBuddy、小微、元宝等数据，落款为「Pony, Martin & 全体总办 2026 年 12 月 31 日」；SCMP 同日报道（Iris，12-31）核对一致，并补充腾讯股价年内跌超 40%、信中「不能只是用新技术把原有的事做得更快更好」及「有温度、值得信赖」等表述。原始信源为内部全员信，由媒体全文刊载。",
+      "id": "daily-2026-12-31-05"
+    },
+    {
+      "title_zh": "工信部 NVDB 预警：攻击者借 AI 工具篡改银企直联支付指令，盗转企业和机构账户资金",
+      "title_original": "关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T17:26:00+08:00",
+      "category": "safety-ethics",
+      "tags": [
+        "银企直联",
+        "AI 网络攻击",
+        "金融安全"
+      ],
+      "summary_zh": "工信部网络安全威胁和漏洞信息共享平台（NVDB）12 月 31 日预警：攻击者借 AI 等工具，利用暴露公网的办公、财务、银企直联系统及基础软件高危漏洞与 API 无认证或弱鉴权，伪造付款指令经银企直联盗转企业和机构资金；要求修复漏洞、强化 API 强口令与限流、非工作时段停用并收敛暴露面。",
+      "why_important_zh": "这是继 12 月 29 日公安部刑侦局预警后，三天内第二个国家级机构就同一波 AI 辅助攻击发出警示。财新此前报道逾 50 家第三方支付机构结算账户被盯上、路透称部分大行已恢复对公付款人工复核，说明攻击已从个人诈骗升级为瞄准企业间大额清算基础设施。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "央视新闻客户端（南方网转载）",
+          "url": "https://news.southcn.com/node_179d29f1ce/13c73293ba.shtml",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-31T17:26:00+08:00"
+        },
+        {
+          "name": "国家网络安全威胁和漏洞信息共享平台官网",
+          "url": "https://www.cnvdb.org.cn/",
+          "source_type": "A",
+          "is_primary": false,
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "南华早报",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31T19:30:00+08:00"
+        }
+      ],
+      "verification_notes": "WebFetch 打开南方网转载央视新闻客户端 12-31 17:26 全文，核对攻击手法三条与防范建议三条；cnvdb.org.cn 为 JS 渲染页，仅能读到首页公告列表标题「关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示」及日期 2026-12-31，正文以央视版为准，故官网标为非主源；SCMP 同日报道（12-31 19:30 HKT）核对「三天内第二次预警」及财新、路透、香港金管局约十几起事件报告、荷兰 ASN Bank 暂停新开户等背景。",
+      "id": "daily-2026-12-31-06"
+    },
+    {
+      "title_zh": "Xcel Energy 与某超大规模云商签 20 年供电协议：约 80 亿美元增量资本、4400 兆瓦新增发电",
+      "title_original": "Form 8-K, Xcel Energy Inc., Date of Report: December 30, 2026 (Item 7.01 Regulation FD Disclosure)",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T09:49:00+08:00",
+      "category": "infra-chip",
+      "tags": [
+        "Xcel Energy",
+        "AI 数据中心",
+        "电力"
+      ],
+      "summary_zh": "Xcel Energy 8-K 披露，2026 年 12 月与一家超大规模云商签 20 年供电协议，配套其数据中心约 4400 兆瓦新增发电（3000 兆瓦自有、1400 兆瓦购电协议），增量资本开支约 80 亿美元。客户承担新增成本并提供信用保护，监管申请预计 2027 年提交，未披露客户名称。",
+      "why_important_zh": "AI 数据中心的电力需求正把公用事业公司变成算力扩张的融资方与承建方。把成本承担与信用保护写进 20 年长约、监管审批留到 2027 年，是行业回应「谁来为 AI 用电买单」的模板；若获批，将成为云商与电网直接绑定的又一标志性交易。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "美国 SEC EDGAR（Xcel Energy 8-K 全文）",
+          "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-31T09:49:00+08:00"
+        },
+        {
+          "name": "路透社（Yahoo Finance 转载）",
+          "url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31"
+        }
+      ],
+      "verification_notes": "WebFetch 打开 SEC EDGAR 8-K 全文：Date of Report 为 December 30, 2026，签署日期 December 31, 2026，Item 7.01 原文含「20-year electric service agreement with a hyperscaler」「approximately 4,400 MW (3,000 MW company-owned and 1,400 MW from power purchase agreements)」「incremental capital investment of approximately $8 billion」「regulatory filings ... expected in 2027」；路透（Yahoo 转载，12-31）核对未披露客户名称，并补充同业 NRG 周三称向得州一家云与 AI 超大规模客户供约 1 GW、支持 32 亿美元发电项目。美东 12-30 20:49 报送，北京时间 12-31 上午。",
+      "id": "daily-2026-12-31-07"
+    },
+    {
+      "title_zh": "OpenAI 硬件负责人 Richard Ho：不排除自建晶圆厂、走向「完全垂直整合」",
+      "title_original": "OpenAI's chip guru considers going 'full vertical'",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T00:11:00+08:00",
+      "category": "infra-chip",
+      "tags": [
+        "OpenAI",
+        "自研芯片",
+        "Jalapeño"
+      ],
+      "summary_zh": "Semafor 专访 OpenAI 硬件负责人 Richard Ho，称未来巨头可能同时是前沿实验室、芯片公司与超大规模云商，不排除自建晶圆厂走向「完全垂直整合」。他称可用自家模型优化冷却、互联与机架设计并预测供应链瓶颈；OpenAI 计划 2028 年在俄亥俄启用 Jalapeño 数据中心。",
+      "why_important_zh": "这是 OpenAI 高管首次公开把「自建晶圆厂」摆上台面。在博通、甲骨文、英伟达的利益链条已高度复杂的背景下，若 OpenAI 真向制造端延伸，将重塑其与芯片供应商的议价关系，也可能把 AI 基建竞赛推向半导体制造这一更重资产的层面。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Semafor",
+          "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-30T16:11:09Z"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/101.htm",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31"
+        }
+      ],
+      "verification_notes": "用 urllib 抓取 Semafor 原文返回 200，published 2026-12-30T16:11:09Z（北京时间 12-31 00:11），作者 Reed Albergotti，页面标注 Dec 30 11:25am EST，核对「go full full full vertical, right?」「Definitely wouldn't put it out of the question」等引语及俄亥俄 2028 年、Jalapeño 等表述；IT之家 12-31 中文报道核对一致。性质为媒体专访而非 OpenAI 公司公告，已按采访口径标注。",
+      "id": "daily-2026-12-31-08"
+    },
+    {
+      "title_zh": "莫刻机器人发布双工流式具身基座模型 MUKA-0：60 亿参数，单步推理 34 毫秒",
+      "title_original": "MUKA-0: Scaling Real-Time Physical Intelligence",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T15:56:00+08:00",
+      "category": "robotics",
+      "tags": [
+        "莫刻机器人",
+        "具身智能",
+        "世界模型"
+      ],
+      "summary_zh": "莫刻机器人 12 月 31 日发布双工流式具身基座模型 MUKA-0：60 亿参数、45 万小时数据预训练，单步推理 34 毫秒，可边控制边更新计划。算力从 22 提至 390 PF·日，8 种本体 30 项任务进度 43.0%→91.0%，四组跨本体零样本任务 1.2%→71.3%。",
+      "why_important_zh": "多数团队押注「大模型当大脑、慢推理做规划」时，莫刻选择把双工流式响应与跨本体泛化放进同一个预训练模型，并用国产算力集群完成训练。若 34 毫秒级闭环与零样本迁移能在更多产线复现，将压缩「实时响应」与「通用泛化」之间长期存在的取舍。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "MUKA Robotics 官方技术报告",
+          "url": "https://www.mukarobotics.com/blog/muka-0/",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "DoNews",
+          "url": "https://www.donews.com/news/detail/1/6856543.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31T15:56:00+08:00"
+        }
+      ],
+      "verification_notes": "urllib 打开莫刻官网技术报告（标题 MUKA-0: Scaling Real-Time Physical Intelligence，页面无日期字段，正文与技术报告链接一致）；DoNews 12-31 15:56 稿明确「今日」发布，含 60 亿参数、45 万小时数据、34 毫秒、43.0%→91.0%、1.2%→71.3%、40 次中途变更 36 次成功（90%）、平均 35.4 秒对比 Skydive 252.4 秒等数据，网易转载同稿；官网无日期，发布日以 DoNews 报道为准。",
+      "id": "daily-2026-12-31-09"
+    },
+    {
+      "title_zh": "流形空间 Manifold AI 完成超 3 亿元 A1 轮融资，累计融资超 10 亿元、估值超 10 亿美元",
+      "title_original": "流形空间（Manifold AI）完成超 3 亿元 A1 轮融资",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31",
+      "category": "funding-ma",
+      "tags": [
+        "流形空间",
+        "具身智能",
+        "融资"
+      ],
+      "summary_zh": "流形空间（Manifold AI）完成超 3 亿元 A1 轮融资，新股东含中关村科学城基金、北京信息产业基金、北京人工智能基金等，老股东追加，累计融资超 10 亿元、估值超 10 亿美元。资金用于物理智能模型 Scaling，计划 2027 年 Q1 发布超 100B 的 PhyCoder 2.0。",
+      "why_important_zh": "这家以 System1/2/3 分层与世界模型模拟环境为路线的具身智能公司拿到北京市与中关村国资基金加持，估值跨过 10 亿美元。其宣称 PhyCoder 以不到 PEAR 十分之一算力在 LIBERO 40 项任务上取得 75.0% 平均成功率，能否兑现将影响国产具身模型的技术路线选择。",
+      "importance_score": 6,
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-31/4692477.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "中国证券报·中证网",
+          "url": "https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063455.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31"
+        }
+      ],
+      "verification_notes": "每经 12-31 稿与中证网 12-31 稿均报道 A1 轮超 3 亿元、新老股东名单、累计超 10 亿元与估值超 10 亿美元；技术指标（LIBERO 40 项任务 75.0% 对 PEAR 74.4%、PhyDive 在 RTX 4090 上 1.13 秒提交动作更新）来自公司新闻稿转述，未经独立复现，故置信度记为 medium。",
+      "id": "daily-2026-12-31-10"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "旧闻重推",
+      "note": "中国电信星辰 AGI 实验室开源 Xing4.1-Flash（2850 亿总参 MoE）：IT之家 12-31 稿写明为「昨日（12 月 30 日）开源」，非 12-31 事件，未收录。"
+    },
+    {
+      "reason": "旧闻重推",
+      "note": "蚂蚁 inclusionAI 开源 LLaDA3.0-Air-Preview（基于 Ling-3.2-Air 的扩散语言模型）：HuggingFace 快照与官方微信稿时间均为 2026-12-30，12-31 仅英文博客与聚合站转述，未收录。"
+    },
+    {
+      "reason": "日期不符",
+      "note": "月之暗面 Kimi 生命科学套件：Kimi 官网 news 标注 2026-12-30 发布；上海 AI 实验室「书生·望切」「书生·端砚」医学底座与 MedBench 6.0 系 12-30 浦江医学人工智能大会发布；均非当日。"
+    },
+    {
+      "reason": "日期不符",
+      "note": "华为轮值董事长徐直军 2027 年新年致辞：华为官网 12-30 发布（2026 年收入预计超 1 万亿元、昇腾 950 规模服务等），日期不符，未计入 12-31。"
+    },
+    {
+      "reason": "旧闻重推",
+      "note": "腾讯混元 Hypa（12-28）、字节 SeedWorld（官方博客 2026-12-29）、Telegram TinyASR（HuggingFace 12-29）、摩尔线程 MTT X500 192GB（MDC 2026 大会 12-29）、MiniCPM-o 5.5（12-29）、Kimi K3.2 Flash on Fireworks（12-25）、Meta RoLT（arXiv 2612.30082 为 12-18）、百度 1.6T 新模型（12-29/30 报道）：均为 12-31 中文媒体重推的旧闻。"
+    },
+    {
+      "reason": "日期不符",
+      "note": "「AI 标准周」成果（求索 LMBench、标准服务平台、GB/T 48963—2026、2026 版国家 AI 标准体系征求意见稿）：开幕式为 12 月 28 日，12-31 仅为地方推文转载。"
+    },
+    {
+      "reason": "来源不合规",
+      "note": "「Claude Mac 应用向 Sift 发送聊天标题」：原始信源为研究员 David Bellamy 个人 X 帖，TNW 12-31 报道自述未能独立确认，Anthropic 与 Sift 均无公开回应，且另有 X 用户复查未发现私聊标题，未收录。"
+    },
+    {
+      "reason": "来源不合规",
+      "note": "「黄仁勋 No Priors 播客谈 Nemotron 4 Super 2027 年初推出」：仅见快科技、AIbase 等中文聚合稿，原始采访英文出处与日期均未找到，且 Nemotron 4 Super 推出计划早在 12 月 1 日 GTC 已公布，未收录。"
+    },
+    {
+      "reason": "来源不合规",
+      "note": "DoNews「AI 日报」栏目中的 GPT-6.3 Astra 暗中降智、WorkBuddy 上线限免、OpenClaw 等条目：属聚合站转述传闻，无独立可靠来源，未收录。"
+    },
+    {
+      "reason": "观点/综述",
+      "note": "The Verge 年度综述「2026's biggest power play」（数据中心的电力影响力）、The Information「2027 预测：马斯克将放弃前沿 AI」等属评论预测，非当日事实性新闻，未收录。"
+    },
+    {
+      "reason": "重要性不足",
+      "note": "地方网信办备案公告（上海「知否」新闻大模型备案、江苏新增 4 款累计 148 款、广东新增 17 款累计 288 款）及小额定融资（影身智能半年三轮数亿元、中科慧灵数千万元 A3 轮、灵境智源 Pre-A+A 数亿元）：来源为地方监管公告或公司稿件，但与头部动态相比重要性不足，让位于前 10 条。"
+    },
+    {
+      "reason": "重要性不足",
+      "note": "法国总理 Lecornu 称遭「规模和强度前所未有」的网络攻击浪潮并拟临时关闭部分数字服务（财联社 12-30、新华社微特稿 12-31）、Fortune 综述亚洲圣诞季 AI 辅助攻击（新加坡医疗、马来西亚 Maybank 等）：事件主体为 12-30 及更早，且与已入选的 NVDB 预警、Anthropic 安全条目主题重合，未单列。"
+    }
+  ]
+}
