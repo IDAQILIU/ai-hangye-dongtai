@@ -1,0 +1,450 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2027-01-01T23:32:08+08:00",
+  "status": "ok",
+  "items": [
+    {
+      "title_zh": "SpaceX Super Intelligence 发布 Grok 5 Beta：1.8 万亿参数循环 Transformer，22 万块 GPU 训练 11 天",
+      "title_original": "Introducing Grok 5",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01",
+      "category": "model-release",
+      "tags": [
+        "Grok 5",
+        "SpaceX Super Intelligence",
+        "循环 Transformer",
+        "模型发布"
+      ],
+      "summary_zh": "SpaceX Super Intelligence 北京时间 1 月 1 日凌晨推出 Grok 5 Beta：1.8 万亿参数循环 Transformer，100 万亿 token，22 万块 GPU 训练 11 天。Artificial Analysis 智能指数 60，较上代高 25 分；API 每百万 token 输入 2 美元、输出 6 美元，Beta 期五折。",
+      "why_important_zh": "Grok 5 把 SpaceX 与 Tesla 的真实工程题（火箭制导、车辆固件）当作主打卖点，并以不足 Claude Opus 5.6 三分之一的任务成本切入，直接压向前沿模型的价格—能力曲线。若第三方复测确认其编程与智能体能力，头部竞争将从 OpenAI、Anthropic、Google 三家扩至四家；但官方内部工程基准无法独立复现，实际能力仍待观察。",
+      "importance_score": 9,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "SpaceX Super Intelligence 官方公告",
+          "url": "https://spacexsi.com/news/grok-5",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "36氪",
+          "url": "https://36kr.com/p/4136868679673609",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "IT之家（网易转载）",
+          "url": "https://www.163.com/dy/article/LFHUCURD0511B8LM.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        }
+      ],
+      "verification_notes": "已打开 spacexsi.com/news/grok-5 原文（页面标注 News Dec 31, 2026），核对：1.8 trillion parameter looped transformer、100 trillion tokens、首个自研 C++ 栈、220,000 NVIDIA GPUs、11 days、GB300 NVL72 机柜中位功率 86%；AA Intelligence Index v5.1.1 为 60（Grok 4.7 为 34、Claude Opus 5.6 为 65、GPT-6.3 Astra 为 61、Gemini 4 Neon 为 59）；API $2/M 输入、$6/M 输出、$0.2/M 缓存，Beta 五折，1M 长上下文 Beta 后 3 倍价。36氪与 IT之家均称北京时间 1 月 1 日凌晨上线，并补充 2.9 万 Agent、450 万行代码重建曼哈顿等 Demo 细节。SpaceX 内部 GNC/TeslaBench 分数属自报、不可独立复现；AA 分数为第三方。",
+      "id": "daily-2027-01-01-01"
+    },
+    {
+      "title_zh": "Anthropic 承认长期误向反欺诈商 Sift 共享 Claude 聊天标题与位置数据，CTO 跨年夜致歉",
+      "title_original": "Chat titles and location data erroneously shared with our fraud prevention provider",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01",
+      "category": "safety-ethics",
+      "tags": [
+        "Anthropic",
+        "隐私",
+        "Sift",
+        "集体诉讼"
+      ],
+      "summary_zh": "Anthropic 承认 2024 年 6 月至 2026 年 12 月误将 Claude 网页端、桌面端的聊天、项目标题发给反欺诈商 Sift，部分页面地址与移动定位亦被共享，完整对话未外传。CTO 帕蒂尔 12 月 31 日晚道歉；此前因设备扫描模块 UmberFinch，两名付费用户 12 月 30 日已提起拟议集体诉讼。",
+      "why_important_zh": "这是 Anthropic 一周内第二起隐私事件，且由外部研究员从本地缓存发现、公司两年半未察觉，暴露了反欺诈等第三方数据链路的字段治理与发现机制缺位。对以安全为卖点的头部实验室而言，信任受损会直接传导至企业采购与合规审查；CEO 阿莫代伊两天前刚宣布 2027 年把安全列为最高优先，这起事件让该承诺面临现实检验。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Anthropic 帮助中心公告",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34834930",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01T20:14:00+08:00"
+        }
+      ],
+      "verification_notes": "已打开 Anthropic 帮助中心原文，核对受影响面与时段：Claude 网页端/桌面端全订阅档 2024-06 至 2026-12；Claude Code 网页端 2026-01 至 2026-05；Claude Code 桌面端 2026-01 至 2026-12；Claude Duet 2026-09 至 2026-12；移动端定位仅限 2025-09 至 2026-07 发布的 App 且用户授权定位；API、Bedrock、Vertex、Foundry、终端 CLI 不在范围；Sift 承诺不用于训练且正删除。The Decoder（Matthias Bastian）核对一致。澎湃 2027-01-01 20:14 稿称 CTO Rahul Patil「当地时间 12 月 31 日晚」通过公司官方社交账号道歉，并补充 UmberFinch 离线测试 153 次系统查询、136 个字段、12 月 15—27 日测试、12 月 30 日两名付费用户在加州北区联邦法院提起拟议集体诉讼、2026 年 7 月 15 亿美元版权和解。帕蒂尔帖文属社交媒体，仅作被报道对象引述。",
+      "id": "daily-2027-01-01-02"
+    },
+    {
+      "title_zh": "OpenAI 一次性公开 55 篇内部 AI 生成的数学物理论文，宣称挑战宇宙监督猜想与纳维-斯托克斯方程",
+      "title_original": "History — openai/math (December 31, 2026 update)",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01",
+      "category": "research-benchmark",
+      "tags": [
+        "OpenAI",
+        "数学研究",
+        "AI 科学",
+        "形式化证明"
+      ],
+      "summary_zh": "OpenAI 12 月 31 日更新 GitHub 数学仓库，公开 55 篇内部模型生成、仅署名 OpenAI 的手稿：39 篇数论、6 篇广义相对论、5 篇流体力学、5 篇牛顿多体引力。首篇宣称仅靠引力波即可形成裸奇点、打破决定论，数论部分宣称证明大黎曼猜想等。仓库称属未经同行评审的原始研究数据，未公布生成模型。",
+      "why_important_zh": "这是头部实验室首次大规模公开 AI 针对「开放问题」的成果，并为部分结论附上 Lean 形式化证明，但 OpenAI 自己都将其定位为未验证的原始数据。真正的看点不在宣称本身，而在数学界能否逐篇验真：若成立将重画 AI 参与科学发现的边界，若大量证伪则成为「千页级幻觉」的典型样本。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "OpenAI 官方 GitHub 仓库 openai/math（history.md）",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "source_type": "A",
+          "is_primary": true,
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "经济观察网（转凤凰网科技）",
+          "url": "https://www.eeo.com.cn/2027/0101/1148703.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01T11:23:00+08:00"
+        },
+        {
+          "name": "IT之家（网易转载）",
+          "url": "https://www.163.com/dy/article/LFI9A93B0511B8LM.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        }
+      ],
+      "verification_notes": "已打开 GitHub history.md，顶部即 December 31, 2026：新增 Robust blowup in unforced 3D Navier–Stokes（family 388，5 篇，称对任意正黏性系数构造稳定有限时间爆破）、Newtonian explosions（family 391，5 篇，称解决 Simon 猜想，6 体起正相空间测度）、The arithmetic tensor curve（family 389，39 篇，称证明 Grand Riemann Hypothesis 与广义 Ramanujan 猜想）；另有 6 篇真空引力坍缩系列（报道指向「裸奇点」与柯西视界决定论失效）。经济观察网 2027-01-01 11:23 与 IT之家均强调：未经同行评审、部分无形式化证明、OpenAI 自认只宜视为原始研究数据、未公布生成模型名称。仓库历史上曾有撤稿记录（2026-10-07 撤回 3 篇），结论尚待独立验证。",
+      "id": "daily-2027-01-01-03"
+    },
+    {
+      "title_zh": "白宫《超级智能协议》首个截止日到期：OpenAI、Anthropic、Meta 等签署方已聘外部审计机构",
+      "title_original": "AI labs hire outside safety auditors under White House accord",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T06:19:00+08:00",
+      "category": "policy-law",
+      "tags": [
+        "白宫",
+        "超级智能协议",
+        "AI 审计",
+        "Jay Clayton"
+      ],
+      "summary_zh": "美国国家情报总监克莱顿向 Semafor 表示，OpenAI、Anthropic、Meta 等白宫《超级智能协议》签署方已在 12 月 31 日截止日前聘请独立机构监督 AI 安全，并设内部保证团队与董事会级独立委员会。谷歌、SpaceX、英伟达及后加入的亚马逊、微软亦在列。下一步需界定「安全模型」，1 月底前确定内控标准。",
+      "why_important_zh": "这份 9 月签署的非约束性协议没有罚则，却首次把「外部审计」写进头部实验室的合规时间表，被政府用来论证行业可以自律、无需国会立法。但审计机构由企业出资、安全模型定义未定，加上民主党重掌国会后计划 2 月传召各家 CEO，2027 年联邦监管与州法并行推进的张力将由此展开。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Semafor（雅虎财经转载全文）",
+          "url": "https://finance.yahoo.com/news/politics/articles/ai-labs-hire-outside-safety-221949903.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2027-01-01T06:19:00+08:00"
+        },
+        {
+          "name": "财联社·科创板日报",
+          "url": "https://www.cls.cn/detail/2579234",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01T17:09:00+08:00"
+        },
+        {
+          "name": "中新经纬",
+          "url": "https://www.jwview.com/jingwei/html/m/01-01/702707.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        }
+      ],
+      "verification_notes": "已打开雅虎财经转载的 Semafor 原文（作者 Ashley Gold，页面时间 Fri, January 1, 2027 at 2:19 AM GMT+4，即北京时间 06:19），核对：OpenAI、Anthropic、Meta 等已聘请独立机构；设立内部保证团队与董事会级独立委员会；12 月 31 日截止；签署方含 Google、SpaceX、Nvidia 及新加入的 Amazon、Microsoft；引克莱顿原话「Signatories have made important strides...」。财联社 1 月 1 日 17:09 稿核对一致，并补充「外部审计由行业出资、难以全面审查」的争议与国会听证计划。Semafor 12 月 3 日独家（任务组设定 12/31 聘外部审计、1/31 设独立委员会与内控标准）为背景，与 1 月 1 日稿在时间表上一致；semafor.com 原文未直接打开，以雅虎财经全文转载为准。",
+      "id": "daily-2027-01-01-04"
+    },
+    {
+      "title_zh": "特斯拉发布 Optimus Gen 3 首支官方演示视频：全自主踢球、搬沙发与货架分拣",
+      "title_original": "Optimus Gen 3",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T00:36:00+08:00",
+      "category": "robotics",
+      "tags": [
+        "特斯拉",
+        "Optimus Gen 3",
+        "人形机器人"
+      ],
+      "summary_zh": "美国当地时间 12 月 31 日，特斯拉发布 Optimus Gen 3 首支演示视频：两台机器人户外足球对抗、协同搬运沙发、货架分拣及抓取失败后自主纠错。特斯拉称动作均基于机载摄像头与本地算力、无远程操控。新机外壳改为香槟金与银色，暂未开售；该版本较原计划推迟约九个月，马斯克预计 2027 年底交付外部客户。",
+      "why_important_zh": "Gen 3 比原计划晚约九个月，亮相重点从硬件参数转向「无遥操」自主性，回应外界对人形机器人演示预编程的长期质疑。但特斯拉未公布规格、价格与交付时间表，自主性说法也未经第三方验证；若弗里蒙特产线真能在 2027 年爬坡，人形机器人将从实验室演示进入量产竞争。",
+      "importance_score": 8,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Teslarati",
+          "url": "https://teslarati.com/tesla-optimus-gen-3-autonomous",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "财联社",
+          "url": "https://www.cls.cn/detail/2579125",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01T09:19:00+08:00"
+        },
+        {
+          "name": "盖世汽车",
+          "url": "https://www.gasgoo.com/robot/news/70482651",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        }
+      ],
+      "verification_notes": "原始发布为特斯拉官方 X 账号 12 月 31 日 11:36 ET（北京时间 1 月 1 日 00:36）帖文，属社交媒体不作为来源。已打开 Teslarati 与财联社：核对 159 秒/2 分 39 秒视频、帕洛阿尔托工程总部户外球场足球、泥坡、双机搬蓝色沙发、Optimus Academy 货架分拣、红色球首次抓取失败后自行调整；工程师 Philip/Sahil/Julian 口径「无外部传感器、无遥操」；外观香槟金/银色胸背、黑色包覆四肢、无外露线束；画面末尾免责声明称暂不销售、功能外观可能变化。财联社补充较原计划 2026 年一季度推迟约九个月、弗里蒙特 2026 年 10 月早期生产、马斯克预计 2027 年底交付外部客户。盖世汽车补充未公布身高体重、自由度、负载与售价，自主性未获第三方验证。",
+      "id": "daily-2027-01-01-05"
+    },
+    {
+      "title_zh": "FCC 批准 Starcloud 太空数据中心：最多 8.8 万颗算力卫星",
+      "title_original": "FCC approves Starcloud space data center with up to 88,000 satellites",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T13:58:00+08:00",
+      "category": "infra-chip",
+      "tags": [
+        "Starcloud",
+        "太空数据中心",
+        "FCC",
+        "英伟达"
+      ],
+      "summary_zh": "美国 FCC 12 月 31 日批准 Starcloud 在低轨建设最多 8.8 万颗卫星的太空数据中心，要求 2033 年底前发射首颗、2040 年底前部署完成。Starcloud 2025 年 11 月已将搭载英伟达 H100 的卫星送入轨道；11 月 FCC 已批准 SpaceX 最多 100 万颗卫星的 Starmind 星座。",
+      "why_important_zh": "继 SpaceX 之后第二张太空数据中心牌照，思路是用轨道太阳能与辐射散热绕开地面数据中心的电力、土地与冷却水瓶颈。短期它更像资本叙事（卫星量产、激光回传、在轨维护均未验证），但 FCC 连续放行百万与十万级星座，已把「轨道数据中心」从概念稿变成有许可与时限的基建类别。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "新华社（新华网客户端）",
+          "url": "https://my-h5news.app.xinhuanet.com/h5/article.html?articleId=20270101c6ec850df54e4bbebca1c462caf5083b",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2027-01-01T13:58:16+08:00"
+        },
+        {
+          "name": "凤凰网科技（引彭博社）",
+          "url": "https://www.163.com/dy/article/LFI0VP3B0556I485.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "中新经纬",
+          "url": "https://www.jwview.com/jingwei/html/01-01/702730.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        }
+      ],
+      "verification_notes": "已打开新华网客户端稿（2027-01-01 13:58:16，新华社华盛顿 12 月 31 日电）：FCC 2026-12-31 批准「星云公司」低轨 8.8 万颗卫星太空数据中心，要求 2033-12-30 前发射首颗、2040-12-30 前完成部署；2025 年 11 月星云-1 搭载英伟达 H100；星云-2、星云-3 分别计划 2027、2028 发射；11 月 25 日已批准 SpaceX 最多 100 万颗卫星太空数据中心。凤凰科技引彭博社补充：Starcloud 总部雷德蒙德，8 月融资 2.5 亿美元、投后估值 23 亿美元，星云-2 计划 2027 年 1 月发射、采用液冷与激光通信，星云-3 单星约 2.5 吨、由星舰发射，整个网络算力预计超 20GW；蓝色起源亦在申请 5.1 万颗。FCC 原始文件未直接打开，以新华社与彭博转述为准。",
+      "id": "daily-2027-01-01-06"
+    },
+    {
+      "title_zh": "美国多州 AI 新法 1 月 1 日生效：纽约 RAISE 法案要求前沿模型 72 小时内上报严重事故",
+      "title_original": "Meet the new tech laws of 2027",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T21:00:00+08:00",
+      "category": "policy-law",
+      "tags": [
+        "RAISE Act",
+        "加州 AI 透明度法",
+        "深度伪造",
+        "数据中心电价"
+      ],
+      "summary_zh": "1 月 1 日起，加州、纽约、科罗拉多等多州 AI 新法生效：纽约 RAISE 法案要求前沿模型开发者发布安全框架并在 72 小时内上报严重安全事件，罚款上限 100 万/300 万美元；加州要求平台标注或下架未披露的 AI 内容，并强制数据中心披露能耗、承担电力增容成本；多州同步限制面向未成年人的 AI 聊天机器人。",
+      "why_important_zh": "在联邦立法缺位、白宫又试图以行政令限制州法的背景下，州级规则仍是 2027 年真正落地的强制约束。RAISE 法案被大幅削弱（罚款从千万美元降至百万、年收入 5 亿美元以下豁免），但其 72 小时事故时钟已开始计时，Anthropic、谷歌、Meta、微软、OpenAI、SpaceXSI 等已被登记为受规管的前沿开发者。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2027-01-01T21:00:00+08:00"
+        },
+        {
+          "name": "新浪财经（环球市场播报）",
+          "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhecvx9699914.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01T22:52:00+08:00"
+        }
+      ],
+      "verification_notes": "已打开 The Verge 原文（Lauren Feiner、Hayden Field，Jan 1, 2027 2:00 PM GMT+1）：纽约 RAISE Act 要求前沿开发者发布安全框架、向州检察长报告重大安全事件；加州 AB 2713/AB 853 要求平台不得托管无披露的 AI 内容；纽森七项数据中心法案要求能耗水耗透明、承担电力增容成本、满足环境标准；加州 DAAA 由 OS 提供方上报年龄段；科罗拉多 SB 26-189 收窄为自动化决策通知—救济框架；纽约 SAFE for Kids 1 月 25 日生效。新浪财经 22:52 稿称 RAISE Act 周五（1 月 1 日）生效、纽约州金融服务局 DIGIT 表示 Anthropic、谷歌、Meta、微软、OpenAI、SpaceXSI 已注册为前沿大型模型开发主体，72 小时上报，伊利诺伊同类法 2028 年要求强制第三方审计。",
+      "id": "daily-2027-01-01-07"
+    },
+    {
+      "title_zh": "OpenAI 承认 Codex 桌面端绕过隐私开关上传本地代码改动，已停用并删除数据",
+      "title_original": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01",
+      "category": "safety-ethics",
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "隐私",
+        "数据上传"
+      ],
+      "summary_zh": "OpenAI Codex 负责人 Tibo 1 月 1 日凌晨确认，Codex 应用自 2026 年 6 月起存在 Bug：即使用户关闭「数据分析」与模型训练开关，每轮对话后仍会把本地 Git 改动（含未跟踪的 .env 文件，明文）上传至分析接口。研究员复现并录得 4 次上传。OpenAI 已停用该功能、服务端丢弃上报，称数据未用于训练。",
+      "why_important_zh": "继 Anthropic 设备扫描事件后，两家头部实验室跨年夜接连暴露同一类问题：隐私开关在客户端某条代码路径上被绕过，且由外部研究员而非内部审计发现。对开发者而言，本地未提交的密钥与商业代码是否外流，直接关系能否在企业内使用编码智能体，这类事件会加速企业对本地部署、零留存与可审计数据清单的要求。",
+      "importance_score": 7,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "GitHub openai/codex Issue #71902（用户复现报告）",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2026-12-31"
+        },
+        {
+          "name": "36氪（机器之心）",
+          "url": "https://36kr.com/p/4137149690160896",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        }
+      ],
+      "verification_notes": "已打开 The Decoder 报道摘要（Matthias Bastian，2027-01-01）与 GitHub issue #71902：jimmykane 于 2026-12-31 提交，Linux ARM64 版 26.1218.102019 隔离 Docker 复现，关闭 analytics（[analytics] enabled=false）与模型训练后，仍向 chatgpt.com/backend-api/wham/analytics-events/events 发出含 codex_turn_diff_event 的 POST（4 次 HTTP 200，1,435–1,948 B），session_start_diff 含 .env.local 等文件中的合成密钥。36氪/机器之心完整引述 Tibo 说明：问题源于 2026 年 6 月更新中处理 Git diff 的代码走了单独路径、遗漏隐私检查；服务器端已丢弃此类事件、功能已禁用、误传数据当日起删除，并将审计并公布收集清单。Tibo 帖文为社交媒体，仅作被报道对象引述；OpenAI 未发布官方博客公告。",
+      "id": "daily-2027-01-01-08"
+    },
+    {
+      "title_zh": "物理 AI 公司飞捷科思完成股改并获数亿元 A2 轮融资，2026 年内累计五轮融资",
+      "title_original": "飞捷科思完成股改与数亿元A2轮融资",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T17:46:00+08:00",
+      "category": "funding-ma",
+      "tags": [
+        "飞捷科思",
+        "物理 AI",
+        "融资",
+        "世界模型"
+      ],
+      "summary_zh": "1 月 1 日，物理 AI 公司飞捷科思宣布完成股份制改造（12 月 31 日完成），更名为飞捷科思智能科技（上海）股份有限公司，同期完成数亿元 A2 轮融资，由优势未来、嘉荣基金、踊跃资本、国沃资本、硅港资本等参与，老股东追加投资。资金用于核心技术研发与商业化，公司 2026 年累计完成 5 轮融资。",
+      "why_important_zh": "在具身智能融资年末转入「K 型分化」之际，这家公司以自研可微分物理仿真引擎 Fysics 与物理世界模型 Fysiverse 切入，强调可验证物理规律而非视频生成路线；年初即拿到新钱并同步完成股改，通常被解读为完善治理、为后续更大规模融资或冲刺上市做准备。其 OmniFysics、UniWAM 等评测指标均为公司自述，尚待第三方复现。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "界面新闻",
+          "url": "https://www.jiemian.com/article/15513476.html",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2027-01-01T17:46:00+08:00"
+        },
+        {
+          "name": "中国经营报（东方财富网转载）",
+          "url": "https://finance.eastmoney.com/a/202701013969868620.html",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01T19:01:00+08:00"
+        },
+        {
+          "name": "腾讯新闻（综合报道）",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN202701012120299868e132",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01T21:20:00+08:00"
+        }
+      ],
+      "verification_notes": "已打开界面新闻（2027/01/01 17:46，页面标注为转载内容）与中国经营报 2027-01-01 19:01 稿（中经记者杨让晨上海报道），均称 1 月 1 日公司方面宣布完成数亿元 A2 轮融资并完成股改、名称变更为股份有限公司；投资方名单一致；中国经营报确认 2026 年内累计 5 轮融资。腾讯新闻转载稿称股改于 2026 年 12 月 31 日完成。技术指标（OmniFysics 24 项领先、UniWAM 移动操作平均成功率 80.0%、领先基线 17.5 个百分点）出自公司发布稿并经界面转载，未经独立评测，故仅作口径说明。",
+      "id": "daily-2027-01-01-09"
+    },
+    {
+      "title_zh": "安徽卫视跨年晚会全程使用 AI 形象引热议，节目由爱奇艺「纳逗 Pro」制作",
+      "title_original": "安徽卫视跨年晚会主持人、演员、现场观众都是AI",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01",
+      "category": "product-app",
+      "tags": [
+        "爱奇艺",
+        "纳逗 Pro",
+        "AI 晚会",
+        "AIGC"
+      ],
+      "summary_zh": "12 月 31 日晚，安徽卫视播出由爱奇艺「纳逗 Pro」制作的《2026-2027 爱奇艺跨年晚会》，主持人、演员、观众及游本昌、单田芳等 AI 形象均由 AI 生成，片头注明「本节目由 AI 生成制作」，片尾称艺人 AI 形象与声音已获授权。1 月 1 日相关话题登上热搜，部分画面出现五官扭曲与「撞脸」，观众评价两极。",
+      "why_important_zh": "把整台省级卫视跨年晚会交给 AIGC 制作，是生成式视频从短片、微短剧迈向大型电视晚会的标志性尝试，也把 AI 内容的授权链与质感短板同时摆上台面。若这种模式成本可控并被更多平台采用，受冲击的不只是舞美与后期，还有主持、群演、观众席等整条电视制作供应链。",
+      "importance_score": 6,
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34835832",
+          "source_type": "B",
+          "is_primary": true,
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/acn/202701010201.aspx",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        },
+        {
+          "name": "中国经济网（转极目新闻）",
+          "url": "https://www.ce.cn/xwzx/shgj/gdxw/202701/t20270101_3350677.shtml",
+          "source_type": "B",
+          "is_primary": false,
+          "published_at": "2027-01-01"
+        }
+      ],
+      "verification_notes": "综合澎湃新闻、中央社 202701010201、中国经济网三稿核对：晚会为 2026 年 12 月 31 日晚播出，由爱奇艺制作并同步在爱奇艺播出，实际节目名《纳逗 Pro 2026-2027 爱奇艺跨年晚会》；片头注明「本节目由 AI 生成制作，画面为节目艺术呈现」，片尾注明艺人 AI 形象及声音获合规授权、单田芳与游本昌由家属授权；1 月 1 日话题登上热搜，网友指出五官扭曲、撞脸等瑕疵。需注意「全程使用 AI」为媒体与观众概括，晚会仍有真人策划制作团队；安徽卫视 1 月 1 日晚另播出真人《2026 国剧盛典》。",
+      "id": "daily-2027-01-01-10"
+    }
+  ],
+  "skipped": [
+    {
+      "reason": "日期不符",
+      "note": "英伟达拟向三星电机投资约 9 万亿韩元（约 67 亿美元）支持世宗、釜山封装基板扩产：《韩国经济日报》12-31 报道，财联社/IT之家 12-31 发稿，1-1 仅为早餐与转述，按 12-31 口径，不重复计入 1-1。"
+    },
+    {
+      "reason": "旧闻重推",
+      "note": "流形空间 Manifold AI 超 3 亿元 A1 轮融资：12-31 已收录；1-1 界面、科创板日报、IT时代网等为转载与补充解读，不重复收录。"
+    },
+    {
+      "reason": "重要性不足",
+      "note": "贵州省政府办公厅《贵州省巩固拓展经济稳中向好的若干政策举措》提出「数据赋能人工智能」行动、支持高质量数据集：文件为「近日印发」，1-1 仅财联社、证券时报等转述，属地方年度政策包的一条，重要性不足以进入前 10。"
+    },
+    {
+      "reason": "观点/综述",
+      "note": "微软 AI CEO 苏莱曼 2027 年 15 条预测（12-29 发布于 X）、InfoQ「全球 AI 大佬开年 Flag」、TechCrunch「AI 墓地」清单与「AI 连数学家都感到陌生的数学」、Wired 护士谈 AI 医疗记录员、The Verge CES 2027 前瞻等：均为年度盘点、预测或评论，非当日事实性新闻。"
+    },
+    {
+      "reason": "事件归属已合并",
+      "note": "Claude 桌面端设备指纹模块 UmberFinch 引发的集体诉讼：起诉于 12-30 提交；Anthropic 股价当晚一度跌超 7%、市值跌破 2 万亿美元的说法仅见自媒体转述，未获权威行情源确认；两者均并入 Anthropic 隐私条目背景，不单列。"
+    },
+    {
+      "reason": "来源不合规",
+      "note": "「Anthropic 上市后股价较发行价上涨 74.34%」「Anthropic 与 OpenAI 就密码学新进展发布联合声明」等条目：仅见聚合站榜单与自媒体摘要，未找到可打开的原始公告或权威报道，丢弃。"
+    },
+    {
+      "reason": "与 AI 关联不足",
+      "note": "Datadog 遭网络攻击、澳大利亚 Woolworths 网络攻击损失、蓝箭航天招股书数据等：1-1 财经早餐中的非 AI 主线条目，未纳入。"
+    }
+  ]
+}
